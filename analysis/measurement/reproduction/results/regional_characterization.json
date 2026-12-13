@@ -1,0 +1,44 @@
+{
+  "rear": {
+    "BPC": {
+      "mean_target_cm": 198.57968946456376,
+      "mismatch_rms_cm": 58.16315637960092
+    },
+    "SMC": {
+      "mean_target_cm": 208.10569309316324,
+      "mismatch_rms_cm": 59.60420331650307
+    },
+    "PIB": {
+      "mean_target_cm": 166.92507136217833,
+      "mismatch_rms_cm": 70.1748733052377
+    }
+  },
+  "middle": {
+    "BPC": {
+      "mean_target_cm": 7.274158114909052,
+      "mismatch_rms_cm": 6.612154973404007
+    },
+    "SMC": {
+      "mean_target_cm": 7.590277679920973,
+      "mismatch_rms_cm": 6.436314285637216
+    },
+    "PIB": {
+      "mean_target_cm": 2.6809002112009668,
+      "mismatch_rms_cm": 7.216364293169546
+    }
+  },
+  "front": {
+    "BPC": {
+      "mean_target_cm": 150.9282572436939,
+      "mismatch_rms_cm": 5.662657987892945
+    },
+    "SMC": {
+      "mean_target_cm": 153.7905347784505,
+      "mismatch_rms_cm": 5.575330319383431
+    },
+    "PIB": {
+      "mean_target_cm": 139.32159776544603,
+      "mismatch_rms_cm": 5.462738810165088
+    }
+  }
+}

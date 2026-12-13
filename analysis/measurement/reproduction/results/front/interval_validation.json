@@ -1,0 +1,2992 @@
+{
+  "status": "COMPLETE",
+  "protocol": {
+    "version": 13,
+    "seed": 2026092001,
+    "calibration_replays": 512,
+    "validation_replays": 1024,
+    "nominal_coverage": 0.95,
+    "methods": [
+      "raw",
+      "armwise_raw"
+    ],
+    "scenarios": [
+      "design",
+      "imu",
+      "response",
+      "joint",
+      "timing",
+      "clock",
+      "timing_interp",
+      "clock_interp"
+    ],
+    "selection": "Three of six pairs per vehicle-speed context within one side-impact region; six contexts, 18 pairs, 36 executed outcomes per controller.",
+    "target": "Region-specific medium-amplitude finite-library mean, equal weights across six contexts and all six pairs. Rear-side is primary after the multi-region characterization; middle and front are retained as comparisons.",
+    "assignments": "Independent fair OFF/ON assignment at each pair.",
+    "imu": {
+      "sample_hz": 100,
+      "channel_sd": [
+        0.2,
+        0.0980665,
+        0.0980665
+      ],
+      "units": [
+        "deg/s",
+        "m/s^2",
+        "m/s^2"
+      ],
+      "model": "Independent Gaussian sample errors; shared baseline subtraction induces covariance across the three feature windows."
+    },
+    "response": {
+      "sample_hz": 100,
+      "reference_offset_sd_m": 0.01,
+      "reference_heading_sd_rad": 0.0002,
+      "execution_offset_sd_m": 0.005,
+      "sample_lateral_noise_sd_m": 0.005,
+      "model": "One reference offset and heading error shared by all executions in a context; one independent offset per execution; independent lateral sample noise. Recompute max absolute displacement after reference rotation.",
+      "evidence": "Declared virtual-instrument assumptions for method validation; not hardware calibration or measured repeatability distributions."
+    },
+    "timing": {
+      "random_shift_s": [
+        -0.002,
+        0.002
+      ],
+      "random_probabilities": [
+        0.5,
+        0.5
+      ],
+      "model": "The timing scenario adds independent endpoint registration shifts before assignment; the clock stress scenario instead applies -2 ms to OFF and +2 ms to ON."
+    },
+    "scale": "sqrt(sum_c(var(z_c,ddof=1)/3)/6^2); diagnostic t with 12 degrees of freedom; empirical coverage checked.",
+    "intervals": {
+      "diagnostic": "Estimate plus/minus t(.975,12) times observable scale.",
+      "calibrated": "Use calibration mean error b and order-statistic quantiles of (error-b)/scale. Freeze b and quantiles before validation. Invert error interval around the observed estimate.",
+      "interpretation": "Simulation-calibrated repeated-procedure intervals conditional on the fixed library and declared observation law; not a physical GUM budget.",
+      "mismatch_test": "Apply the aligned joint calibration unchanged to hard-window and interpolated differential-clock scenarios. Also retain matched calibration of every scenario."
+    },
+    "validation": "Independent calibration and validation random seeds; reference outcomes are used by the calibration/scoring layer only. The estimator and observable scale receive only executed outcomes and early features.",
+    "source_decomposition": "Selection + clean adjustment residual + auxiliary-channel increment + response-channel increment. Sequential increments use shared draws; response increment includes interaction with auxiliary processing. Report full covariance, bias and variance closure.",
+    "exclusions": "Physical model discrepancy, calibrated hardware uncertainty, and real-world collision occurrence probabilities are not assigned invented distributions.",
+    "reporting": "Coverage and width are measured for each method/controller/scenario; report binomial Monte Carlo intervals. Keep any undercoverage or widening. No tuning on validation results.",
+    "scopes": {
+      "rear": [
+        0,
+        3,
+        6,
+        9,
+        12,
+        15
+      ],
+      "middle": [
+        1,
+        4,
+        7,
+        10,
+        13,
+        16
+      ],
+      "front": [
+        2,
+        5,
+        8,
+        11,
+        14,
+        17
+      ]
+    },
+    "primary_scope": "rear",
+    "design_basis": "Regional focus and interpolation comparison were fixed before the regional replays, following inspection of pooled results; this is not a prospective preregistration.",
+    "interpolation": {
+      "rule": "Linearly interpolate the same noisy 100 Hz samples at three nominal nodes in each window, shifted by the actual registration error; average and subtract the similarly interpolated baseline.",
+      "baseline_nodes_s": [
+        -0.03,
+        -0.02,
+        -0.01
+      ],
+      "window_nodes_s": [
+        [
+          0.06,
+          0.07,
+          0.08
+        ],
+        [
+          0.1,
+          0.11,
+          0.12
+        ],
+        [
+          0.13,
+          0.14,
+          0.15
+        ]
+      ],
+      "residual_shift_s": [
+        -0.002,
+        0.002
+      ],
+      "latest_available_sample_s": 0.16,
+      "fairness": "Both rules use the same 100 Hz sample stream available through 160 ms, same outcomes, errors and assignments. Interpolation does not remove or observe the imposed registration error. PISC activation remains 200 ms."
+    }
+  },
+  "scope": "front",
+  "rows": [
+    {
+      "scope": "front",
+      "scenario": "design",
+      "method": "raw",
+      "controller": "BPC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.4791643668761063,
+      "bias_cm": -0.04356719461148437,
+      "bias_after_calibration_cm": -0.04356719461148437,
+      "coverage": 0.939453125,
+      "coverage_mc95": [
+        0.92313813059351,
+        0.9524832916369432
+      ],
+      "mean_width_cm": 6.685154110924504,
+      "lower_tail_miss_rate": 0.02734375,
+      "upper_tail_miss_rate": 0.033203125,
+      "first_half_coverage": 0.943359375,
+      "second_half_coverage": 0.935546875
+    },
+    {
+      "scope": "front",
+      "scenario": "design",
+      "method": "raw",
+      "controller": "SMC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.4592903878746737,
+      "bias_cm": -0.04320123509947459,
+      "bias_after_calibration_cm": -0.04320123509947459,
+      "coverage": 0.9384765625,
+      "coverage_mc95": [
+        0.9220568336770283,
+        0.9516187631706907
+      ],
+      "mean_width_cm": 6.615671186664771,
+      "lower_tail_miss_rate": 0.0283203125,
+      "upper_tail_miss_rate": 0.033203125,
+      "first_half_coverage": 0.943359375,
+      "second_half_coverage": 0.93359375
+    },
+    {
+      "scope": "front",
+      "scenario": "design",
+      "method": "raw",
+      "controller": "PIB",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 1.4857712368013072,
+      "bias_cm": -0.07523047818269431,
+      "bias_after_calibration_cm": -0.07523047818269431,
+      "coverage": 0.9423828125,
+      "coverage_mc95": [
+        0.9263884203286726,
+        0.9550704780499838
+      ],
+      "mean_width_cm": 6.85354543675102,
+      "lower_tail_miss_rate": 0.0234375,
+      "upper_tail_miss_rate": 0.0341796875,
+      "first_half_coverage": 0.939453125,
+      "second_half_coverage": 0.9453125
+    },
+    {
+      "scope": "front",
+      "scenario": "design",
+      "method": "raw",
+      "controller": "BPC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.4791643668761063,
+      "bias_cm": -0.04356719461148437,
+      "bias_after_calibration_cm": 0.0005629942148611836,
+      "coverage": 0.9609375,
+      "coverage_mc95": [
+        0.9472457783381902,
+        0.9711838023124186
+      ],
+      "mean_width_cm": 7.642809920555221,
+      "lower_tail_miss_rate": 0.0234375,
+      "upper_tail_miss_rate": 0.015625,
+      "first_half_coverage": 0.96484375,
+      "second_half_coverage": 0.95703125
+    },
+    {
+      "scope": "front",
+      "scenario": "design",
+      "method": "raw",
+      "controller": "SMC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.4592903878746737,
+      "bias_cm": -0.04320123509947459,
+      "bias_after_calibration_cm": -0.0012737280340502843,
+      "coverage": 0.962890625,
+      "coverage_mc95": [
+        0.949475631337364,
+        0.9728456000787136
+      ],
+      "mean_width_cm": 7.553011613947969,
+      "lower_tail_miss_rate": 0.0224609375,
+      "upper_tail_miss_rate": 0.0146484375,
+      "first_half_coverage": 0.96484375,
+      "second_half_coverage": 0.9609375
+    },
+    {
+      "scope": "front",
+      "scenario": "design",
+      "method": "raw",
+      "controller": "PIB",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 1.4857712368013072,
+      "bias_cm": -0.07523047818269431,
+      "bias_after_calibration_cm": -0.015901139205658985,
+      "coverage": 0.96484375,
+      "coverage_mc95": [
+        0.9517138090868406,
+        0.9744990730947055
+      ],
+      "mean_width_cm": 7.574222283248008,
+      "lower_tail_miss_rate": 0.0224609375,
+      "upper_tail_miss_rate": 0.0126953125,
+      "first_half_coverage": 0.96484375,
+      "second_half_coverage": 0.96484375
+    },
+    {
+      "scope": "front",
+      "scenario": "design",
+      "method": "armwise_raw",
+      "controller": "BPC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.2016628711614452,
+      "bias_cm": -0.07773937882469208,
+      "bias_after_calibration_cm": -0.07773937882469208,
+      "coverage": 0.947265625,
+      "coverage_mc95": [
+        0.93182845585867,
+        0.9593595694336581
+      ],
+      "mean_width_cm": 5.617327052820795,
+      "lower_tail_miss_rate": 0.0234375,
+      "upper_tail_miss_rate": 0.029296875,
+      "first_half_coverage": 0.947265625,
+      "second_half_coverage": 0.947265625
+    },
+    {
+      "scope": "front",
+      "scenario": "design",
+      "method": "armwise_raw",
+      "controller": "SMC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.1770697344105014,
+      "bias_cm": -0.07707974978806496,
+      "bias_after_calibration_cm": -0.07707974978806496,
+      "coverage": 0.947265625,
+      "coverage_mc95": [
+        0.93182845585867,
+        0.9593595694336581
+      ],
+      "mean_width_cm": 5.5403574514052245,
+      "lower_tail_miss_rate": 0.0244140625,
+      "upper_tail_miss_rate": 0.0283203125,
+      "first_half_coverage": 0.94921875,
+      "second_half_coverage": 0.9453125
+    },
+    {
+      "scope": "front",
+      "scenario": "design",
+      "method": "armwise_raw",
+      "controller": "PIB",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 1.4076295785024162,
+      "bias_cm": -0.09657050510695132,
+      "bias_after_calibration_cm": -0.09657050510695132,
+      "coverage": 0.951171875,
+      "coverage_mc95": [
+        0.936203228561247,
+        0.9627680982620183
+      ],
+      "mean_width_cm": 6.598073435506982,
+      "lower_tail_miss_rate": 0.0185546875,
+      "upper_tail_miss_rate": 0.0302734375,
+      "first_half_coverage": 0.955078125,
+      "second_half_coverage": 0.947265625
+    },
+    {
+      "scope": "front",
+      "scenario": "design",
+      "method": "armwise_raw",
+      "controller": "BPC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.2016628711614452,
+      "bias_cm": -0.07773937882469208,
+      "bias_after_calibration_cm": -0.05798211609920197,
+      "coverage": 0.96484375,
+      "coverage_mc95": [
+        0.9517138090868406,
+        0.9744990730947055
+      ],
+      "mean_width_cm": 6.495014832192178,
+      "lower_tail_miss_rate": 0.015625,
+      "upper_tail_miss_rate": 0.01953125,
+      "first_half_coverage": 0.97265625,
+      "second_half_coverage": 0.95703125
+    },
+    {
+      "scope": "front",
+      "scenario": "design",
+      "method": "armwise_raw",
+      "controller": "SMC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.1770697344105014,
+      "bias_cm": -0.07707974978806496,
+      "bias_after_calibration_cm": -0.059588135252232985,
+      "coverage": 0.9609375,
+      "coverage_mc95": [
+        0.9472457783381902,
+        0.9711838023124186
+      ],
+      "mean_width_cm": 6.156613976991446,
+      "lower_tail_miss_rate": 0.0185546875,
+      "upper_tail_miss_rate": 0.0205078125,
+      "first_half_coverage": 0.966796875,
+      "second_half_coverage": 0.955078125
+    },
+    {
+      "scope": "front",
+      "scenario": "design",
+      "method": "armwise_raw",
+      "controller": "PIB",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 1.4076295785024162,
+      "bias_cm": -0.09657050510695132,
+      "bias_after_calibration_cm": -0.06101921727954301,
+      "coverage": 0.966796875,
+      "coverage_mc95": [
+        0.9539609698563387,
+        0.9761435630906761
+      ],
+      "mean_width_cm": 7.585355279718178,
+      "lower_tail_miss_rate": 0.0185546875,
+      "upper_tail_miss_rate": 0.0146484375,
+      "first_half_coverage": 0.96875,
+      "second_half_coverage": 0.96484375
+    },
+    {
+      "scope": "front",
+      "scenario": "imu",
+      "method": "raw",
+      "controller": "BPC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.4791643668761063,
+      "bias_cm": -0.04356719461148437,
+      "bias_after_calibration_cm": -0.04356719461148437,
+      "coverage": 0.939453125,
+      "coverage_mc95": [
+        0.92313813059351,
+        0.9524832916369432
+      ],
+      "mean_width_cm": 6.685154110924504,
+      "lower_tail_miss_rate": 0.02734375,
+      "upper_tail_miss_rate": 0.033203125,
+      "first_half_coverage": 0.943359375,
+      "second_half_coverage": 0.935546875
+    },
+    {
+      "scope": "front",
+      "scenario": "imu",
+      "method": "raw",
+      "controller": "SMC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.4592903878746737,
+      "bias_cm": -0.04320123509947459,
+      "bias_after_calibration_cm": -0.04320123509947459,
+      "coverage": 0.9384765625,
+      "coverage_mc95": [
+        0.9220568336770283,
+        0.9516187631706907
+      ],
+      "mean_width_cm": 6.615671186664771,
+      "lower_tail_miss_rate": 0.0283203125,
+      "upper_tail_miss_rate": 0.033203125,
+      "first_half_coverage": 0.943359375,
+      "second_half_coverage": 0.93359375
+    },
+    {
+      "scope": "front",
+      "scenario": "imu",
+      "method": "raw",
+      "controller": "PIB",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 1.4857712368013072,
+      "bias_cm": -0.07523047818269431,
+      "bias_after_calibration_cm": -0.07523047818269431,
+      "coverage": 0.9423828125,
+      "coverage_mc95": [
+        0.9263884203286726,
+        0.9550704780499838
+      ],
+      "mean_width_cm": 6.85354543675102,
+      "lower_tail_miss_rate": 0.0234375,
+      "upper_tail_miss_rate": 0.0341796875,
+      "first_half_coverage": 0.939453125,
+      "second_half_coverage": 0.9453125
+    },
+    {
+      "scope": "front",
+      "scenario": "imu",
+      "method": "raw",
+      "controller": "BPC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.4791643668761063,
+      "bias_cm": -0.04356719461148437,
+      "bias_after_calibration_cm": 0.0005629942148611836,
+      "coverage": 0.9609375,
+      "coverage_mc95": [
+        0.9472457783381902,
+        0.9711838023124186
+      ],
+      "mean_width_cm": 7.642809920555221,
+      "lower_tail_miss_rate": 0.0234375,
+      "upper_tail_miss_rate": 0.015625,
+      "first_half_coverage": 0.96484375,
+      "second_half_coverage": 0.95703125
+    },
+    {
+      "scope": "front",
+      "scenario": "imu",
+      "method": "raw",
+      "controller": "SMC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.4592903878746737,
+      "bias_cm": -0.04320123509947459,
+      "bias_after_calibration_cm": -0.0012737280340502843,
+      "coverage": 0.962890625,
+      "coverage_mc95": [
+        0.949475631337364,
+        0.9728456000787136
+      ],
+      "mean_width_cm": 7.553011613947969,
+      "lower_tail_miss_rate": 0.0224609375,
+      "upper_tail_miss_rate": 0.0146484375,
+      "first_half_coverage": 0.96484375,
+      "second_half_coverage": 0.9609375
+    },
+    {
+      "scope": "front",
+      "scenario": "imu",
+      "method": "raw",
+      "controller": "PIB",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 1.4857712368013072,
+      "bias_cm": -0.07523047818269431,
+      "bias_after_calibration_cm": -0.015901139205658985,
+      "coverage": 0.96484375,
+      "coverage_mc95": [
+        0.9517138090868406,
+        0.9744990730947055
+      ],
+      "mean_width_cm": 7.574222283248008,
+      "lower_tail_miss_rate": 0.0224609375,
+      "upper_tail_miss_rate": 0.0126953125,
+      "first_half_coverage": 0.96484375,
+      "second_half_coverage": 0.96484375
+    },
+    {
+      "scope": "front",
+      "scenario": "imu",
+      "method": "armwise_raw",
+      "controller": "BPC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.2046286870741263,
+      "bias_cm": -0.07845388016522867,
+      "bias_after_calibration_cm": -0.07845388016522867,
+      "coverage": 0.9462890625,
+      "coverage_mc95": [
+        0.9307380286637327,
+        0.958504171245861
+      ],
+      "mean_width_cm": 5.634923881799669,
+      "lower_tail_miss_rate": 0.025390625,
+      "upper_tail_miss_rate": 0.0283203125,
+      "first_half_coverage": 0.94921875,
+      "second_half_coverage": 0.943359375
+    },
+    {
+      "scope": "front",
+      "scenario": "imu",
+      "method": "armwise_raw",
+      "controller": "SMC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.1804146503550175,
+      "bias_cm": -0.0775972200703331,
+      "bias_after_calibration_cm": -0.0775972200703331,
+      "coverage": 0.9462890625,
+      "coverage_mc95": [
+        0.9307380286637327,
+        0.958504171245861
+      ],
+      "mean_width_cm": 5.558615527309317,
+      "lower_tail_miss_rate": 0.0263671875,
+      "upper_tail_miss_rate": 0.02734375,
+      "first_half_coverage": 0.951171875,
+      "second_half_coverage": 0.94140625
+    },
+    {
+      "scope": "front",
+      "scenario": "imu",
+      "method": "armwise_raw",
+      "controller": "PIB",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 1.405675823964574,
+      "bias_cm": -0.09703780353232422,
+      "bias_after_calibration_cm": -0.09703780353232422,
+      "coverage": 0.94921875,
+      "coverage_mc95": [
+        0.9340131600038699,
+        0.9610665160539269
+      ],
+      "mean_width_cm": 6.603792953558249,
+      "lower_tail_miss_rate": 0.01953125,
+      "upper_tail_miss_rate": 0.03125,
+      "first_half_coverage": 0.955078125,
+      "second_half_coverage": 0.943359375
+    },
+    {
+      "scope": "front",
+      "scenario": "imu",
+      "method": "armwise_raw",
+      "controller": "BPC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.2046286870741263,
+      "bias_cm": -0.07845388016522867,
+      "bias_after_calibration_cm": -0.05688893644100231,
+      "coverage": 0.9619140625,
+      "coverage_mc95": [
+        0.9483597021378062,
+        0.9720157038955369
+      ],
+      "mean_width_cm": 6.41990831509818,
+      "lower_tail_miss_rate": 0.01953125,
+      "upper_tail_miss_rate": 0.0185546875,
+      "first_half_coverage": 0.966796875,
+      "second_half_coverage": 0.95703125
+    },
+    {
+      "scope": "front",
+      "scenario": "imu",
+      "method": "armwise_raw",
+      "controller": "SMC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.1804146503550175,
+      "bias_cm": -0.0775972200703331,
+      "bias_after_calibration_cm": -0.05804726784948695,
+      "coverage": 0.9599609375,
+      "coverage_mc95": [
+        0.9461337898734917,
+        0.9703499653943827
+      ],
+      "mean_width_cm": 6.24078583030015,
+      "lower_tail_miss_rate": 0.0185546875,
+      "upper_tail_miss_rate": 0.021484375,
+      "first_half_coverage": 0.966796875,
+      "second_half_coverage": 0.953125
+    },
+    {
+      "scope": "front",
+      "scenario": "imu",
+      "method": "armwise_raw",
+      "controller": "PIB",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 1.405675823964574,
+      "bias_cm": -0.09703780353232422,
+      "bias_after_calibration_cm": -0.060448270423657004,
+      "coverage": 0.9697265625,
+      "coverage_mc95": [
+        0.957350232848603,
+        0.978591776246615
+      ],
+      "mean_width_cm": 7.629234207100141,
+      "lower_tail_miss_rate": 0.017578125,
+      "upper_tail_miss_rate": 0.0126953125,
+      "first_half_coverage": 0.970703125,
+      "second_half_coverage": 0.96875
+    },
+    {
+      "scope": "front",
+      "scenario": "response",
+      "method": "raw",
+      "controller": "BPC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.7960304125064788,
+      "bias_cm": -0.8793542437107419,
+      "bias_after_calibration_cm": -0.8793542437107419,
+      "coverage": 0.904296875,
+      "coverage_mc95": [
+        0.8847377735302947,
+        0.9208339349217224
+      ],
+      "mean_width_cm": 6.737157888884074,
+      "lower_tail_miss_rate": 0.0126953125,
+      "upper_tail_miss_rate": 0.0830078125,
+      "first_half_coverage": 0.90234375,
+      "second_half_coverage": 0.90625
+    },
+    {
+      "scope": "front",
+      "scenario": "response",
+      "method": "raw",
+      "controller": "SMC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.7660229736950386,
+      "bias_cm": -0.8256167706714473,
+      "bias_after_calibration_cm": -0.8256167706714473,
+      "coverage": 0.90625,
+      "coverage_mc95": [
+        0.8868476462866229,
+        0.9226157129308629
+      ],
+      "mean_width_cm": 6.662595064559958,
+      "lower_tail_miss_rate": 0.013671875,
+      "upper_tail_miss_rate": 0.080078125,
+      "first_half_coverage": 0.904296875,
+      "second_half_coverage": 0.908203125
+    },
+    {
+      "scope": "front",
+      "scenario": "response",
+      "method": "raw",
+      "controller": "PIB",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0580405802483317,
+      "bias_cm": -1.3301150349147837,
+      "bias_after_calibration_cm": -1.3301150349147837,
+      "coverage": 0.880859375,
+      "coverage_mc95": [
+        0.859580163216655,
+        0.8992917360497378
+      ],
+      "mean_width_cm": 6.917336542348981,
+      "lower_tail_miss_rate": 0.0078125,
+      "upper_tail_miss_rate": 0.111328125,
+      "first_half_coverage": 0.880859375,
+      "second_half_coverage": 0.880859375
+    },
+    {
+      "scope": "front",
+      "scenario": "response",
+      "method": "raw",
+      "controller": "BPC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.7960304125064788,
+      "bias_cm": -0.8793542437107419,
+      "bias_after_calibration_cm": 0.021378697313590118,
+      "coverage": 0.9677734375,
+      "coverage_mc95": [
+        0.9550881500366747,
+        0.9769622082930746
+      ],
+      "mean_width_cm": 8.371454469119847,
+      "lower_tail_miss_rate": 0.021484375,
+      "upper_tail_miss_rate": 0.0107421875,
+      "first_half_coverage": 0.962890625,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "response",
+      "method": "raw",
+      "controller": "SMC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.7660229736950386,
+      "bias_cm": -0.8256167706714473,
+      "bias_after_calibration_cm": 0.017134713214182633,
+      "coverage": 0.9619140625,
+      "coverage_mc95": [
+        0.9483597021378062,
+        0.9720157038955369
+      ],
+      "mean_width_cm": 7.999558964696302,
+      "lower_tail_miss_rate": 0.0234375,
+      "upper_tail_miss_rate": 0.0146484375,
+      "first_half_coverage": 0.95703125,
+      "second_half_coverage": 0.966796875
+    },
+    {
+      "scope": "front",
+      "scenario": "response",
+      "method": "raw",
+      "controller": "PIB",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0580405802483317,
+      "bias_cm": -1.3301150349147837,
+      "bias_after_calibration_cm": 0.00756819616611721,
+      "coverage": 0.96875,
+      "coverage_mc95": [
+        0.9562178669160148,
+        0.9777783167964686
+      ],
+      "mean_width_cm": 8.14184047529677,
+      "lower_tail_miss_rate": 0.0185546875,
+      "upper_tail_miss_rate": 0.0126953125,
+      "first_half_coverage": 0.96484375,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "response",
+      "method": "armwise_raw",
+      "controller": "BPC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.6024404092714675,
+      "bias_cm": -0.9164543875819717,
+      "bias_after_calibration_cm": -0.9164543875819717,
+      "coverage": 0.904296875,
+      "coverage_mc95": [
+        0.8847377735302947,
+        0.9208339349217224
+      ],
+      "mean_width_cm": 5.685308040005384,
+      "lower_tail_miss_rate": 0.005859375,
+      "upper_tail_miss_rate": 0.08984375,
+      "first_half_coverage": 0.90625,
+      "second_half_coverage": 0.90234375
+    },
+    {
+      "scope": "front",
+      "scenario": "response",
+      "method": "armwise_raw",
+      "controller": "SMC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.5670174376782124,
+      "bias_cm": -0.8618559777390973,
+      "bias_after_calibration_cm": -0.8618559777390973,
+      "coverage": 0.9072265625,
+      "coverage_mc95": [
+        0.8879034487816412,
+        0.9235057358185789
+      ],
+      "mean_width_cm": 5.6047110406724565,
+      "lower_tail_miss_rate": 0.0078125,
+      "upper_tail_miss_rate": 0.0849609375,
+      "first_half_coverage": 0.904296875,
+      "second_half_coverage": 0.91015625
+    },
+    {
+      "scope": "front",
+      "scenario": "response",
+      "method": "armwise_raw",
+      "controller": "PIB",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.022904239813855,
+      "bias_cm": -1.353928954681766,
+      "bias_after_calibration_cm": -1.353928954681766,
+      "coverage": 0.8701171875,
+      "coverage_mc95": [
+        0.8481356164299472,
+        0.889332203626368
+      ],
+      "mean_width_cm": 6.670044268942754,
+      "lower_tail_miss_rate": 0.0029296875,
+      "upper_tail_miss_rate": 0.126953125,
+      "first_half_coverage": 0.888671875,
+      "second_half_coverage": 0.8515625
+    },
+    {
+      "scope": "front",
+      "scenario": "response",
+      "method": "armwise_raw",
+      "controller": "BPC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.6024404092714675,
+      "bias_cm": -0.9164543875819717,
+      "bias_after_calibration_cm": -0.04022412235343557,
+      "coverage": 0.966796875,
+      "coverage_mc95": [
+        0.9539609698563387,
+        0.9761435630906761
+      ],
+      "mean_width_cm": 7.018298198608824,
+      "lower_tail_miss_rate": 0.021484375,
+      "upper_tail_miss_rate": 0.01171875,
+      "first_half_coverage": 0.970703125,
+      "second_half_coverage": 0.962890625
+    },
+    {
+      "scope": "front",
+      "scenario": "response",
+      "method": "armwise_raw",
+      "controller": "SMC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.5670174376782124,
+      "bias_cm": -0.8618559777390973,
+      "bias_after_calibration_cm": -0.04297784188610044,
+      "coverage": 0.96875,
+      "coverage_mc95": [
+        0.9562178669160148,
+        0.9777783167964686
+      ],
+      "mean_width_cm": 7.076371622113023,
+      "lower_tail_miss_rate": 0.01953125,
+      "upper_tail_miss_rate": 0.01171875,
+      "first_half_coverage": 0.97265625,
+      "second_half_coverage": 0.96484375
+    },
+    {
+      "scope": "front",
+      "scenario": "response",
+      "method": "armwise_raw",
+      "controller": "PIB",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.022904239813855,
+      "bias_cm": -1.353928954681766,
+      "bias_after_calibration_cm": -0.038795093904231394,
+      "coverage": 0.97265625,
+      "coverage_mc95": [
+        0.9607644868075458,
+        0.9810149984358751
+      ],
+      "mean_width_cm": 8.29088665168512,
+      "lower_tail_miss_rate": 0.0166015625,
+      "upper_tail_miss_rate": 0.0107421875,
+      "first_half_coverage": 0.96875,
+      "second_half_coverage": 0.9765625
+    },
+    {
+      "scope": "front",
+      "scenario": "joint",
+      "method": "raw",
+      "controller": "BPC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.7960304125064788,
+      "bias_cm": -0.8793542437107419,
+      "bias_after_calibration_cm": -0.8793542437107419,
+      "coverage": 0.904296875,
+      "coverage_mc95": [
+        0.8847377735302947,
+        0.9208339349217224
+      ],
+      "mean_width_cm": 6.737157888884074,
+      "lower_tail_miss_rate": 0.0126953125,
+      "upper_tail_miss_rate": 0.0830078125,
+      "first_half_coverage": 0.90234375,
+      "second_half_coverage": 0.90625
+    },
+    {
+      "scope": "front",
+      "scenario": "joint",
+      "method": "raw",
+      "controller": "SMC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.7660229736950386,
+      "bias_cm": -0.8256167706714473,
+      "bias_after_calibration_cm": -0.8256167706714473,
+      "coverage": 0.90625,
+      "coverage_mc95": [
+        0.8868476462866229,
+        0.9226157129308629
+      ],
+      "mean_width_cm": 6.662595064559958,
+      "lower_tail_miss_rate": 0.013671875,
+      "upper_tail_miss_rate": 0.080078125,
+      "first_half_coverage": 0.904296875,
+      "second_half_coverage": 0.908203125
+    },
+    {
+      "scope": "front",
+      "scenario": "joint",
+      "method": "raw",
+      "controller": "PIB",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0580405802483317,
+      "bias_cm": -1.3301150349147837,
+      "bias_after_calibration_cm": -1.3301150349147837,
+      "coverage": 0.880859375,
+      "coverage_mc95": [
+        0.859580163216655,
+        0.8992917360497378
+      ],
+      "mean_width_cm": 6.917336542348981,
+      "lower_tail_miss_rate": 0.0078125,
+      "upper_tail_miss_rate": 0.111328125,
+      "first_half_coverage": 0.880859375,
+      "second_half_coverage": 0.880859375
+    },
+    {
+      "scope": "front",
+      "scenario": "joint",
+      "method": "raw",
+      "controller": "BPC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.7960304125064788,
+      "bias_cm": -0.8793542437107419,
+      "bias_after_calibration_cm": 0.021378697313590118,
+      "coverage": 0.9677734375,
+      "coverage_mc95": [
+        0.9550881500366747,
+        0.9769622082930746
+      ],
+      "mean_width_cm": 8.371454469119847,
+      "lower_tail_miss_rate": 0.021484375,
+      "upper_tail_miss_rate": 0.0107421875,
+      "first_half_coverage": 0.962890625,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "joint",
+      "method": "raw",
+      "controller": "SMC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.7660229736950386,
+      "bias_cm": -0.8256167706714473,
+      "bias_after_calibration_cm": 0.017134713214182633,
+      "coverage": 0.9619140625,
+      "coverage_mc95": [
+        0.9483597021378062,
+        0.9720157038955369
+      ],
+      "mean_width_cm": 7.999558964696302,
+      "lower_tail_miss_rate": 0.0234375,
+      "upper_tail_miss_rate": 0.0146484375,
+      "first_half_coverage": 0.95703125,
+      "second_half_coverage": 0.966796875
+    },
+    {
+      "scope": "front",
+      "scenario": "joint",
+      "method": "raw",
+      "controller": "PIB",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0580405802483317,
+      "bias_cm": -1.3301150349147837,
+      "bias_after_calibration_cm": 0.00756819616611721,
+      "coverage": 0.96875,
+      "coverage_mc95": [
+        0.9562178669160148,
+        0.9777783167964686
+      ],
+      "mean_width_cm": 8.14184047529677,
+      "lower_tail_miss_rate": 0.0185546875,
+      "upper_tail_miss_rate": 0.0126953125,
+      "first_half_coverage": 0.96484375,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "joint",
+      "method": "armwise_raw",
+      "controller": "BPC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.6058274147529144,
+      "bias_cm": -0.9168464415565507,
+      "bias_after_calibration_cm": -0.9168464415565507,
+      "coverage": 0.8994140625,
+      "coverage_mc95": [
+        0.8794728394507054,
+        0.91636974208764
+      ],
+      "mean_width_cm": 5.702654092909647,
+      "lower_tail_miss_rate": 0.0068359375,
+      "upper_tail_miss_rate": 0.09375,
+      "first_half_coverage": 0.900390625,
+      "second_half_coverage": 0.8984375
+    },
+    {
+      "scope": "front",
+      "scenario": "joint",
+      "method": "armwise_raw",
+      "controller": "SMC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.5706737301655904,
+      "bias_cm": -0.8620868446513288,
+      "bias_after_calibration_cm": -0.8620868446513288,
+      "coverage": 0.904296875,
+      "coverage_mc95": [
+        0.8847377735302947,
+        0.9208339349217224
+      ],
+      "mean_width_cm": 5.622542543964362,
+      "lower_tail_miss_rate": 0.0078125,
+      "upper_tail_miss_rate": 0.087890625,
+      "first_half_coverage": 0.90234375,
+      "second_half_coverage": 0.90625
+    },
+    {
+      "scope": "front",
+      "scenario": "joint",
+      "method": "armwise_raw",
+      "controller": "PIB",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0222742682779007,
+      "bias_cm": -1.3541698057752218,
+      "bias_after_calibration_cm": -1.3541698057752218,
+      "coverage": 0.87109375,
+      "coverage_mc95": [
+        0.849174055448724,
+        0.8902395899903254
+      ],
+      "mean_width_cm": 6.675121051323879,
+      "lower_tail_miss_rate": 0.00390625,
+      "upper_tail_miss_rate": 0.125,
+      "first_half_coverage": 0.88671875,
+      "second_half_coverage": 0.85546875
+    },
+    {
+      "scope": "front",
+      "scenario": "joint",
+      "method": "armwise_raw",
+      "controller": "BPC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.6058274147529144,
+      "bias_cm": -0.9168464415565507,
+      "bias_after_calibration_cm": -0.03865987340119147,
+      "coverage": 0.9677734375,
+      "coverage_mc95": [
+        0.9550881500366747,
+        0.9769622082930746
+      ],
+      "mean_width_cm": 7.226704435791434,
+      "lower_tail_miss_rate": 0.0205078125,
+      "upper_tail_miss_rate": 0.01171875,
+      "first_half_coverage": 0.970703125,
+      "second_half_coverage": 0.96484375
+    },
+    {
+      "scope": "front",
+      "scenario": "joint",
+      "method": "armwise_raw",
+      "controller": "SMC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.5706737301655904,
+      "bias_cm": -0.8620868446513288,
+      "bias_after_calibration_cm": -0.04134685495468121,
+      "coverage": 0.96875,
+      "coverage_mc95": [
+        0.9562178669160148,
+        0.9777783167964686
+      ],
+      "mean_width_cm": 7.074058844407813,
+      "lower_tail_miss_rate": 0.0185546875,
+      "upper_tail_miss_rate": 0.0126953125,
+      "first_half_coverage": 0.97265625,
+      "second_half_coverage": 0.96484375
+    },
+    {
+      "scope": "front",
+      "scenario": "joint",
+      "method": "armwise_raw",
+      "controller": "PIB",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0222742682779007,
+      "bias_cm": -1.3541698057752218,
+      "bias_after_calibration_cm": -0.0380979291180746,
+      "coverage": 0.97265625,
+      "coverage_mc95": [
+        0.9607644868075458,
+        0.9810149984358751
+      ],
+      "mean_width_cm": 8.28791171158284,
+      "lower_tail_miss_rate": 0.017578125,
+      "upper_tail_miss_rate": 0.009765625,
+      "first_half_coverage": 0.966796875,
+      "second_half_coverage": 0.978515625
+    },
+    {
+      "scope": "front",
+      "scenario": "timing",
+      "method": "raw",
+      "controller": "BPC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.7960304125064788,
+      "bias_cm": -0.8793542437107419,
+      "bias_after_calibration_cm": -0.8793542437107419,
+      "coverage": 0.904296875,
+      "coverage_mc95": [
+        0.8847377735302947,
+        0.9208339349217224
+      ],
+      "mean_width_cm": 6.737157888884074,
+      "lower_tail_miss_rate": 0.0126953125,
+      "upper_tail_miss_rate": 0.0830078125,
+      "first_half_coverage": 0.90234375,
+      "second_half_coverage": 0.90625
+    },
+    {
+      "scope": "front",
+      "scenario": "timing",
+      "method": "raw",
+      "controller": "SMC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.7660229736950386,
+      "bias_cm": -0.8256167706714473,
+      "bias_after_calibration_cm": -0.8256167706714473,
+      "coverage": 0.90625,
+      "coverage_mc95": [
+        0.8868476462866229,
+        0.9226157129308629
+      ],
+      "mean_width_cm": 6.662595064559958,
+      "lower_tail_miss_rate": 0.013671875,
+      "upper_tail_miss_rate": 0.080078125,
+      "first_half_coverage": 0.904296875,
+      "second_half_coverage": 0.908203125
+    },
+    {
+      "scope": "front",
+      "scenario": "timing",
+      "method": "raw",
+      "controller": "PIB",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0580405802483317,
+      "bias_cm": -1.3301150349147837,
+      "bias_after_calibration_cm": -1.3301150349147837,
+      "coverage": 0.880859375,
+      "coverage_mc95": [
+        0.859580163216655,
+        0.8992917360497378
+      ],
+      "mean_width_cm": 6.917336542348981,
+      "lower_tail_miss_rate": 0.0078125,
+      "upper_tail_miss_rate": 0.111328125,
+      "first_half_coverage": 0.880859375,
+      "second_half_coverage": 0.880859375
+    },
+    {
+      "scope": "front",
+      "scenario": "timing",
+      "method": "raw",
+      "controller": "BPC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.7960304125064788,
+      "bias_cm": -0.8793542437107419,
+      "bias_after_calibration_cm": 0.021378697313590118,
+      "coverage": 0.9677734375,
+      "coverage_mc95": [
+        0.9550881500366747,
+        0.9769622082930746
+      ],
+      "mean_width_cm": 8.371454469119847,
+      "lower_tail_miss_rate": 0.021484375,
+      "upper_tail_miss_rate": 0.0107421875,
+      "first_half_coverage": 0.962890625,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "timing",
+      "method": "raw",
+      "controller": "SMC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.7660229736950386,
+      "bias_cm": -0.8256167706714473,
+      "bias_after_calibration_cm": 0.017134713214182633,
+      "coverage": 0.9619140625,
+      "coverage_mc95": [
+        0.9483597021378062,
+        0.9720157038955369
+      ],
+      "mean_width_cm": 7.999558964696302,
+      "lower_tail_miss_rate": 0.0234375,
+      "upper_tail_miss_rate": 0.0146484375,
+      "first_half_coverage": 0.95703125,
+      "second_half_coverage": 0.966796875
+    },
+    {
+      "scope": "front",
+      "scenario": "timing",
+      "method": "raw",
+      "controller": "PIB",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0580405802483317,
+      "bias_cm": -1.3301150349147837,
+      "bias_after_calibration_cm": 0.00756819616611721,
+      "coverage": 0.96875,
+      "coverage_mc95": [
+        0.9562178669160148,
+        0.9777783167964686
+      ],
+      "mean_width_cm": 8.14184047529677,
+      "lower_tail_miss_rate": 0.0185546875,
+      "upper_tail_miss_rate": 0.0126953125,
+      "first_half_coverage": 0.96484375,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "timing",
+      "method": "raw",
+      "controller": "BPC",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.7960304125064788,
+      "bias_cm": -0.8793542437107419,
+      "bias_after_calibration_cm": 0.021378697313590118,
+      "coverage": 0.9677734375,
+      "coverage_mc95": [
+        0.9550881500366747,
+        0.9769622082930746
+      ],
+      "mean_width_cm": 8.371454469119847,
+      "lower_tail_miss_rate": 0.021484375,
+      "upper_tail_miss_rate": 0.0107421875,
+      "first_half_coverage": 0.962890625,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "timing",
+      "method": "raw",
+      "controller": "SMC",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.7660229736950386,
+      "bias_cm": -0.8256167706714473,
+      "bias_after_calibration_cm": 0.017134713214182633,
+      "coverage": 0.9619140625,
+      "coverage_mc95": [
+        0.9483597021378062,
+        0.9720157038955369
+      ],
+      "mean_width_cm": 7.999558964696302,
+      "lower_tail_miss_rate": 0.0234375,
+      "upper_tail_miss_rate": 0.0146484375,
+      "first_half_coverage": 0.95703125,
+      "second_half_coverage": 0.966796875
+    },
+    {
+      "scope": "front",
+      "scenario": "timing",
+      "method": "raw",
+      "controller": "PIB",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0580405802483317,
+      "bias_cm": -1.3301150349147837,
+      "bias_after_calibration_cm": 0.00756819616611721,
+      "coverage": 0.96875,
+      "coverage_mc95": [
+        0.9562178669160148,
+        0.9777783167964686
+      ],
+      "mean_width_cm": 8.14184047529677,
+      "lower_tail_miss_rate": 0.0185546875,
+      "upper_tail_miss_rate": 0.0126953125,
+      "first_half_coverage": 0.96484375,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "timing",
+      "method": "armwise_raw",
+      "controller": "BPC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.6372420777111096,
+      "bias_cm": -0.9097430272894227,
+      "bias_after_calibration_cm": -0.9097430272894227,
+      "coverage": 0.8974609375,
+      "coverage_mc95": [
+        0.8773706139084436,
+        0.9145803168644331
+      ],
+      "mean_width_cm": 5.914263236737231,
+      "lower_tail_miss_rate": 0.0078125,
+      "upper_tail_miss_rate": 0.0947265625,
+      "first_half_coverage": 0.89453125,
+      "second_half_coverage": 0.900390625
+    },
+    {
+      "scope": "front",
+      "scenario": "timing",
+      "method": "armwise_raw",
+      "controller": "SMC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.6019759478462074,
+      "bias_cm": -0.8554301200685223,
+      "bias_after_calibration_cm": -0.8554301200685223,
+      "coverage": 0.9033203125,
+      "coverage_mc95": [
+        0.8836836875944006,
+        0.919942195474882
+      ],
+      "mean_width_cm": 5.831543263446192,
+      "lower_tail_miss_rate": 0.009765625,
+      "upper_tail_miss_rate": 0.0869140625,
+      "first_half_coverage": 0.8984375,
+      "second_half_coverage": 0.908203125
+    },
+    {
+      "scope": "front",
+      "scenario": "timing",
+      "method": "armwise_raw",
+      "controller": "PIB",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0434820026179445,
+      "bias_cm": -1.3500860436076159,
+      "bias_after_calibration_cm": -1.3500860436076159,
+      "coverage": 0.8779296875,
+      "coverage_mc95": [
+        0.8564540735358316,
+        0.8965803495823582
+      ],
+      "mean_width_cm": 6.835922328383603,
+      "lower_tail_miss_rate": 0.0029296875,
+      "upper_tail_miss_rate": 0.119140625,
+      "first_half_coverage": 0.8984375,
+      "second_half_coverage": 0.857421875
+    },
+    {
+      "scope": "front",
+      "scenario": "timing",
+      "method": "armwise_raw",
+      "controller": "BPC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.6372420777111096,
+      "bias_cm": -0.9097430272894227,
+      "bias_after_calibration_cm": -0.022629665676081552,
+      "coverage": 0.9716796875,
+      "coverage_mc95": [
+        0.9596234063379422,
+        0.9802102535227443
+      ],
+      "mean_width_cm": 7.392633209435265,
+      "lower_tail_miss_rate": 0.0166015625,
+      "upper_tail_miss_rate": 0.01171875,
+      "first_half_coverage": 0.970703125,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "timing",
+      "method": "armwise_raw",
+      "controller": "SMC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.6019759478462074,
+      "bias_cm": -0.8554301200685223,
+      "bias_after_calibration_cm": -0.025743611243904056,
+      "coverage": 0.9697265625,
+      "coverage_mc95": [
+        0.957350232848603,
+        0.978591776246615
+      ],
+      "mean_width_cm": 7.186445720764359,
+      "lower_tail_miss_rate": 0.017578125,
+      "upper_tail_miss_rate": 0.0126953125,
+      "first_half_coverage": 0.962890625,
+      "second_half_coverage": 0.9765625
+    },
+    {
+      "scope": "front",
+      "scenario": "timing",
+      "method": "armwise_raw",
+      "controller": "PIB",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0434820026179445,
+      "bias_cm": -1.3500860436076159,
+      "bias_after_calibration_cm": -0.02697648608065762,
+      "coverage": 0.9716796875,
+      "coverage_mc95": [
+        0.9596234063379422,
+        0.9802102535227443
+      ],
+      "mean_width_cm": 8.060082552012114,
+      "lower_tail_miss_rate": 0.0185546875,
+      "upper_tail_miss_rate": 0.009765625,
+      "first_half_coverage": 0.970703125,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "timing",
+      "method": "armwise_raw",
+      "controller": "BPC",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.6372420777111096,
+      "bias_cm": -0.9097430272894227,
+      "bias_after_calibration_cm": -0.03155645913406324,
+      "coverage": 0.97265625,
+      "coverage_mc95": [
+        0.9607644868075458,
+        0.9810149984358751
+      ],
+      "mean_width_cm": 7.494866718377394,
+      "lower_tail_miss_rate": 0.01953125,
+      "upper_tail_miss_rate": 0.0078125,
+      "first_half_coverage": 0.97265625,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "timing",
+      "method": "armwise_raw",
+      "controller": "SMC",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.6019759478462074,
+      "bias_cm": -0.8554301200685223,
+      "bias_after_calibration_cm": -0.034690130371874454,
+      "coverage": 0.970703125,
+      "coverage_mc95": [
+        0.9584853689978174,
+        0.9794024654801348
+      ],
+      "mean_width_cm": 7.337015216294255,
+      "lower_tail_miss_rate": 0.017578125,
+      "upper_tail_miss_rate": 0.01171875,
+      "first_half_coverage": 0.962890625,
+      "second_half_coverage": 0.978515625
+    },
+    {
+      "scope": "front",
+      "scenario": "timing",
+      "method": "armwise_raw",
+      "controller": "PIB",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0434820026179445,
+      "bias_cm": -1.3500860436076159,
+      "bias_after_calibration_cm": -0.034014166950468425,
+      "coverage": 0.978515625,
+      "coverage_mc95": [
+        0.9676845929397435,
+        0.9857698446000833
+      ],
+      "mean_width_cm": 8.487564538420562,
+      "lower_tail_miss_rate": 0.0146484375,
+      "upper_tail_miss_rate": 0.0068359375,
+      "first_half_coverage": 0.978515625,
+      "second_half_coverage": 0.978515625
+    },
+    {
+      "scope": "front",
+      "scenario": "clock",
+      "method": "raw",
+      "controller": "BPC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.7960304125064788,
+      "bias_cm": -0.8793542437107419,
+      "bias_after_calibration_cm": -0.8793542437107419,
+      "coverage": 0.904296875,
+      "coverage_mc95": [
+        0.8847377735302947,
+        0.9208339349217224
+      ],
+      "mean_width_cm": 6.737157888884074,
+      "lower_tail_miss_rate": 0.0126953125,
+      "upper_tail_miss_rate": 0.0830078125,
+      "first_half_coverage": 0.90234375,
+      "second_half_coverage": 0.90625
+    },
+    {
+      "scope": "front",
+      "scenario": "clock",
+      "method": "raw",
+      "controller": "SMC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.7660229736950386,
+      "bias_cm": -0.8256167706714473,
+      "bias_after_calibration_cm": -0.8256167706714473,
+      "coverage": 0.90625,
+      "coverage_mc95": [
+        0.8868476462866229,
+        0.9226157129308629
+      ],
+      "mean_width_cm": 6.662595064559958,
+      "lower_tail_miss_rate": 0.013671875,
+      "upper_tail_miss_rate": 0.080078125,
+      "first_half_coverage": 0.904296875,
+      "second_half_coverage": 0.908203125
+    },
+    {
+      "scope": "front",
+      "scenario": "clock",
+      "method": "raw",
+      "controller": "PIB",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0580405802483317,
+      "bias_cm": -1.3301150349147837,
+      "bias_after_calibration_cm": -1.3301150349147837,
+      "coverage": 0.880859375,
+      "coverage_mc95": [
+        0.859580163216655,
+        0.8992917360497378
+      ],
+      "mean_width_cm": 6.917336542348981,
+      "lower_tail_miss_rate": 0.0078125,
+      "upper_tail_miss_rate": 0.111328125,
+      "first_half_coverage": 0.880859375,
+      "second_half_coverage": 0.880859375
+    },
+    {
+      "scope": "front",
+      "scenario": "clock",
+      "method": "raw",
+      "controller": "BPC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.7960304125064788,
+      "bias_cm": -0.8793542437107419,
+      "bias_after_calibration_cm": 0.021378697313590118,
+      "coverage": 0.9677734375,
+      "coverage_mc95": [
+        0.9550881500366747,
+        0.9769622082930746
+      ],
+      "mean_width_cm": 8.371454469119847,
+      "lower_tail_miss_rate": 0.021484375,
+      "upper_tail_miss_rate": 0.0107421875,
+      "first_half_coverage": 0.962890625,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "clock",
+      "method": "raw",
+      "controller": "SMC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.7660229736950386,
+      "bias_cm": -0.8256167706714473,
+      "bias_after_calibration_cm": 0.017134713214182633,
+      "coverage": 0.9619140625,
+      "coverage_mc95": [
+        0.9483597021378062,
+        0.9720157038955369
+      ],
+      "mean_width_cm": 7.999558964696302,
+      "lower_tail_miss_rate": 0.0234375,
+      "upper_tail_miss_rate": 0.0146484375,
+      "first_half_coverage": 0.95703125,
+      "second_half_coverage": 0.966796875
+    },
+    {
+      "scope": "front",
+      "scenario": "clock",
+      "method": "raw",
+      "controller": "PIB",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0580405802483317,
+      "bias_cm": -1.3301150349147837,
+      "bias_after_calibration_cm": 0.00756819616611721,
+      "coverage": 0.96875,
+      "coverage_mc95": [
+        0.9562178669160148,
+        0.9777783167964686
+      ],
+      "mean_width_cm": 8.14184047529677,
+      "lower_tail_miss_rate": 0.0185546875,
+      "upper_tail_miss_rate": 0.0126953125,
+      "first_half_coverage": 0.96484375,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "clock",
+      "method": "raw",
+      "controller": "BPC",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.7960304125064788,
+      "bias_cm": -0.8793542437107419,
+      "bias_after_calibration_cm": 0.021378697313590118,
+      "coverage": 0.9677734375,
+      "coverage_mc95": [
+        0.9550881500366747,
+        0.9769622082930746
+      ],
+      "mean_width_cm": 8.371454469119847,
+      "lower_tail_miss_rate": 0.021484375,
+      "upper_tail_miss_rate": 0.0107421875,
+      "first_half_coverage": 0.962890625,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "clock",
+      "method": "raw",
+      "controller": "SMC",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.7660229736950386,
+      "bias_cm": -0.8256167706714473,
+      "bias_after_calibration_cm": 0.017134713214182633,
+      "coverage": 0.9619140625,
+      "coverage_mc95": [
+        0.9483597021378062,
+        0.9720157038955369
+      ],
+      "mean_width_cm": 7.999558964696302,
+      "lower_tail_miss_rate": 0.0234375,
+      "upper_tail_miss_rate": 0.0146484375,
+      "first_half_coverage": 0.95703125,
+      "second_half_coverage": 0.966796875
+    },
+    {
+      "scope": "front",
+      "scenario": "clock",
+      "method": "raw",
+      "controller": "PIB",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0580405802483317,
+      "bias_cm": -1.3301150349147837,
+      "bias_after_calibration_cm": 0.00756819616611721,
+      "coverage": 0.96875,
+      "coverage_mc95": [
+        0.9562178669160148,
+        0.9777783167964686
+      ],
+      "mean_width_cm": 8.14184047529677,
+      "lower_tail_miss_rate": 0.0185546875,
+      "upper_tail_miss_rate": 0.0126953125,
+      "first_half_coverage": 0.96484375,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "clock",
+      "method": "armwise_raw",
+      "controller": "BPC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 2.9146918983101924,
+      "bias_cm": -2.5536025765110653,
+      "bias_after_calibration_cm": -2.5536025765110653,
+      "coverage": 0.5673828125,
+      "coverage_mc95": [
+        0.5368416217958547,
+        0.5974203296128149
+      ],
+      "mean_width_cm": 5.686785989601025,
+      "lower_tail_miss_rate": 0.0009765625,
+      "upper_tail_miss_rate": 0.431640625,
+      "first_half_coverage": 0.5703125,
+      "second_half_coverage": 0.564453125
+    },
+    {
+      "scope": "front",
+      "scenario": "clock",
+      "method": "armwise_raw",
+      "controller": "SMC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 2.847414209533766,
+      "bias_cm": -2.4783790597564326,
+      "bias_after_calibration_cm": -2.4783790597564326,
+      "coverage": 0.5771484375,
+      "coverage_mc95": [
+        0.5466576265376245,
+        0.6070625786983884
+      ],
+      "mean_width_cm": 5.608304802652989,
+      "lower_tail_miss_rate": 0.0009765625,
+      "upper_tail_miss_rate": 0.421875,
+      "first_half_coverage": 0.587890625,
+      "second_half_coverage": 0.56640625
+    },
+    {
+      "scope": "front",
+      "scenario": "clock",
+      "method": "armwise_raw",
+      "controller": "PIB",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 3.276620134058765,
+      "bias_cm": -2.8655459052079326,
+      "bias_after_calibration_cm": -2.8655459052079326,
+      "coverage": 0.60546875,
+      "coverage_mc95": [
+        0.5751925897110286,
+        0.6349565516242801
+      ],
+      "mean_width_cm": 6.649279402761748,
+      "lower_tail_miss_rate": 0.0009765625,
+      "upper_tail_miss_rate": 0.3935546875,
+      "first_half_coverage": 0.62109375,
+      "second_half_coverage": 0.58984375
+    },
+    {
+      "scope": "front",
+      "scenario": "clock",
+      "method": "armwise_raw",
+      "controller": "BPC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 2.9146918983101924,
+      "bias_cm": -2.5536025765110653,
+      "bias_after_calibration_cm": -0.012786861156040247,
+      "coverage": 0.9716796875,
+      "coverage_mc95": [
+        0.9596234063379422,
+        0.9802102535227443
+      ],
+      "mean_width_cm": 7.507359092472635,
+      "lower_tail_miss_rate": 0.017578125,
+      "upper_tail_miss_rate": 0.0107421875,
+      "first_half_coverage": 0.96875,
+      "second_half_coverage": 0.974609375
+    },
+    {
+      "scope": "front",
+      "scenario": "clock",
+      "method": "armwise_raw",
+      "controller": "SMC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 2.847414209533766,
+      "bias_cm": -2.4783790597564326,
+      "bias_after_calibration_cm": -0.017985837006446535,
+      "coverage": 0.9658203125,
+      "coverage_mc95": [
+        0.9528362219560581,
+        0.9753224856082224
+      ],
+      "mean_width_cm": 7.201111596280748,
+      "lower_tail_miss_rate": 0.0205078125,
+      "upper_tail_miss_rate": 0.013671875,
+      "first_half_coverage": 0.962890625,
+      "second_half_coverage": 0.96875
+    },
+    {
+      "scope": "front",
+      "scenario": "clock",
+      "method": "armwise_raw",
+      "controller": "PIB",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 3.276620134058765,
+      "bias_cm": -2.8655459052079326,
+      "bias_after_calibration_cm": -0.009589071171487298,
+      "coverage": 0.9716796875,
+      "coverage_mc95": [
+        0.9596234063379422,
+        0.9802102535227443
+      ],
+      "mean_width_cm": 8.583412369670102,
+      "lower_tail_miss_rate": 0.015625,
+      "upper_tail_miss_rate": 0.0126953125,
+      "first_half_coverage": 0.96484375,
+      "second_half_coverage": 0.978515625
+    },
+    {
+      "scope": "front",
+      "scenario": "clock",
+      "method": "armwise_raw",
+      "controller": "BPC",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 2.9146918983101924,
+      "bias_cm": -2.5536025765110653,
+      "bias_after_calibration_cm": -1.6754160083557061,
+      "coverage": 0.9287109375,
+      "coverage_mc95": [
+        0.9112969887506032,
+        0.9429203542697725
+      ],
+      "mean_width_cm": 7.20659553725056,
+      "lower_tail_miss_rate": 0.001953125,
+      "upper_tail_miss_rate": 0.0693359375,
+      "first_half_coverage": 0.931640625,
+      "second_half_coverage": 0.92578125
+    },
+    {
+      "scope": "front",
+      "scenario": "clock",
+      "method": "armwise_raw",
+      "controller": "SMC",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 2.847414209533766,
+      "bias_cm": -2.4783790597564326,
+      "bias_after_calibration_cm": -1.6576390700597847,
+      "coverage": 0.9228515625,
+      "coverage_mc95": [
+        0.9048825451228125,
+        0.937659845601157
+      ],
+      "mean_width_cm": 7.05614548598312,
+      "lower_tail_miss_rate": 0.001953125,
+      "upper_tail_miss_rate": 0.0751953125,
+      "first_half_coverage": 0.921875,
+      "second_half_coverage": 0.923828125
+    },
+    {
+      "scope": "front",
+      "scenario": "clock",
+      "method": "armwise_raw",
+      "controller": "PIB",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 3.276620134058765,
+      "bias_cm": -2.8655459052079326,
+      "bias_after_calibration_cm": -1.5494740285507855,
+      "coverage": 0.9462890625,
+      "coverage_mc95": [
+        0.9307380286637327,
+        0.958504171245861
+      ],
+      "mean_width_cm": 8.255826405546001,
+      "lower_tail_miss_rate": 0.0029296875,
+      "upper_tail_miss_rate": 0.05078125,
+      "first_half_coverage": 0.943359375,
+      "second_half_coverage": 0.94921875
+    },
+    {
+      "scope": "front",
+      "scenario": "timing_interp",
+      "method": "raw",
+      "controller": "BPC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.7960304125064788,
+      "bias_cm": -0.8793542437107419,
+      "bias_after_calibration_cm": -0.8793542437107419,
+      "coverage": 0.904296875,
+      "coverage_mc95": [
+        0.8847377735302947,
+        0.9208339349217224
+      ],
+      "mean_width_cm": 6.737157888884074,
+      "lower_tail_miss_rate": 0.0126953125,
+      "upper_tail_miss_rate": 0.0830078125,
+      "first_half_coverage": 0.90234375,
+      "second_half_coverage": 0.90625
+    },
+    {
+      "scope": "front",
+      "scenario": "timing_interp",
+      "method": "raw",
+      "controller": "SMC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.7660229736950386,
+      "bias_cm": -0.8256167706714473,
+      "bias_after_calibration_cm": -0.8256167706714473,
+      "coverage": 0.90625,
+      "coverage_mc95": [
+        0.8868476462866229,
+        0.9226157129308629
+      ],
+      "mean_width_cm": 6.662595064559958,
+      "lower_tail_miss_rate": 0.013671875,
+      "upper_tail_miss_rate": 0.080078125,
+      "first_half_coverage": 0.904296875,
+      "second_half_coverage": 0.908203125
+    },
+    {
+      "scope": "front",
+      "scenario": "timing_interp",
+      "method": "raw",
+      "controller": "PIB",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0580405802483317,
+      "bias_cm": -1.3301150349147837,
+      "bias_after_calibration_cm": -1.3301150349147837,
+      "coverage": 0.880859375,
+      "coverage_mc95": [
+        0.859580163216655,
+        0.8992917360497378
+      ],
+      "mean_width_cm": 6.917336542348981,
+      "lower_tail_miss_rate": 0.0078125,
+      "upper_tail_miss_rate": 0.111328125,
+      "first_half_coverage": 0.880859375,
+      "second_half_coverage": 0.880859375
+    },
+    {
+      "scope": "front",
+      "scenario": "timing_interp",
+      "method": "raw",
+      "controller": "BPC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.7960304125064788,
+      "bias_cm": -0.8793542437107419,
+      "bias_after_calibration_cm": 0.021378697313590118,
+      "coverage": 0.9677734375,
+      "coverage_mc95": [
+        0.9550881500366747,
+        0.9769622082930746
+      ],
+      "mean_width_cm": 8.371454469119847,
+      "lower_tail_miss_rate": 0.021484375,
+      "upper_tail_miss_rate": 0.0107421875,
+      "first_half_coverage": 0.962890625,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "timing_interp",
+      "method": "raw",
+      "controller": "SMC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.7660229736950386,
+      "bias_cm": -0.8256167706714473,
+      "bias_after_calibration_cm": 0.017134713214182633,
+      "coverage": 0.9619140625,
+      "coverage_mc95": [
+        0.9483597021378062,
+        0.9720157038955369
+      ],
+      "mean_width_cm": 7.999558964696302,
+      "lower_tail_miss_rate": 0.0234375,
+      "upper_tail_miss_rate": 0.0146484375,
+      "first_half_coverage": 0.95703125,
+      "second_half_coverage": 0.966796875
+    },
+    {
+      "scope": "front",
+      "scenario": "timing_interp",
+      "method": "raw",
+      "controller": "PIB",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0580405802483317,
+      "bias_cm": -1.3301150349147837,
+      "bias_after_calibration_cm": 0.00756819616611721,
+      "coverage": 0.96875,
+      "coverage_mc95": [
+        0.9562178669160148,
+        0.9777783167964686
+      ],
+      "mean_width_cm": 8.14184047529677,
+      "lower_tail_miss_rate": 0.0185546875,
+      "upper_tail_miss_rate": 0.0126953125,
+      "first_half_coverage": 0.96484375,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "timing_interp",
+      "method": "raw",
+      "controller": "BPC",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.7960304125064788,
+      "bias_cm": -0.8793542437107419,
+      "bias_after_calibration_cm": 0.021378697313590118,
+      "coverage": 0.9677734375,
+      "coverage_mc95": [
+        0.9550881500366747,
+        0.9769622082930746
+      ],
+      "mean_width_cm": 8.371454469119847,
+      "lower_tail_miss_rate": 0.021484375,
+      "upper_tail_miss_rate": 0.0107421875,
+      "first_half_coverage": 0.962890625,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "timing_interp",
+      "method": "raw",
+      "controller": "SMC",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.7660229736950386,
+      "bias_cm": -0.8256167706714473,
+      "bias_after_calibration_cm": 0.017134713214182633,
+      "coverage": 0.9619140625,
+      "coverage_mc95": [
+        0.9483597021378062,
+        0.9720157038955369
+      ],
+      "mean_width_cm": 7.999558964696302,
+      "lower_tail_miss_rate": 0.0234375,
+      "upper_tail_miss_rate": 0.0146484375,
+      "first_half_coverage": 0.95703125,
+      "second_half_coverage": 0.966796875
+    },
+    {
+      "scope": "front",
+      "scenario": "timing_interp",
+      "method": "raw",
+      "controller": "PIB",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0580405802483317,
+      "bias_cm": -1.3301150349147837,
+      "bias_after_calibration_cm": 0.00756819616611721,
+      "coverage": 0.96875,
+      "coverage_mc95": [
+        0.9562178669160148,
+        0.9777783167964686
+      ],
+      "mean_width_cm": 8.14184047529677,
+      "lower_tail_miss_rate": 0.0185546875,
+      "upper_tail_miss_rate": 0.0126953125,
+      "first_half_coverage": 0.96484375,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "timing_interp",
+      "method": "armwise_raw",
+      "controller": "BPC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.6133461284364592,
+      "bias_cm": -0.9130408091840418,
+      "bias_after_calibration_cm": -0.9130408091840418,
+      "coverage": 0.8994140625,
+      "coverage_mc95": [
+        0.8794728394507054,
+        0.91636974208764
+      ],
+      "mean_width_cm": 5.760918735792873,
+      "lower_tail_miss_rate": 0.0078125,
+      "upper_tail_miss_rate": 0.0927734375,
+      "first_half_coverage": 0.900390625,
+      "second_half_coverage": 0.8984375
+    },
+    {
+      "scope": "front",
+      "scenario": "timing_interp",
+      "method": "armwise_raw",
+      "controller": "SMC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.5777533118663436,
+      "bias_cm": -0.8585431252852863,
+      "bias_after_calibration_cm": -0.8585431252852863,
+      "coverage": 0.9013671875,
+      "coverage_mc95": [
+        0.8815771788633225,
+        0.9181570534404916
+      ],
+      "mean_width_cm": 5.680235837811509,
+      "lower_tail_miss_rate": 0.0107421875,
+      "upper_tail_miss_rate": 0.087890625,
+      "first_half_coverage": 0.8984375,
+      "second_half_coverage": 0.904296875
+    },
+    {
+      "scope": "front",
+      "scenario": "timing_interp",
+      "method": "armwise_raw",
+      "controller": "PIB",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0296117151036777,
+      "bias_cm": -1.351857960428671,
+      "bias_after_calibration_cm": -1.351857960428671,
+      "coverage": 0.8720703125,
+      "coverage_mc95": [
+        0.8502128777491657,
+        0.8911465930726182
+      ],
+      "mean_width_cm": 6.725190782289648,
+      "lower_tail_miss_rate": 0.0048828125,
+      "upper_tail_miss_rate": 0.123046875,
+      "first_half_coverage": 0.888671875,
+      "second_half_coverage": 0.85546875
+    },
+    {
+      "scope": "front",
+      "scenario": "timing_interp",
+      "method": "armwise_raw",
+      "controller": "BPC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.6133461284364592,
+      "bias_cm": -0.9130408091840418,
+      "bias_after_calibration_cm": -0.034199618398815065,
+      "coverage": 0.970703125,
+      "coverage_mc95": [
+        0.9584853689978174,
+        0.9794024654801348
+      ],
+      "mean_width_cm": 7.320033027527809,
+      "lower_tail_miss_rate": 0.0166015625,
+      "upper_tail_miss_rate": 0.0126953125,
+      "first_half_coverage": 0.974609375,
+      "second_half_coverage": 0.966796875
+    },
+    {
+      "scope": "front",
+      "scenario": "timing_interp",
+      "method": "armwise_raw",
+      "controller": "SMC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.5777533118663436,
+      "bias_cm": -0.8585431252852863,
+      "bias_after_calibration_cm": -0.03703202724717559,
+      "coverage": 0.9716796875,
+      "coverage_mc95": [
+        0.9596234063379422,
+        0.9802102535227443
+      ],
+      "mean_width_cm": 7.018409863364833,
+      "lower_tail_miss_rate": 0.01953125,
+      "upper_tail_miss_rate": 0.0087890625,
+      "first_half_coverage": 0.97265625,
+      "second_half_coverage": 0.970703125
+    },
+    {
+      "scope": "front",
+      "scenario": "timing_interp",
+      "method": "armwise_raw",
+      "controller": "PIB",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0296117151036777,
+      "bias_cm": -1.351857960428671,
+      "bias_after_calibration_cm": -0.03609232045835784,
+      "coverage": 0.974609375,
+      "coverage_mc95": [
+        0.9630564079315762,
+        0.9826147280773134
+      ],
+      "mean_width_cm": 8.220824548394496,
+      "lower_tail_miss_rate": 0.015625,
+      "upper_tail_miss_rate": 0.009765625,
+      "first_half_coverage": 0.97265625,
+      "second_half_coverage": 0.9765625
+    },
+    {
+      "scope": "front",
+      "scenario": "timing_interp",
+      "method": "armwise_raw",
+      "controller": "BPC",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.6133461284364592,
+      "bias_cm": -0.9130408091840418,
+      "bias_after_calibration_cm": -0.03485424102868251,
+      "coverage": 0.97265625,
+      "coverage_mc95": [
+        0.9607644868075458,
+        0.9810149984358751
+      ],
+      "mean_width_cm": 7.300540468332409,
+      "lower_tail_miss_rate": 0.0185546875,
+      "upper_tail_miss_rate": 0.0087890625,
+      "first_half_coverage": 0.974609375,
+      "second_half_coverage": 0.970703125
+    },
+    {
+      "scope": "front",
+      "scenario": "timing_interp",
+      "method": "armwise_raw",
+      "controller": "SMC",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.5777533118663436,
+      "bias_cm": -0.8585431252852863,
+      "bias_after_calibration_cm": -0.03780313558863866,
+      "coverage": 0.97265625,
+      "coverage_mc95": [
+        0.9607644868075458,
+        0.9810149984358751
+      ],
+      "mean_width_cm": 7.146646246354738,
+      "lower_tail_miss_rate": 0.0185546875,
+      "upper_tail_miss_rate": 0.0087890625,
+      "first_half_coverage": 0.97265625,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "timing_interp",
+      "method": "armwise_raw",
+      "controller": "PIB",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0296117151036777,
+      "bias_cm": -1.351857960428671,
+      "bias_after_calibration_cm": -0.035786083771523564,
+      "coverage": 0.974609375,
+      "coverage_mc95": [
+        0.9630564079315762,
+        0.9826147280773134
+      ],
+      "mean_width_cm": 8.350078900234003,
+      "lower_tail_miss_rate": 0.017578125,
+      "upper_tail_miss_rate": 0.0078125,
+      "first_half_coverage": 0.97265625,
+      "second_half_coverage": 0.9765625
+    },
+    {
+      "scope": "front",
+      "scenario": "clock_interp",
+      "method": "raw",
+      "controller": "BPC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.7960304125064788,
+      "bias_cm": -0.8793542437107419,
+      "bias_after_calibration_cm": -0.8793542437107419,
+      "coverage": 0.904296875,
+      "coverage_mc95": [
+        0.8847377735302947,
+        0.9208339349217224
+      ],
+      "mean_width_cm": 6.737157888884074,
+      "lower_tail_miss_rate": 0.0126953125,
+      "upper_tail_miss_rate": 0.0830078125,
+      "first_half_coverage": 0.90234375,
+      "second_half_coverage": 0.90625
+    },
+    {
+      "scope": "front",
+      "scenario": "clock_interp",
+      "method": "raw",
+      "controller": "SMC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.7660229736950386,
+      "bias_cm": -0.8256167706714473,
+      "bias_after_calibration_cm": -0.8256167706714473,
+      "coverage": 0.90625,
+      "coverage_mc95": [
+        0.8868476462866229,
+        0.9226157129308629
+      ],
+      "mean_width_cm": 6.662595064559958,
+      "lower_tail_miss_rate": 0.013671875,
+      "upper_tail_miss_rate": 0.080078125,
+      "first_half_coverage": 0.904296875,
+      "second_half_coverage": 0.908203125
+    },
+    {
+      "scope": "front",
+      "scenario": "clock_interp",
+      "method": "raw",
+      "controller": "PIB",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0580405802483317,
+      "bias_cm": -1.3301150349147837,
+      "bias_after_calibration_cm": -1.3301150349147837,
+      "coverage": 0.880859375,
+      "coverage_mc95": [
+        0.859580163216655,
+        0.8992917360497378
+      ],
+      "mean_width_cm": 6.917336542348981,
+      "lower_tail_miss_rate": 0.0078125,
+      "upper_tail_miss_rate": 0.111328125,
+      "first_half_coverage": 0.880859375,
+      "second_half_coverage": 0.880859375
+    },
+    {
+      "scope": "front",
+      "scenario": "clock_interp",
+      "method": "raw",
+      "controller": "BPC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.7960304125064788,
+      "bias_cm": -0.8793542437107419,
+      "bias_after_calibration_cm": 0.021378697313590118,
+      "coverage": 0.9677734375,
+      "coverage_mc95": [
+        0.9550881500366747,
+        0.9769622082930746
+      ],
+      "mean_width_cm": 8.371454469119847,
+      "lower_tail_miss_rate": 0.021484375,
+      "upper_tail_miss_rate": 0.0107421875,
+      "first_half_coverage": 0.962890625,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "clock_interp",
+      "method": "raw",
+      "controller": "SMC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.7660229736950386,
+      "bias_cm": -0.8256167706714473,
+      "bias_after_calibration_cm": 0.017134713214182633,
+      "coverage": 0.9619140625,
+      "coverage_mc95": [
+        0.9483597021378062,
+        0.9720157038955369
+      ],
+      "mean_width_cm": 7.999558964696302,
+      "lower_tail_miss_rate": 0.0234375,
+      "upper_tail_miss_rate": 0.0146484375,
+      "first_half_coverage": 0.95703125,
+      "second_half_coverage": 0.966796875
+    },
+    {
+      "scope": "front",
+      "scenario": "clock_interp",
+      "method": "raw",
+      "controller": "PIB",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0580405802483317,
+      "bias_cm": -1.3301150349147837,
+      "bias_after_calibration_cm": 0.00756819616611721,
+      "coverage": 0.96875,
+      "coverage_mc95": [
+        0.9562178669160148,
+        0.9777783167964686
+      ],
+      "mean_width_cm": 8.14184047529677,
+      "lower_tail_miss_rate": 0.0185546875,
+      "upper_tail_miss_rate": 0.0126953125,
+      "first_half_coverage": 0.96484375,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "clock_interp",
+      "method": "raw",
+      "controller": "BPC",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 1.7960304125064788,
+      "bias_cm": -0.8793542437107419,
+      "bias_after_calibration_cm": 0.021378697313590118,
+      "coverage": 0.9677734375,
+      "coverage_mc95": [
+        0.9550881500366747,
+        0.9769622082930746
+      ],
+      "mean_width_cm": 8.371454469119847,
+      "lower_tail_miss_rate": 0.021484375,
+      "upper_tail_miss_rate": 0.0107421875,
+      "first_half_coverage": 0.962890625,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "clock_interp",
+      "method": "raw",
+      "controller": "SMC",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 1.7660229736950386,
+      "bias_cm": -0.8256167706714473,
+      "bias_after_calibration_cm": 0.017134713214182633,
+      "coverage": 0.9619140625,
+      "coverage_mc95": [
+        0.9483597021378062,
+        0.9720157038955369
+      ],
+      "mean_width_cm": 7.999558964696302,
+      "lower_tail_miss_rate": 0.0234375,
+      "upper_tail_miss_rate": 0.0146484375,
+      "first_half_coverage": 0.95703125,
+      "second_half_coverage": 0.966796875
+    },
+    {
+      "scope": "front",
+      "scenario": "clock_interp",
+      "method": "raw",
+      "controller": "PIB",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.0580405802483317,
+      "bias_cm": -1.3301150349147837,
+      "bias_after_calibration_cm": 0.00756819616611721,
+      "coverage": 0.96875,
+      "coverage_mc95": [
+        0.9562178669160148,
+        0.9777783167964686
+      ],
+      "mean_width_cm": 8.14184047529677,
+      "lower_tail_miss_rate": 0.0185546875,
+      "upper_tail_miss_rate": 0.0126953125,
+      "first_half_coverage": 0.96484375,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "clock_interp",
+      "method": "armwise_raw",
+      "controller": "BPC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 2.1679338679586397,
+      "bias_cm": -1.72329925354689,
+      "bias_after_calibration_cm": -1.72329925354689,
+      "coverage": 0.787109375,
+      "coverage_mc95": [
+        0.7609879477634379,
+        0.8110847147604582
+      ],
+      "mean_width_cm": 5.680184086650252,
+      "lower_tail_miss_rate": 0.001953125,
+      "upper_tail_miss_rate": 0.2109375,
+      "first_half_coverage": 0.796875,
+      "second_half_coverage": 0.77734375
+    },
+    {
+      "scope": "front",
+      "scenario": "clock_interp",
+      "method": "armwise_raw",
+      "controller": "SMC",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 2.110568119943252,
+      "bias_cm": -1.6542159386172417,
+      "bias_after_calibration_cm": -1.6542159386172417,
+      "coverage": 0.7978515625,
+      "coverage_mc95": [
+        0.7721614642601465,
+        0.8213152774738274
+      ],
+      "mean_width_cm": 5.602376570534091,
+      "lower_tail_miss_rate": 0.001953125,
+      "upper_tail_miss_rate": 0.2001953125,
+      "first_half_coverage": 0.8046875,
+      "second_half_coverage": 0.791015625
+    },
+    {
+      "scope": "front",
+      "scenario": "clock_interp",
+      "method": "armwise_raw",
+      "controller": "PIB",
+      "interval": "observable_t",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.6073322171527664,
+      "bias_cm": -2.1286056637961206,
+      "bias_after_calibration_cm": -2.1286056637961206,
+      "coverage": 0.7744140625,
+      "coverage_mc95": [
+        0.7478157301904177,
+        0.7989612023579321
+      ],
+      "mean_width_cm": 6.647812463388364,
+      "lower_tail_miss_rate": 0.0009765625,
+      "upper_tail_miss_rate": 0.224609375,
+      "first_half_coverage": 0.7890625,
+      "second_half_coverage": 0.759765625
+    },
+    {
+      "scope": "front",
+      "scenario": "clock_interp",
+      "method": "armwise_raw",
+      "controller": "BPC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 2.1679338679586397,
+      "bias_cm": -1.72329925354689,
+      "bias_after_calibration_cm": -0.02220461114202587,
+      "coverage": 0.970703125,
+      "coverage_mc95": [
+        0.9584853689978174,
+        0.9794024654801348
+      ],
+      "mean_width_cm": 7.070506882772616,
+      "lower_tail_miss_rate": 0.0166015625,
+      "upper_tail_miss_rate": 0.0126953125,
+      "first_half_coverage": 0.96875,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "clock_interp",
+      "method": "armwise_raw",
+      "controller": "SMC",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 2.110568119943252,
+      "bias_cm": -1.6542159386172417,
+      "bias_after_calibration_cm": -0.025412348915191514,
+      "coverage": 0.96875,
+      "coverage_mc95": [
+        0.9562178669160148,
+        0.9777783167964686
+      ],
+      "mean_width_cm": 7.0007786989510405,
+      "lower_tail_miss_rate": 0.0185546875,
+      "upper_tail_miss_rate": 0.0126953125,
+      "first_half_coverage": 0.96484375,
+      "second_half_coverage": 0.97265625
+    },
+    {
+      "scope": "front",
+      "scenario": "clock_interp",
+      "method": "armwise_raw",
+      "controller": "PIB",
+      "interval": "matched_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.6073322171527664,
+      "bias_cm": -2.1286056637961206,
+      "bias_after_calibration_cm": -0.01844274265736002,
+      "coverage": 0.974609375,
+      "coverage_mc95": [
+        0.9630564079315762,
+        0.9826147280773134
+      ],
+      "mean_width_cm": 8.282187309848426,
+      "lower_tail_miss_rate": 0.013671875,
+      "upper_tail_miss_rate": 0.01171875,
+      "first_half_coverage": 0.970703125,
+      "second_half_coverage": 0.978515625
+    },
+    {
+      "scope": "front",
+      "scenario": "clock_interp",
+      "method": "armwise_raw",
+      "controller": "BPC",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 150.9282572436939,
+      "rmse_cm": 2.1679338679586397,
+      "bias_cm": -1.72329925354689,
+      "bias_after_calibration_cm": -0.845112685391531,
+      "coverage": 0.962890625,
+      "coverage_mc95": [
+        0.949475631337364,
+        0.9728456000787136
+      ],
+      "mean_width_cm": 7.198229257170845,
+      "lower_tail_miss_rate": 0.005859375,
+      "upper_tail_miss_rate": 0.03125,
+      "first_half_coverage": 0.962890625,
+      "second_half_coverage": 0.962890625
+    },
+    {
+      "scope": "front",
+      "scenario": "clock_interp",
+      "method": "armwise_raw",
+      "controller": "SMC",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 153.79053477845054,
+      "rmse_cm": 2.110568119943252,
+      "bias_cm": -1.6542159386172417,
+      "bias_after_calibration_cm": -0.8334759489205941,
+      "coverage": 0.962890625,
+      "coverage_mc95": [
+        0.949475631337364,
+        0.9728456000787136
+      ],
+      "mean_width_cm": 7.048686820704117,
+      "lower_tail_miss_rate": 0.005859375,
+      "upper_tail_miss_rate": 0.03125,
+      "first_half_coverage": 0.962890625,
+      "second_half_coverage": 0.962890625
+    },
+    {
+      "scope": "front",
+      "scenario": "clock_interp",
+      "method": "armwise_raw",
+      "controller": "PIB",
+      "interval": "aligned_calibration",
+      "replays": 1024,
+      "reference_benefit_cm": 139.32159776544603,
+      "rmse_cm": 2.6073322171527664,
+      "bias_cm": -2.1286056637961206,
+      "bias_after_calibration_cm": -0.8125337871389735,
+      "coverage": 0.96875,
+      "coverage_mc95": [
+        0.9562178669160148,
+        0.9777783167964686
+      ],
+      "mean_width_cm": 8.254005035728229,
+      "lower_tail_miss_rate": 0.0078125,
+      "upper_tail_miss_rate": 0.0234375,
+      "first_half_coverage": 0.966796875,
+      "second_half_coverage": 0.970703125
+    }
+  ],
+  "paired_mse": [
+    {
+      "scenario": "design",
+      "controller": "BPC",
+      "mse_difference_cm2": -0.7439335683080246,
+      "paired_mc95_cm2": [
+        -0.8675753319432791,
+        -0.6202918046727701
+      ]
+    },
+    {
+      "scenario": "design",
+      "controller": "SMC",
+      "mse_difference_cm2": -0.7440352764782077,
+      "paired_mc95_cm2": [
+        -0.8655894680593609,
+        -0.6224810848970544
+      ]
+    },
+    {
+      "scenario": "design",
+      "controller": "PIB",
+      "mse_difference_cm2": -0.22609513783119617,
+      "paired_mc95_cm2": [
+        -0.32505052569425774,
+        -0.1271397499681346
+      ]
+    },
+    {
+      "scenario": "imu",
+      "controller": "BPC",
+      "mse_difference_cm2": -0.736796950514059,
+      "paired_mc95_cm2": [
+        -0.8579622968067511,
+        -0.615631604221367
+      ]
+    },
+    {
+      "scenario": "imu",
+      "controller": "SMC",
+      "mse_difference_cm2": -0.7361496893706574,
+      "paired_mc95_cm2": [
+        -0.8553233393702435,
+        -0.6169760393710713
+      ]
+    },
+    {
+      "scenario": "imu",
+      "controller": "PIB",
+      "mse_difference_cm2": -0.23159164602760246,
+      "paired_mc95_cm2": [
+        -0.32727764780783836,
+        -0.13590564424736656
+      ]
+    },
+    {
+      "scenario": "response",
+      "controller": "BPC",
+      "mse_difference_cm2": -0.6579099773820836,
+      "paired_mc95_cm2": [
+        -0.8227414859237792,
+        -0.4930784688403879
+      ]
+    },
+    {
+      "scenario": "response",
+      "controller": "SMC",
+      "mse_difference_cm2": -0.6632934936310757,
+      "paired_mc95_cm2": [
+        -0.8241241490747228,
+        -0.5024628381874287
+      ]
+    },
+    {
+      "scenario": "response",
+      "controller": "PIB",
+      "mse_difference_cm2": -0.14338946649201945,
+      "paired_mc95_cm2": [
+        -0.28945059629392933,
+        0.002671663309890465
+      ]
+    },
+    {
+      "scenario": "joint",
+      "controller": "BPC",
+      "mse_difference_cm2": -0.6470435566761634,
+      "paired_mc95_cm2": [
+        -0.8079358226265286,
+        -0.4861512907257982
+      ]
+    },
+    {
+      "scenario": "joint",
+      "controller": "SMC",
+      "mse_difference_cm2": -0.6518211769863759,
+      "paired_mc95_cm2": [
+        -0.8088789744654867,
+        -0.494763379507265
+      ]
+    },
+    {
+      "scenario": "joint",
+      "controller": "PIB",
+      "mse_difference_cm2": -0.1459378138099703,
+      "paired_mc95_cm2": [
+        -0.2871429644031265,
+        -0.004732663216814176
+      ]
+    },
+    {
+      "scenario": "timing",
+      "controller": "BPC",
+      "mse_difference_cm2": -0.5451636216203999,
+      "paired_mc95_cm2": [
+        -0.6963592626836926,
+        -0.39396798055710713
+      ]
+    },
+    {
+      "scenario": "timing",
+      "controller": "SMC",
+      "mse_difference_cm2": -0.5525102061409124,
+      "paired_mc95_cm2": [
+        -0.7002915052560648,
+        -0.40472890702576003
+      ]
+    },
+    {
+      "scenario": "timing",
+      "controller": "PIB",
+      "mse_difference_cm2": -0.05971233492544348,
+      "paired_mc95_cm2": [
+        -0.18886963950892108,
+        0.06944496965803412
+      ]
+    },
+    {
+      "scenario": "clock",
+      "controller": "BPC",
+      "mse_difference_cm2": 5.269703619426882,
+      "paired_mc95_cm2": [
+        4.936347082238671,
+        5.6030601566150935
+      ]
+    },
+    {
+      "scenario": "clock",
+      "controller": "SMC",
+      "mse_difference_cm2": 4.988930537036135,
+      "paired_mc95_cm2": [
+        4.66049508149502,
+        5.317365992577251
+      ]
+    },
+    {
+      "scenario": "clock",
+      "controller": "PIB",
+      "mse_difference_cm2": 6.500708472970392,
+      "paired_mc95_cm2": [
+        6.135442792011669,
+        6.865974153929115
+      ]
+    },
+    {
+      "scenario": "timing_interp",
+      "controller": "BPC",
+      "mse_difference_cm2": -0.6228395125072804,
+      "paired_mc95_cm2": [
+        -0.7835832291841477,
+        -0.46209579583041316
+      ]
+    },
+    {
+      "scenario": "timing_interp",
+      "controller": "SMC",
+      "mse_difference_cm2": -0.6295316305134498,
+      "paired_mc95_cm2": [
+        -0.7865164865018078,
+        -0.47254677452509186
+      ]
+    },
+    {
+      "scenario": "timing_interp",
+      "controller": "PIB",
+      "mse_difference_cm2": -0.11620731586279717,
+      "paired_mc95_cm2": [
+        -0.2568839024310847,
+        0.024469270705490404
+      ]
+    },
+    {
+      "scenario": "clock_interp",
+      "controller": "BPC",
+      "mse_difference_cm2": 1.4742120131939171,
+      "paired_mc95_cm2": [
+        1.2672203988683506,
+        1.6812036275194837
+      ]
+    },
+    {
+      "scenario": "clock_interp",
+      "controller": "SMC",
+      "mse_difference_cm2": 1.3356606453021285,
+      "paired_mc95_cm2": [
+        1.1329357549442152,
+        1.5383855356600418
+      ]
+    },
+    {
+      "scenario": "clock_interp",
+      "controller": "PIB",
+      "mse_difference_cm2": 2.562650260653871,
+      "paired_mc95_cm2": [
+        2.3434930704937362,
+        2.781807450814006
+      ]
+    }
+  ]
+}

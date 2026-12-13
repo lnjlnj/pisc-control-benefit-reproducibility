@@ -1,0 +1,3 @@
+# Preserve the exact source/data bytes checked by manifest.json on every platform.
+# This disables automatic line-ending conversion, not ordinary text diffs.
+* -text

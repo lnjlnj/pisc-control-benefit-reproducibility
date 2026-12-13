@@ -1,0 +1,422 @@
+[
+  {
+    "example": "example_imu1_BPC.json",
+    "method": "raw",
+    "output": {
+      "method": "raw",
+      "estimate_m": 1.3671729765790863,
+      "observed_records": 108,
+      "source_response_training_records": null,
+      "target_actual_records": 108,
+      "ideal_paired_development_labels": 0,
+      "scope": "pooled",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "example_imu1_BPC.json",
+    "method": "uge_p",
+    "output": {
+      "method": "uge_p",
+      "estimate_m": 1.3141727641198653,
+      "observed_records": 108,
+      "source_response_training_records": null,
+      "target_actual_records": 108,
+      "ideal_paired_development_labels": 0,
+      "scope": "pooled",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "example_imu1_BPC.json",
+    "method": "pca1",
+    "output": {
+      "method": "pca1",
+      "estimate_m": 1.37328024340393,
+      "observed_records": 108,
+      "source_response_training_records": null,
+      "target_actual_records": 108,
+      "ideal_paired_development_labels": 0,
+      "scope": "pooled",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "example_imu1_BPC.json",
+    "method": "raw_geometry",
+    "output": {
+      "method": "raw_geometry",
+      "estimate_m": 1.3362574855847411,
+      "observed_records": 108,
+      "source_response_training_records": null,
+      "target_actual_records": 108,
+      "ideal_paired_development_labels": 0,
+      "scope": "pooled",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "example_imu1_BPC.json",
+    "method": "uge_p_l1cap2",
+    "output": {
+      "method": "uge_p_l1cap2",
+      "estimate_m": 1.3668042163073524,
+      "observed_records": 108,
+      "source_response_training_records": null,
+      "target_actual_records": 108,
+      "ideal_paired_development_labels": 0,
+      "scope": "pooled",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "example_imu1_BPC.json",
+    "method": "armwise_pca",
+    "output": {
+      "method": "armwise_pca",
+      "estimate_m": 1.31865928283131,
+      "observed_records": 108,
+      "source_response_training_records": null,
+      "target_actual_records": 108,
+      "ideal_paired_development_labels": 0,
+      "scope": "pooled",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "example_imu1_BPC.json",
+    "method": "armwise_raw",
+    "output": {
+      "method": "armwise_raw",
+      "estimate_m": 1.3384420117076241,
+      "observed_records": 108,
+      "source_response_training_records": null,
+      "target_actual_records": 108,
+      "ideal_paired_development_labels": 0,
+      "scope": "pooled",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "example_imu1_SMC.json",
+    "method": "raw",
+    "output": {
+      "method": "raw",
+      "estimate_m": 1.409992998343774,
+      "observed_records": 108,
+      "source_response_training_records": null,
+      "target_actual_records": 108,
+      "ideal_paired_development_labels": 0,
+      "scope": "pooled",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "example_imu1_SMC.json",
+    "method": "uge_p",
+    "output": {
+      "method": "uge_p",
+      "estimate_m": 1.36107286231566,
+      "observed_records": 108,
+      "source_response_training_records": null,
+      "target_actual_records": 108,
+      "ideal_paired_development_labels": 0,
+      "scope": "pooled",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "example_imu1_SMC.json",
+    "method": "pca1",
+    "output": {
+      "method": "pca1",
+      "estimate_m": 1.418348496592791,
+      "observed_records": 108,
+      "source_response_training_records": null,
+      "target_actual_records": 108,
+      "ideal_paired_development_labels": 0,
+      "scope": "pooled",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "example_imu1_SMC.json",
+    "method": "raw_geometry",
+    "output": {
+      "method": "raw_geometry",
+      "estimate_m": 1.3813268801766132,
+      "observed_records": 108,
+      "source_response_training_records": null,
+      "target_actual_records": 108,
+      "ideal_paired_development_labels": 0,
+      "scope": "pooled",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "example_imu1_SMC.json",
+    "method": "uge_p_l1cap2",
+    "output": {
+      "method": "uge_p_l1cap2",
+      "estimate_m": 1.4107370054074115,
+      "observed_records": 108,
+      "source_response_training_records": null,
+      "target_actual_records": 108,
+      "ideal_paired_development_labels": 0,
+      "scope": "pooled",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "example_imu1_SMC.json",
+    "method": "armwise_pca",
+    "output": {
+      "method": "armwise_pca",
+      "estimate_m": 1.362026510235631,
+      "observed_records": 108,
+      "source_response_training_records": null,
+      "target_actual_records": 108,
+      "ideal_paired_development_labels": 0,
+      "scope": "pooled",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "example_imu1_SMC.json",
+    "method": "armwise_raw",
+    "output": {
+      "method": "armwise_raw",
+      "estimate_m": 1.3815462189411112,
+      "observed_records": 108,
+      "source_response_training_records": null,
+      "target_actual_records": 108,
+      "ideal_paired_development_labels": 0,
+      "scope": "pooled",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "example_imu1_PIB.json",
+    "method": "raw",
+    "output": {
+      "method": "raw",
+      "estimate_m": 1.2033409682041494,
+      "observed_records": 108,
+      "source_response_training_records": null,
+      "target_actual_records": 108,
+      "ideal_paired_development_labels": 0,
+      "scope": "pooled",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "example_imu1_PIB.json",
+    "method": "uge_p",
+    "output": {
+      "method": "uge_p",
+      "estimate_m": 1.1485150265751052,
+      "observed_records": 108,
+      "source_response_training_records": null,
+      "target_actual_records": 108,
+      "ideal_paired_development_labels": 0,
+      "scope": "pooled",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "example_imu1_PIB.json",
+    "method": "pca1",
+    "output": {
+      "method": "pca1",
+      "estimate_m": 1.2037310131675611,
+      "observed_records": 108,
+      "source_response_training_records": null,
+      "target_actual_records": 108,
+      "ideal_paired_development_labels": 0,
+      "scope": "pooled",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "example_imu1_PIB.json",
+    "method": "raw_geometry",
+    "output": {
+      "method": "raw_geometry",
+      "estimate_m": 1.1698862043133404,
+      "observed_records": 108,
+      "source_response_training_records": null,
+      "target_actual_records": 108,
+      "ideal_paired_development_labels": 0,
+      "scope": "pooled",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "example_imu1_PIB.json",
+    "method": "uge_p_l1cap2",
+    "output": {
+      "method": "uge_p_l1cap2",
+      "estimate_m": 1.2032601346564384,
+      "observed_records": 108,
+      "source_response_training_records": null,
+      "target_actual_records": 108,
+      "ideal_paired_development_labels": 0,
+      "scope": "pooled",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "example_imu1_PIB.json",
+    "method": "armwise_pca",
+    "output": {
+      "method": "armwise_pca",
+      "estimate_m": 1.1477770993494236,
+      "observed_records": 108,
+      "source_response_training_records": null,
+      "target_actual_records": 108,
+      "ideal_paired_development_labels": 0,
+      "scope": "pooled",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "example_imu1_PIB.json",
+    "method": "armwise_raw",
+    "output": {
+      "method": "armwise_raw",
+      "estimate_m": 1.1689109439274605,
+      "observed_records": 108,
+      "source_response_training_records": null,
+      "target_actual_records": 108,
+      "ideal_paired_development_labels": 0,
+      "scope": "pooled",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "transfer_v0_b0_BPC.json",
+    "method": "raw",
+    "output": {
+      "method": "raw",
+      "estimate_m": 1.4825970215760016,
+      "observed_records": 108,
+      "source_response_training_records": 96,
+      "target_actual_records": 12,
+      "ideal_paired_development_labels": 0,
+      "scope": "held_vehicle_and_input",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "transfer_v0_b0_BPC.json",
+    "method": "armwise_raw",
+    "output": {
+      "method": "armwise_raw",
+      "estimate_m": 1.330074233809872,
+      "observed_records": 108,
+      "source_response_training_records": 96,
+      "target_actual_records": 12,
+      "ideal_paired_development_labels": 0,
+      "scope": "held_vehicle_and_input",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "transfer_v0_b0_BPC.json",
+    "method": "armwise_pca",
+    "output": {
+      "method": "armwise_pca",
+      "estimate_m": 1.3542928227520592,
+      "observed_records": 108,
+      "source_response_training_records": 96,
+      "target_actual_records": 12,
+      "ideal_paired_development_labels": 0,
+      "scope": "held_vehicle_and_input",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "transfer_v0_b4_BPC.json",
+    "method": "raw",
+    "output": {
+      "method": "raw",
+      "estimate_m": 0.9330652470438934,
+      "observed_records": 108,
+      "source_response_training_records": 96,
+      "target_actual_records": 12,
+      "ideal_paired_development_labels": 0,
+      "scope": "held_vehicle_and_input",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "transfer_v0_b4_BPC.json",
+    "method": "armwise_raw",
+    "output": {
+      "method": "armwise_raw",
+      "estimate_m": 0.9338211302410088,
+      "observed_records": 108,
+      "source_response_training_records": 96,
+      "target_actual_records": 12,
+      "ideal_paired_development_labels": 0,
+      "scope": "held_vehicle_and_input",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "transfer_v0_b4_BPC.json",
+    "method": "armwise_pca",
+    "output": {
+      "method": "armwise_pca",
+      "estimate_m": 0.9445716313731827,
+      "observed_records": 108,
+      "source_response_training_records": 96,
+      "target_actual_records": 12,
+      "ideal_paired_development_labels": 0,
+      "scope": "held_vehicle_and_input",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "transfer_v2_b5_BPC.json",
+    "method": "raw",
+    "output": {
+      "method": "raw",
+      "estimate_m": 1.3382763107901199,
+      "observed_records": 108,
+      "source_response_training_records": 96,
+      "target_actual_records": 12,
+      "ideal_paired_development_labels": 0,
+      "scope": "held_vehicle_and_input",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "transfer_v2_b5_BPC.json",
+    "method": "armwise_raw",
+    "output": {
+      "method": "armwise_raw",
+      "estimate_m": 1.3075736872258217,
+      "observed_records": 108,
+      "source_response_training_records": 96,
+      "target_actual_records": 12,
+      "ideal_paired_development_labels": 0,
+      "scope": "held_vehicle_and_input",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  },
+  {
+    "example": "transfer_v2_b5_BPC.json",
+    "method": "armwise_pca",
+    "output": {
+      "method": "armwise_pca",
+      "estimate_m": 1.2834063021660698,
+      "observed_records": 108,
+      "source_response_training_records": 96,
+      "target_actual_records": 12,
+      "ideal_paired_development_labels": 0,
+      "scope": "held_vehicle_and_input",
+      "interpretation": "Correction uses actual assigned outcomes; PCA representation alone is unsupervised. No deployment confidence interval is asserted."
+    }
+  }
+]

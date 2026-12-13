@@ -1,0 +1,384 @@
+{
+  "status": "passed",
+  "date": "2026-12-13",
+  "scope": "Portable command execution, numerical comparisons and archived-data integrity.",
+  "commands": [
+    {
+      "action": "verify",
+      "exit_code": 0,
+      "elapsed_s": 0.26
+    },
+    {
+      "action": "smoke",
+      "exit_code": 0,
+      "elapsed_s": 7.227
+    },
+    {
+      "action": "generalization-smoke",
+      "exit_code": 0,
+      "elapsed_s": 10.932
+    },
+    {
+      "action": "summary",
+      "exit_code": 0,
+      "elapsed_s": 4.452
+    },
+    {
+      "action": "generalization-summary",
+      "exit_code": 0,
+      "elapsed_s": 20.154
+    },
+    {
+      "action": "figures",
+      "exit_code": 0,
+      "elapsed_s": 5.1
+    },
+    {
+      "action": "characterization",
+      "exit_code": 0,
+      "elapsed_s": 0.882
+    },
+    {
+      "action": "mass-inertia",
+      "exit_code": 0,
+      "elapsed_s": 0.747
+    },
+    {
+      "action": "exclusion",
+      "exit_code": 0,
+      "elapsed_s": 18.901
+    }
+  ],
+  "csv_numerical_comparison": {
+    "status": "passed",
+    "checks": [
+      {
+        "name": "summary baseline_summary.csv",
+        "rows": 108,
+        "numeric_values": 648,
+        "max_absolute_difference": 1.4210854715202004e-13
+      },
+      {
+        "name": "summary interval_summary.csv",
+        "rows": 216,
+        "numeric_values": 1944,
+        "max_absolute_difference": 1.4210854715202004e-14
+      },
+      {
+        "name": "summary regional_summary.csv",
+        "rows": 108,
+        "numeric_values": 324,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "generalization-summary interval_summary",
+        "rows": 576,
+        "numeric_values": 24192,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "generalization-summary point_summary",
+        "rows": 504,
+        "numeric_values": 13608,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "generalization-summary paired_mse_vs_primary",
+        "rows": 504,
+        "numeric_values": 7560,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "smoke rear interval_replays",
+        "rows": 216,
+        "numeric_values": 1728,
+        "max_absolute_difference": 4.440892098500626e-16
+      },
+      {
+        "name": "smoke rear baseline_replays",
+        "rows": 108,
+        "numeric_values": 324,
+        "max_absolute_difference": 4.440892098500626e-16
+      },
+      {
+        "name": "smoke rear regional_diagnostics",
+        "rows": 108,
+        "numeric_values": 432,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "generalization-smoke rear interval_replays",
+        "rows": 576,
+        "numeric_values": 4608,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "generalization-smoke rear point_replays",
+        "rows": 504,
+        "numeric_values": 2520,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "smoke middle interval_replays",
+        "rows": 216,
+        "numeric_values": 1728,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "smoke middle baseline_replays",
+        "rows": 108,
+        "numeric_values": 324,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "smoke middle regional_diagnostics",
+        "rows": 108,
+        "numeric_values": 432,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "generalization-smoke middle interval_replays",
+        "rows": 576,
+        "numeric_values": 4608,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "generalization-smoke middle point_replays",
+        "rows": 504,
+        "numeric_values": 2520,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "smoke front interval_replays",
+        "rows": 216,
+        "numeric_values": 1728,
+        "max_absolute_difference": 2.6469779601696886e-23
+      },
+      {
+        "name": "smoke front baseline_replays",
+        "rows": 108,
+        "numeric_values": 324,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "smoke front regional_diagnostics",
+        "rows": 108,
+        "numeric_values": 432,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "generalization-smoke front interval_replays",
+        "rows": 576,
+        "numeric_values": 4608,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "generalization-smoke front point_replays",
+        "rows": 504,
+        "numeric_values": 2520,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "exclusion front_replays.csv",
+        "rows": 18432,
+        "numeric_values": 55296,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "exclusion middle_replays.csv",
+        "rows": 18432,
+        "numeric_values": 55296,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "exclusion paired_mse_vs_primary.csv",
+        "rows": 54,
+        "numeric_values": 378,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "exclusion rear_replays.csv",
+        "rows": 18432,
+        "numeric_values": 55296,
+        "max_absolute_difference": 4.440892098500626e-16
+      },
+      {
+        "name": "exclusion replays.csv",
+        "rows": 55296,
+        "numeric_values": 165888,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "exclusion summary.csv",
+        "rows": 54,
+        "numeric_values": 486,
+        "max_absolute_difference": 4.440892098500626e-16
+      }
+    ],
+    "total_numeric_values": 409752,
+    "max_absolute_difference": 1.4210854715202004e-13
+  },
+  "entrypoint_checks": [
+    {
+      "status": "passed",
+      "entrypoint": "original",
+      "scope": "Software path regression: first two calibration and first three validation draws independently recomputed in each of three regions, preserving the original phase/index seed mapping. Two/three split is a private fixture only; these intervals are not scientific performance evidence.",
+      "elapsed_s": 2.88,
+      "checks": [
+        {
+          "name": "rear estimates",
+          "numeric_values": 240,
+          "maximum_absolute_difference": 0.0
+        },
+        {
+          "name": "rear scales",
+          "numeric_values": 240,
+          "maximum_absolute_difference": 0.0
+        },
+        {
+          "name": "rear components",
+          "numeric_values": 960,
+          "maximum_absolute_difference": 0.0
+        },
+        {
+          "name": "rear truth",
+          "numeric_values": 3,
+          "maximum_absolute_difference": 0.0
+        },
+        {
+          "name": "middle estimates",
+          "numeric_values": 240,
+          "maximum_absolute_difference": 0.0
+        },
+        {
+          "name": "middle scales",
+          "numeric_values": 240,
+          "maximum_absolute_difference": 0.0
+        },
+        {
+          "name": "middle components",
+          "numeric_values": 960,
+          "maximum_absolute_difference": 0.0
+        },
+        {
+          "name": "middle truth",
+          "numeric_values": 3,
+          "maximum_absolute_difference": 0.0
+        },
+        {
+          "name": "front estimates",
+          "numeric_values": 240,
+          "maximum_absolute_difference": 0.0
+        },
+        {
+          "name": "front scales",
+          "numeric_values": 240,
+          "maximum_absolute_difference": 0.0
+        },
+        {
+          "name": "front components",
+          "numeric_values": 960,
+          "maximum_absolute_difference": 0.0
+        },
+        {
+          "name": "front truth",
+          "numeric_values": 3,
+          "maximum_absolute_difference": 0.0
+        }
+      ],
+      "total_numeric_values": 4329
+    },
+    {
+      "status": "passed",
+      "entrypoint": "pooled",
+      "scope": "One directory of eight assignments recomputed from original input records; remaining directories restored from unchanged archived error arrays. Full aggregate reproduced through the existing entrypoint; not a new all-directory fit.",
+      "elapsed_s": 4.564,
+      "checks": [
+        {
+          "name": "mse_m2",
+          "numeric_values": 21,
+          "maximum_absolute_difference": 0.0
+        },
+        {
+          "name": "rmse_cm",
+          "numeric_values": 21,
+          "maximum_absolute_difference": 0.0
+        },
+        {
+          "name": "bias_cm",
+          "numeric_values": 21,
+          "maximum_absolute_difference": 0.0
+        },
+        {
+          "name": "fresh directory error arrays",
+          "numeric_values": 168,
+          "maximum_absolute_difference": 0.0
+        }
+      ],
+      "total_numeric_values": 231
+    },
+    {
+      "status": "passed",
+      "entrypoint": "transfer",
+      "scope": "One directory of eight assignments recomputed from original input records; remaining directories restored from unchanged archived error arrays. Full aggregate reproduced through the existing entrypoint; not a new all-directory fit.",
+      "elapsed_s": 11.75,
+      "checks": [
+        {
+          "name": "mse_m2",
+          "numeric_values": 162,
+          "maximum_absolute_difference": 0.0
+        },
+        {
+          "name": "rmse_cm",
+          "numeric_values": 162,
+          "maximum_absolute_difference": 0.0
+        },
+        {
+          "name": "bias_cm",
+          "numeric_values": 162,
+          "maximum_absolute_difference": 0.0
+        },
+        {
+          "name": "fresh directory error arrays",
+          "numeric_values": 72,
+          "maximum_absolute_difference": 0.0
+        }
+      ],
+      "total_numeric_values": 558
+    }
+  ],
+  "data_integrity": {
+    "binary_csv_archives_checked": 60,
+    "all_archive_bytes_unchanged": true,
+    "json_files_checked": 56,
+    "json_numeric_values_unchanged": 166866,
+    "mass_inertia_recomputation": [
+      {
+        "section": "cases",
+        "rows": 486,
+        "numeric_values": 8748,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "section": "finite_differences",
+        "rows": 486,
+        "numeric_values": 7290,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "section": "three_region_summaries",
+        "rows": 162,
+        "numeric_values": 648,
+        "max_absolute_difference": 0.0
+      }
+    ]
+  },
+  "observed_record_examples": {
+    "checks": 30,
+    "status": "passed",
+    "tolerance": 1e-12
+  },
+  "python_modules_parsed": 46,
+  "tested_adapter_sha256": "9c8f9585324bce98491804091cb35dbeb19946b53c89b13f945eb190fab243e7",
+  "interpretation": "Small-sample entrypoint checks validate software execution. Complete archive summaries and full exclusion results are checked separately. No new native simulator trajectories are generated by these checks."
+}

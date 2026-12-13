@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-13",
+  "registration": {
+    "status": "FROZEN_BEFORE_ANY_NEW_RUN",
+    "seed": 2026120411,
+    "bank": "fresh_iid_medium",
+    "runs": 864,
+    "design": "3 vehicles x 2 speeds x 3 regions x 6 pairs x 2 endpoints x 4 branches",
+    "reuse": "Existing frozen vehicle/control setup and no-impact calibration; all collision inputs newly generated.",
+    "nominal_law": "Same center and symmetric direction law as original medium library; independent seed.",
+    "pilot": "D_sedan / 54 kmh / rear / block 0; both endpoints and all four branches; 8 planned runs.",
+    "purpose": "New impact conditions under same CarSim model; no claim of external model/physical validation.",
+    "evaluation": "Freeze original interval calibration before scoring; each new regional target belongs to this new finite library.",
+    "storage": "20 selected native exports, all native time points, imports, requests and timing; exact peak checked before/after storage.",
+    "distribution_shift": "No second native bank authorized yet. Any weighted target must be predefined using inputs only and analyzed with correct estimand/weights; no post-result choice.",
+    "stop_rule": "Fixed 864 planned runs. Preserve technical failures. No addition/removal based on estimator performance."
+  },
+  "input_overlap": {
+    "new_unique_endpoints": 216,
+    "original_medium_unique_endpoints": 216,
+    "identical_physical_input_tuples": 0,
+    "new_unique_run_ids": 864
+  },
+  "native_runs": {
+    "status": "COMPLETE",
+    "total": 864,
+    "completed": 864,
+    "failures": 0
+  },
+  "frozen_calibration_hashes_match": {
+    "rear": true,
+    "middle": true,
+    "front": true
+  },
+  "extracted_arrays_hashes_match": {
+    "reference_features.npz": true,
+    "early_samples_100hz.npz": true,
+    "trajectories_100hz.npz": true,
+    "additional_metrics.npz": true
+  },
+  "all_interval_reaggregation": {
+    "rows": 589824,
+    "groups": 576,
+    "all_attempts_per_group": [
+      1024
+    ],
+    "failed_rows": 0,
+    "maximum_absolute_differences": {
+      "bias": 9.8879238130678e-17,
+      "rmse": 9.71445146547012e-17,
+      "interval_center_bias": 9.974659986866641e-17,
+      "interval_center_rmse": 9.8879238130678e-17,
+      "coverage": 0.0,
+      "coverage_mc_low": 1.1102230246251565e-16,
+      "coverage_mc_high": 1.1102230246251565e-16,
+      "width": 9.71445146547012e-17
+    }
+  },
+  "archived_files": [
+    {
+      "source": "validation/generalization/results/native_validation/rear/interval_replays.csv",
+      "destination": "data/generalization/rear/interval_replays.csv.gz",
+      "source_sha256": "430aea89baac4c737fee4385aa90faccbc9ddd9ee182e5086aeb992959c3d8fb",
+      "transformation": "gzip compression only; all original CSV bytes and all attempts retained"
+    },
+    {
+      "source": "validation/generalization/results/native_validation/rear/point_replays.csv",
+      "destination": "data/generalization/rear/point_replays.csv.gz",
+      "source_sha256": "729ab30561843fe75c735f95d744c575b10606c9dc8bacd93e5d147fefc1dbbb",
+      "transformation": "gzip compression only; all original CSV bytes and all attempts retained"
+    },
+    {
+      "source": "validation/generalization/results/native_validation/middle/interval_replays.csv",
+      "destination": "data/generalization/middle/interval_replays.csv.gz",
+      "source_sha256": "2ce5be88ae598aacd85b20e230f07fc4b87dbae9fbbe19923f4c1ef11c3df9da",
+      "transformation": "gzip compression only; all original CSV bytes and all attempts retained"
+    },
+    {
+      "source": "validation/generalization/results/native_validation/middle/point_replays.csv",
+      "destination": "data/generalization/middle/point_replays.csv.gz",
+      "source_sha256": "0fcd3a2f6d08106e04983ff78040e5174d780fdae24361820ff86c9694083505",
+      "transformation": "gzip compression only; all original CSV bytes and all attempts retained"
+    },
+    {
+      "source": "validation/generalization/results/native_validation/front/interval_replays.csv",
+      "destination": "data/generalization/front/interval_replays.csv.gz",
+      "source_sha256": "8e17d894a4fccac646faf3f3510f95f3a4929a9d7bc78e42f0520fa54c0bedde",
+      "transformation": "gzip compression only; all original CSV bytes and all attempts retained"
+    },
+    {
+      "source": "validation/generalization/results/native_validation/front/point_replays.csv",
+      "destination": "data/generalization/front/point_replays.csv.gz",
+      "source_sha256": "099a01c1c19c5740543e5adbff81e545fc620d1d89215d703f97aea16cc1ee37",
+      "transformation": "gzip compression only; all original CSV bytes and all attempts retained"
+    },
+    {
+      "source": "validation/generalization/results/native_validation/interval_summary.csv",
+      "destination": "data/generalization/interval_summary.csv",
+      "source_sha256": "aaa500c9eca02b762a4a6cb49ee11d657af6bf465cc0f22fc95b92943f971fb5",
+      "transformation": "none"
+    },
+    {
+      "source": "validation/generalization/results/native_validation/point_summary.csv",
+      "destination": "data/generalization/point_summary.csv",
+      "source_sha256": "3761e7a78018d39723607b80350845bc437b77444946a607932b6fea1bdc88de",
+      "transformation": "none"
+    },
+    {
+      "source": "validation/generalization/results/native_validation/paired_mse_vs_primary.csv",
+      "destination": "data/generalization/paired_mse_vs_primary.csv",
+      "source_sha256": "63eb211483f1d00b00936b117722bcd67c09d056643ada6b14b31583ebb449f5",
+      "transformation": "none"
+    }
+  ],
+  "array_hashes": {
+    "reference_features.npz": "cb58705228f27ab7036737b088fb7b644fda893d3e8302467252b40eddb62124",
+    "early_samples_100hz.npz": "3d43788fd7b27ae4044b4c4c08a40ab944b2146865f3f63c554881b5111ae8ef",
+    "trajectories_100hz.npz": "a643e0bef15d405a5ea2a31b9445a3b9e814e0e43853fbdb1fa4d7f5d79cd9fa",
+    "additional_metrics.npz": "d3fcab556424b06330ef2bdd67d73599e8c3b4dc31da4c227f21bdc2077ea64a"
+  },
+  "scope": "Existing independent-input bank from the same nominal input law and same CarSim model. High-speed target weighting reuses the bank and sampling design. No new native simulation performed for this release."
+}

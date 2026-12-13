@@ -1,0 +1,18 @@
+{
+  "python": "3.11.4 | packaged by Anaconda, Inc. | (main, Jul  5 2023, 13:47:18) [MSC v.1916 64 bit (AMD64)]",
+  "python_executable": "${USER_HOME}\\miniconda3\\python.exe",
+  "system": "Windows",
+  "machine": "AMD64",
+  "package_versions": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "h5py": "3.16.0",
+    "matplotlib": "3.9.0",
+    "numba": null
+  },
+  "observed_cli_dependencies": [
+    "numpy"
+  ],
+  "native_solver": "CarSim 2024.1; required only for native trajectory reruns",
+  "scope": "Current verified host environment; not a claim of testing every platform."
+}

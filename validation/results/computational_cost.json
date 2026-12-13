@@ -1,0 +1,66 @@
+{
+  "purpose": "Computational timing only; original bank",
+  "processor": "AMD Ryzen 7 5700G, 8 cores / 16 logical processors",
+  "python": "3.11.4",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "blas_threads": 1,
+  "concurrent_load": "CarSim native library was running in four other workers",
+  "repetitions": 100,
+  "results": [
+    {
+      "method": "primary_point_original_scalar_fits",
+      "controllers_batched": 1,
+      "wall_median_ms": 15.392450033687055,
+      "wall_p05_ms": 15.058250108268112,
+      "wall_p95_ms": 17.56163998506963,
+      "cpu_mean_ms": 15.46875
+    },
+    {
+      "method": "primary_point_batched_fits",
+      "controllers_batched": 1,
+      "wall_median_ms": 1.492299954406917,
+      "wall_p05_ms": 1.436989998910576,
+      "wall_p95_ms": 2.126840001437813,
+      "cpu_mean_ms": 1.40625
+    },
+    {
+      "method": "observed_record_interval",
+      "controllers_batched": 1,
+      "wall_median_ms": 6.896649952977896,
+      "wall_p05_ms": 6.110919965431094,
+      "wall_p95_ms": 10.600094974506643,
+      "cpu_mean_ms": 7.1875
+    },
+    {
+      "method": "primary_point_original_scalar_fits",
+      "controllers_batched": 3,
+      "wall_median_ms": 15.46070002950728,
+      "wall_p05_ms": 15.041584987193346,
+      "wall_p95_ms": 16.586539859417826,
+      "cpu_mean_ms": 15.78125
+    },
+    {
+      "method": "primary_point_batched_fits",
+      "controllers_batched": 3,
+      "wall_median_ms": 1.5245999675244093,
+      "wall_p05_ms": 1.4978651073761284,
+      "wall_p95_ms": 1.7377150245010848,
+      "cpu_mean_ms": 1.5625
+    },
+    {
+      "method": "observed_record_interval",
+      "controllers_batched": 3,
+      "wall_median_ms": 6.939499988220632,
+      "wall_p05_ms": 6.6056448966264725,
+      "wall_p95_ms": 7.990985061042011,
+      "cpu_mean_ms": 7.1875
+    }
+  ],
+  "source_sha256": {
+    "${PROJECT_ROOT}\\validation\\reports\\benchmark_cost.py": "e38535c3f8742c69f0916ea0d6eea763540816149c84f978be3299c0f6ca6e46",
+    "${PROJECT_ROOT}\\validation\\src\\observed_intervals_weighted.py": "34a3a33afffa445f3086041b1c0d059aa511d0aef1261b0e7cad30b1661474fb",
+    "${PROJECT_ROOT}\\validation\\src\\observed_intervals.py": "3155f56dcca3112b0ac17f3c0bfb13c0642464a406c7fd057830b77a5943b7d0",
+    "${PROJECT_ROOT}\\validation\\src\\baseline_estimators.py": "b5c7d576284899cf76719227413d0e4dd6ab46d98c5c05a7da5b8fa2770890a9"
+  }
+}

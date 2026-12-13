@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "frozen_before_full_input_library": true,
+  "date": "2026-12-04",
+  "input_seed": 2026120411,
+  "replay_seed": 2026120421,
+  "replay_phase": 1,
+  "replays_per_region": 1024,
+  "physical_library": "864 new trajectories: 3 vehicles x 2 speeds x 3 regions x 6 pairs x 2 endpoints x 4 branches; 8 technical integration runs reused",
+  "scopes": [
+    "rear",
+    "middle",
+    "front"
+  ],
+  "context_mixtures": {
+    "balanced": "Each of six vehicle-speed contexts has weight 1/6",
+    "high_speed_weighted": "Each 54 km/h context weight 1/9, each 66 km/h context weight 2/9; same new physical library, changed evaluation distribution"
+  },
+  "scenarios": [
+    "design",
+    "joint",
+    "clock",
+    "clock_interp",
+    "reference_bias",
+    "differential_reference",
+    "noise_x3",
+    "clock_drift"
+  ],
+  "methods": [
+    "raw",
+    "primary",
+    "common_slope",
+    "direct_difference",
+    "first_window",
+    "no_regional_normalization",
+    "published_pfe"
+  ],
+  "primary_method": "primary unchanged; other estimators are prespecified comparisons, not selected by new-library truth",
+  "intervals": [
+    "observed double-exclusion t12",
+    "raw observed t12",
+    "original frozen simulation calibration (no new-library recalibration)"
+  ],
+  "auxiliary_outcomes": {
+    "postcontrol_yaw": "maximum absolute yaw rate from 200 ms to 5 s after impact, deg/s",
+    "postcontrol_sideslip": "maximum absolute sideslip from 200 ms to 5 s among samples with speed >=5 m/s, deg; absent eligible samples flagged missing"
+  },
+  "auxiliary_observation_scenario": "Exact native outcomes with pre-control observed clean features; point estimation only; no lateral-response calibration reused across units",
+  "evaluation": "New finite-library target for each metric/controller/region/context mixture; all unexecuted outcomes scoring only. All replay failures retained. No optional stopping, threshold tuning, or replacement of primary based on validation.",
+  "original_calibrations": {
+    "rear": "b4d6d6860a214729ec2a5e83b0002f705a086a59f0736eddc04fd7b064281fdc",
+    "middle": "d58a429b990214bcfe755dece780fc99ec71eb8f1f69384b627e7848cb5d5021",
+    "front": "1b92e6d30c203341d871ba1ef039394e9ebb6c0597c4b6e645f013e3ae49e42d"
+  }
+}

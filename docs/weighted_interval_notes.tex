@@ -1,0 +1,89 @@
+% Fixed-context-weight extension of the executed-record variance derivation.
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,geometry}
+\geometry{margin=1in}
+\begin{document}
+\title{Prespecified context-weight extension}
+\author{}
+\date{}
+\maketitle
+Let fixed, nonnegative context weights $\alpha_c$ sum to one. Each context has
+$N_c=N=6$ population pairs, of which $m=3$ are sampled without replacement.
+Keep the main feature transform, LOPO armwise ridge fits, and double-exclusion
+fits unchanged. Only the target aggregation and variance weights change:
+\[
+ \theta_\alpha=\sum_c\alpha_c\bar\tau_c,\quad
+ w_i=\frac{\alpha_{c_i}}m,\quad
+ \widehat\theta_\alpha=\sum_{i\in S}w_i Z_i.
+\]
+The covariance estimate is unchanged:
+\[
+ \widehat\gamma_{ij}=A_iA_j
+ (\widehat d_i-\widehat d_i^{(-j)})
+ (\widehat d_j-\widehat d_j^{(-i)}).
+\]
+Define
+\begin{align*}
+ V_0&=\sum_c\frac{\alpha_c^2}{m}s_{Z,c}^2,\\
+ K&=2\sum_{i<j}w_iw_j
+ \left\{\frac{m}{m-1}\mathbf1(c_i=c_j)
+       +\mathbf1(c_i\ne c_j)\right\}\widehat\gamma_{ij},\\
+ \widehat V&=V_0+K,\qquad \widehat V_+=V_0+\max(0,K).
+\end{align*}
+Conditionally on the selected set $S$, the same sample-variance expansion as
+in the unweighted derivation yields
+\[
+ E_A(\widehat V\mid S)=
+ \operatorname{Var}_A(\widehat\theta_\alpha\mid S)
+ +\sum_c\frac{\alpha_c^2}{m}S_{\tau,S_c}^2.
+\]
+The first-stage sampling variance is
+\[
+ \operatorname{Var}_S\left(\sum_c\alpha_c\bar\tau_{S_c}\right)
+ =\sum_c\alpha_c^2\frac{1-m/N}{m}S_{\tau,c}^2.
+\]
+Since the selected-set sample variance is unbiased for the corresponding
+finite-population variance, total expectation gives
+\[
+ E_{S,A}\widehat V=
+ \operatorname{Var}_{S,A}(\widehat\theta_\alpha)
+ +\sum_c\frac{\alpha_c^2}{N}S_{\tau,c}^2.
+\]
+The positive-part version remains conservative in expectation because it is
+pointwise no smaller. Population variances are proof quantities only and do
+not enter the executable interval. This identity allows arbitrary fixed
+nonnegative $\alpha$; it does not allow choosing weights after inspecting
+assignments, outcomes, or coverage. Feature preprocessing may depend on $S$
+but must remain assignment-independent after conditioning on $S$.
+
+\paragraph{Prespecified target-speed mixture.}
+The weighted target gives each of the three 54-km/h contexts
+weight $1/9$ and each of the three 66-km/h contexts weight $2/9$. These sum
+to one; the total target speed weights are $1/3$ and $2/3$. This changes the
+target population's speed mixture. It does not change the physical input bank,
+does not constitute a second independent library, and does not change the
+equal three-pair-per-context execution allocation or 36-outcome budget.
+The equal-weight target remains the primary analysis. Scoring truth must use
+the same $\alpha$: average pair-average benefits within each context first,
+then combine context means using $\alpha$. Using the equal-weight truth for
+the weighted estimator would create a spurious bias.
+
+\paragraph{Interval and scope.}
+The implementation retains the prespecified working interval
+$\widehat\theta_\alpha\pm t_{0.975,12}\sqrt{\widehat V_+}$.
+The reference $12=C(m-1)$ is an approximation convention; neither the
+unweighted nor weighted variance identity establishes an exact Student law or
+finite-sample nominal coverage. Shared measurement error, assignment-linked
+features, and the difference between physical and recorded targets retain
+the limitations documented in the unweighted derivation. Unequal weights
+do not eliminate those limitations.
+
+\paragraph{Interface.}
+The module is \texttt{validation/src/observed\_intervals\_weighted.py}. Its function
+\texttt{observed\_interval(E,y,off,contexts,context\_weights=None,level=.95)}
+accepts a mapping from original context integer IDs to weights, or a vector
+ordered by sorted observed context IDs. Missing weights mean equal weights.
+It validates finite integral label values before casting, and validates
+finite nonnegative weights summing to one. Regression fitting and feature
+normalization are imported unchanged from the frozen original module.
+\end{document}

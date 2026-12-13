@@ -1,0 +1,355 @@
+{
+  "dataset_origin": "CarSim 2024.1 simulations of OFF, BPC, SMC and PIB responses to paired impact inputs.",
+  "observation_type": "Simulation-derived arrays and extracted run outcomes.",
+  "datasets": [
+    {
+      "name": "Regional measurement bank",
+      "directory": "analysis/measurement/reproduction/data",
+      "protocol": "analysis/measurement/reproduction/protocol/analysis_plan.json",
+      "uses": [
+        "measurement-error propagation",
+        "calibration",
+        "regional validation"
+      ],
+      "budget": "18 pairs and 36 executed outcomes per controller"
+    },
+    {
+      "name": "Vehicle and input bank",
+      "directory": "vehicle_analysis/data",
+      "selection_catalogs": "vehicle_analysis/protocol",
+      "uses": [
+        "pooled estimation",
+        "vehicle/input holdouts",
+        "physical-input sensitivity"
+      ],
+      "budgets": {
+        "pooled_executed_outcomes": 108,
+        "transfer_source_outcomes": 96,
+        "transfer_target_outcomes": 12
+      }
+    },
+    {
+      "name": "Independent impact-input bank",
+      "directory": "validation/input_library/data",
+      "protocol": "validation/protocol/generalization.json",
+      "input_registration": "data/generalization/input_registration.json",
+      "input_seed": 2026120411,
+      "replay_seed": 2026120421,
+      "endpoints": 216,
+      "trajectories": 864,
+      "uses": [
+        "independent-input interval validation",
+        "angular-outcome estimation"
+      ],
+      "reference_input_overlap": 0
+    },
+    {
+      "name": "Mass and inertia interventions",
+      "directory": "mass_inertia/data/audit",
+      "uses": [
+        "mass and yaw-inertia response sensitivity"
+      ]
+    }
+  ],
+  "processing": {
+    "npz": "Numeric arrays stored without precision reduction. Array axes and units are documented in docs/DATA.md.",
+    "replay_csv": "Complete replay rows; compressed archives use lossless gzip with the original CSV bytes retained.",
+    "audit_json": "Extracted per-run metrics; compression preserves the complete JSON bytes.",
+    "estimator_inputs": "Executed outcomes, pre-control features, context labels and assignment indicators.",
+    "scoring_inputs": "Complete reference branches are used separately to calculate targets and estimation errors.",
+    "target_weights": "Independent-input balanced and speed-weighted targets use the same bank and the same per-context selection counts."
+  },
+  "analysis_scope": {
+    "regional_setting_selection": "Regional focus and feature settings were fixed after inspection of the initial simulation analysis; they are not claimed to be prospectively preregistered.",
+    "independent_input_evaluation": "Calibration bias and quantile constants are frozen from the reference bank; the independent evaluation does not recalibrate them.",
+    "native_generation": "Requires the compatible commercial simulator and vehicle configurations; the repository reproduces analyses from supplied derived data."
+  },
+  "integrity": [
+    {
+      "path": "data/angular/front_replays.csv.gz",
+      "sha256": "d35834ab00705b86fd426fbb1db246a672b4f4febe2d1becfc3b442506aa46e4",
+      "decompressed_sha256": "2bd602fc08aef9cf5df54415d25a2e919850e6d296bfbc550be98126970b8b93"
+    },
+    {
+      "path": "data/angular/middle_replays.csv.gz",
+      "sha256": "d54dabe038b7b5c1c28b6d8a5538014394c6ab199efcee518b909d503395fe9a",
+      "decompressed_sha256": "cc9253f1ffda28fc11fce334fe4254fc98a1c70f0711b5cada7015d1d4433d7e"
+    },
+    {
+      "path": "data/angular/rear_replays.csv.gz",
+      "sha256": "d6dd8a5e26f8739a5d49faa6d6465cb31c10a99428e1ea470c7f719fc80eec58",
+      "decompressed_sha256": "35e57ed32f7263cc1658e1e34738b40ba407c43384ffa762bd52a745424ab009"
+    },
+    {
+      "path": "data/generalization/front/interval_replays.csv.gz",
+      "sha256": "1c775cd46cb779aacc36c6cb32b79424704d4ecea6baab49afe8aae96312a6d1",
+      "decompressed_sha256": "8e17d894a4fccac646faf3f3510f95f3a4929a9d7bc78e42f0520fa54c0bedde"
+    },
+    {
+      "path": "data/generalization/front/point_replays.csv.gz",
+      "sha256": "0ec123b31fe161faecaf9b7b1b953955694fec510e088eba38d05fe975be8060",
+      "decompressed_sha256": "099a01c1c19c5740543e5adbff81e545fc620d1d89215d703f97aea16cc1ee37"
+    },
+    {
+      "path": "data/generalization/interval_summary.csv",
+      "sha256": "aaa500c9eca02b762a4a6cb49ee11d657af6bf465cc0f22fc95b92943f971fb5"
+    },
+    {
+      "path": "data/generalization/middle/interval_replays.csv.gz",
+      "sha256": "fba1fbe0721af202c20d2ce0320262fec8bccfff2f58e03e997ed761e689129c",
+      "decompressed_sha256": "2ce5be88ae598aacd85b20e230f07fc4b87dbae9fbbe19923f4c1ef11c3df9da"
+    },
+    {
+      "path": "data/generalization/middle/point_replays.csv.gz",
+      "sha256": "d56bef53e90f19f61090d2c7bafc2ac2f726deb392353c808b01ee1931899d98",
+      "decompressed_sha256": "0fcd3a2f6d08106e04983ff78040e5174d780fdae24361820ff86c9694083505"
+    },
+    {
+      "path": "data/generalization/paired_mse_vs_primary.csv",
+      "sha256": "63eb211483f1d00b00936b117722bcd67c09d056643ada6b14b31583ebb449f5"
+    },
+    {
+      "path": "data/generalization/point_summary.csv",
+      "sha256": "3761e7a78018d39723607b80350845bc437b77444946a607932b6fea1bdc88de"
+    },
+    {
+      "path": "data/generalization/rear/interval_replays.csv.gz",
+      "sha256": "bf3cab5684cdf7350cb9fbabbba4141f442e7a730e347590a5e3ac24bb60b545",
+      "decompressed_sha256": "430aea89baac4c737fee4385aa90faccbc9ddd9ee182e5086aeb992959c3d8fb"
+    },
+    {
+      "path": "data/generalization/rear/point_replays.csv.gz",
+      "sha256": "775038ae3f71b55fca85016c7095ce530663837df61ae697bf1adb1a4fe26983",
+      "decompressed_sha256": "729ab30561843fe75c735f95d744c575b10606c9dc8bacd93e5d147fefc1dbbb"
+    },
+    {
+      "path": "analysis/measurement/reproduction/data/early_samples_100hz.npz",
+      "sha256": "2f892eb46d9892eada88a0d7eebbd45fe8dcbed6f32c74f3b8735f8a03b1f8f5"
+    },
+    {
+      "path": "analysis/measurement/reproduction/data/reference_features.npz",
+      "sha256": "9269a55d16644593c5ad36e37b2a309657f8be73d4b2042b6dac9bc92cede813"
+    },
+    {
+      "path": "analysis/measurement/reproduction/data/trajectories_100hz.npz",
+      "sha256": "5728882dcd8d2b7319379923b82adff2ddf83be1a951782a54377cc1282e2cec"
+    },
+    {
+      "path": "analysis/measurement/reproduction/data/validation_front.npz",
+      "sha256": "7497c0d1cee4091bbdedfacbb4172e2a9f709a4cb572eff673da5ecb45d54c48"
+    },
+    {
+      "path": "analysis/measurement/reproduction/data/validation_middle.npz",
+      "sha256": "d9d4953cc15b8149b3200d6fd463bb47073d9ea3bb2e7566a57378ae3efe0375"
+    },
+    {
+      "path": "analysis/measurement/reproduction/data/validation_rear.npz",
+      "sha256": "1106a8123768d4ba238909ebd9d0385baa6686649b67c84f3cd5781d47de6ca2"
+    },
+    {
+      "path": "vehicle_analysis/data/analysis_bank.npz",
+      "sha256": "066ca3b369c6c35920b5593679af4cdda3a983c1751985067c0c93ef8fcf664f"
+    },
+    {
+      "path": "vehicle_analysis/data/audit/absolute_outcomes.json.gz",
+      "sha256": "6a71cde0273ccd67cd9c2af9855e5734dad3bd91050d3d2568d50db95a7abf02",
+      "decompressed_sha256": "003a684d56383a78837181f0463c899f9dfb0643e38c721bb28c6271486e2980"
+    },
+    {
+      "path": "vehicle_analysis/data/audit/axes_outcomes.json.gz",
+      "sha256": "7c42832f1859468ec47d86611c721de8c59d5f564ef682c2eec1d94c98635a96",
+      "decompressed_sha256": "0dcf323498512dcae398f1e512bfec0de27b81e65b4ac2dbeee2aa331b8fcfc0"
+    },
+    {
+      "path": "vehicle_analysis/data/audit/numerical_outcomes.json.gz",
+      "sha256": "d60597f101bfce11fe0113e96c802ac2d1a2c167019b4b3348c27f63e5f3f318",
+      "decompressed_sha256": "119e0cd5b63bd9de293a268cf6ae41284e1239836cb2cdb36f6c57fb4d455388"
+    },
+    {
+      "path": "vehicle_analysis/data/audit/randomized_outcomes.json.gz",
+      "sha256": "767fe5b3f006e1fd16870186477344a126f238f8cb2f2ab03f2546cc58f7d0aa",
+      "decompressed_sha256": "efaa356c63947eefe245804ab3f2070e1dd52c71e875b49c0688c29f5911afd1"
+    },
+    {
+      "path": "vehicle_analysis/data/audit/tires_outcomes.json.gz",
+      "sha256": "fff3a4a92073a04a7c269a0f4a861b647756aa886f30e31f58a8470a4db73ea8",
+      "decompressed_sha256": "466b46555db636650ca253329e8e33890b7b4e85e9d8ba3856baf058ea4c9dc1"
+    },
+    {
+      "path": "vehicle_analysis/data/cached_errors.npz",
+      "sha256": "cde25e63f99b15b726857ace09f1cb6935c80d1f51ccf75a96f95a36699b6843"
+    },
+    {
+      "path": "vehicle_analysis/protocol/replay_catalog.npz",
+      "sha256": "62f0367258a636418ef83bc2444661226a09b79ed23def2c1ea00f7e9caa1ed4"
+    },
+    {
+      "path": "vehicle_analysis/protocol/transfer_catalog.npz",
+      "sha256": "d96331c9eb57f433cec753c83983ce36b1adec10fc8088b92bd7d2fb0f1b4bfb"
+    },
+    {
+      "path": "mass_inertia/data/audit/mechanism_outcomes.json.gz",
+      "sha256": "13909d7d648855b6dcba8f5a59d92f80aba793f076c9c6d1d59b0b440b659d94",
+      "decompressed_sha256": "61e0d18b0467e3a47619b2419783c09c272c2ba65e78078fb96e247fb6120377"
+    },
+    {
+      "path": "validation/input_library/data/compatible/additional_metrics.npz",
+      "sha256": "d3fcab556424b06330ef2bdd67d73599e8c3b4dc31da4c227f21bdc2077ea64a"
+    },
+    {
+      "path": "validation/input_library/data/compatible/early_samples_100hz.npz",
+      "sha256": "3d43788fd7b27ae4044b4c4c08a40ab944b2146865f3f63c554881b5111ae8ef"
+    },
+    {
+      "path": "validation/input_library/data/compatible/reference_features.npz",
+      "sha256": "cb58705228f27ab7036737b088fb7b644fda893d3e8302467252b40eddb62124"
+    },
+    {
+      "path": "validation/input_library/data/compatible/trajectories_100hz.npz",
+      "sha256": "a643e0bef15d405a5ea2a31b9445a3b9e814e0e43853fbdb1fa4d7f5d79cd9fa"
+    },
+    {
+      "path": "validation/exclusion/results/original/front_replays.csv.gz",
+      "sha256": "011101491472c250c507ddbe6e40b08359b4d745fa3e656f63ff88f632d2f963",
+      "decompressed_sha256": "32ee7c43393d9b3c2e4a06108a52826ab29af4f5fc1f82484cf2d5f3192e6e80"
+    },
+    {
+      "path": "validation/exclusion/results/original/middle_replays.csv.gz",
+      "sha256": "a29c3928ca2b7e890d87ac69cd20ec87f7549bf6bf7220d38ef5094972ca1c38",
+      "decompressed_sha256": "cd1502afa229d7ed58f2c1d0d20e4ea48d5f5f2ac16a97d6d8c71bec93e39d4f"
+    },
+    {
+      "path": "validation/exclusion/results/original/paired_mse_vs_primary.csv.gz",
+      "sha256": "2d648acc0c67d85dc0575b3f6d8fcab4483f686315f9242e5064a8e3de483895",
+      "decompressed_sha256": "da4825d525bcfcc5ae7ad37c8d0a24d085b809ceb6a0178add25bb6a2c134376"
+    },
+    {
+      "path": "validation/exclusion/results/original/rear_replays.csv.gz",
+      "sha256": "7a4ce0e09e6faf686c3f3cddb6ccca32eff88a88940edf155a8c9defcb48ffde",
+      "decompressed_sha256": "1b7939c5afda372f9c7c048afb11e43d6b64c5ba3821d7e501ee149ffa37eae8"
+    },
+    {
+      "path": "validation/exclusion/results/original/replays.csv.gz",
+      "sha256": "79aaf27136a87bffcce7ff0da8ed5330034ca057c90cab44bc3f8dda990d3479",
+      "decompressed_sha256": "94466ffdc960e3cc3690765f4552765788d0f8c397073badafca38b4a6a8fd7b"
+    },
+    {
+      "path": "validation/exclusion/results/original/summary.csv.gz",
+      "sha256": "fbf7a4f63da53b89027f7ad6e8a17f5cc4897c2fc3e897640d83d0d2d3c89801",
+      "decompressed_sha256": "96b478190e6c22ea71cd0aaa08c4a2012c4e0250ff49e80badcb23f970c956ea"
+    },
+    {
+      "path": "validation/results/baseline_summary.csv.gz",
+      "sha256": "1912f76308451af3cbed1ee17f18b81584501fa39c305c0d3112b2987d34e778",
+      "decompressed_sha256": "5591cf69b6e04bd6019da7c5bfe010d762ace9603c0b935c575fee7ebfa53a12"
+    },
+    {
+      "path": "validation/results/front/baseline_replays.csv.gz",
+      "sha256": "a0959e7d33efc97e121f7d0fce7e84065379f58b6f2ffbb5579f3aa959aab256",
+      "decompressed_sha256": "b9cfe548b87ab56a388a20d9f6ed328dd9030be31d406398801f00082b2702b2"
+    },
+    {
+      "path": "validation/results/front/interval_replays.csv.gz",
+      "sha256": "d5e09773c565015d523a1cd689f2a25e6175401d5ad7f75d9156afb12d2443ca",
+      "decompressed_sha256": "d2a42e0d21bf4e8b6a344dc22ebb296e08293af203df7dc795425cf143fe8c3c"
+    },
+    {
+      "path": "validation/results/front/raw_interval_replays.csv.gz",
+      "sha256": "60416750d8b818b5e1fd8d88d0f59cef62b039c7b01a4a6af3930bf4dedcf84b",
+      "decompressed_sha256": "538bed4ad74d29de1424ef29d94191383d126af54fe6eaf71562b96873d59839"
+    },
+    {
+      "path": "validation/results/front/regional_diagnostics.csv.gz",
+      "sha256": "1f5f65224058b9788704ca59669e7f6189db234b9332c34066f8c16fd88f05d2",
+      "decompressed_sha256": "a4ef366031a892a44ef33d1d95e1969c88a44fd4214b8cad277f9f8a4f159ab4"
+    },
+    {
+      "path": "validation/results/interval_summary.csv.gz",
+      "sha256": "ec9eb52df7a00f2c48ac0434a1acbbf9a968b1755d0de9cb3d7e60d72b9f8a65",
+      "decompressed_sha256": "968b0c984b7f637d650c8976b05ae8bd8c23084e310d0c5abcfa94ee9b82491e"
+    },
+    {
+      "path": "validation/results/middle/baseline_replays.csv.gz",
+      "sha256": "a734e990495f95fa40b5b0ffe712c53f6a320cc6ed0e7cb95fafe4421b6c3cd7",
+      "decompressed_sha256": "19021a5c83517828d1db3d8f15eebb57405e5c453d6715c8d75f932582881a3f"
+    },
+    {
+      "path": "validation/results/middle/interval_replays.csv.gz",
+      "sha256": "2a1c76b14a3ce2b513712891aa881760441602f4bbd3c5e53b6b4a2cf62005b8",
+      "decompressed_sha256": "82594e5d4ef11adb5f660de6df6fd1688383e0cc6787bd4a966d00e9c9fe63f2"
+    },
+    {
+      "path": "validation/results/middle/raw_interval_replays.csv.gz",
+      "sha256": "fc657dd9ca698242fdd52ed3dd76f3668a7bfd3f1b0fee88ae732e39ef869730",
+      "decompressed_sha256": "94a28fdb3754cc5dd49c614cbbc8b23ffa092bfded5e7c3218e9082393ea83b7"
+    },
+    {
+      "path": "validation/results/middle/regional_diagnostics.csv.gz",
+      "sha256": "c15531e71de911ee96a3497d696d4a05c0cc42e827c38163a4bbd4196c8e03b8",
+      "decompressed_sha256": "11ed1ccdd0524c890a73d61f6fe56e675003a61bc6111b292d761f9ec91b4859"
+    },
+    {
+      "path": "validation/results/paired_interval_comparison.csv.gz",
+      "sha256": "2002be47cedc98afed37987ffab9a3c17738afb5446cb41eb5c15979b9b53bc8",
+      "decompressed_sha256": "8c826bf81a1c011f598ac7f62081f3ddc52cec60435e1adef391e2b955421d9f"
+    },
+    {
+      "path": "validation/results/paired_vs_primary.csv.gz",
+      "sha256": "5a710f1ea591fadea4b52a7564074e9fc549d57749f2e1a4b1a0a5d7847cfe40",
+      "decompressed_sha256": "aba86981cd16a9a1d5ff42dac2bd91e91201016756f31ae983ed14786e5d62ba"
+    },
+    {
+      "path": "validation/results/pfe_comparisons.csv.gz",
+      "sha256": "4f73a52c284502a32be84a47bb0822304f0698216d9de548dc3264a955b84fa2",
+      "decompressed_sha256": "3af621b96125177c6aebb59b90a619f43c841df0d53be801704b236d813b99f4"
+    },
+    {
+      "path": "validation/results/pfe_replays.csv.gz",
+      "sha256": "e8272cbcafae39eb89c320eb6ddaf67d75f34f3191f9fc38c577dab4fe6884fc",
+      "decompressed_sha256": "a8881d7baca37f774399bc922be108e843caa855573172db90cb9e625256a625"
+    },
+    {
+      "path": "validation/results/pfe_summary.csv.gz",
+      "sha256": "0dcb9d9c4e925d9a8b73e4eb6f17d96c3a6b039c4ccd575de7f2bda03776e9c6",
+      "decompressed_sha256": "d877b027a60ff53440234c07c281e7560d0f8aaf240e1fb7665b173391ee43d6"
+    },
+    {
+      "path": "validation/results/primary_interval_center_summary.csv.gz",
+      "sha256": "6ad4cbcadf43b81140589b6519f99a2f95eeea4aaf61e63d71afdaab04556b5c",
+      "decompressed_sha256": "b23c9cccd482a8b92a373544c1cc916dd36ae6b49a1f298c1cdca9992d6e8e21"
+    },
+    {
+      "path": "validation/results/raw_interval_summary.csv.gz",
+      "sha256": "c8b5129753536c86d3a92755099ea2a8ad10545956e29d766e28e19ed36d164d",
+      "decompressed_sha256": "52e6fdab92372b83fac8afb52e5e001e5556be65c8b3bf2c5b6d198992944366"
+    },
+    {
+      "path": "validation/results/rear/baseline_replays.csv.gz",
+      "sha256": "83a10a4772ed1a55fd54c3ac7b1a23bcf0c079a262fbe22c34fc26a256b70bbd",
+      "decompressed_sha256": "76bb0687f58559ceace989e2ca5c5ea783ca7fb8154be01c26223fd671ed96b2"
+    },
+    {
+      "path": "validation/results/rear/interval_replays.csv.gz",
+      "sha256": "e233d0f9c8d87f4078bf025843a4978ca71cab150d1038bdb003f8a8597d03cb",
+      "decompressed_sha256": "dee02458a2809ee93d7d77335ae868c1f139e1dbe585b45d5b438b1747a8bfb1"
+    },
+    {
+      "path": "validation/results/rear/raw_interval_replays.csv.gz",
+      "sha256": "d251c2bb39761c1afdf72015267c2ed954b6fe4977a205a81dd7d30709ab975e",
+      "decompressed_sha256": "598943a7f1d1be3b6fd9fba4e6fbc1291a7e5fbfca4dd49343b886c755923b81"
+    },
+    {
+      "path": "validation/results/rear/regional_diagnostics.csv.gz",
+      "sha256": "b8c3d384b18905b7aa8b3ec56f1568f55d3590421322d121bc4bec17dcd0466c",
+      "decompressed_sha256": "b8a7163d8b8974f8871919456e111acc966d2995beda6d38fa15afb32b8d4f3e"
+    },
+    {
+      "path": "validation/results/regional_summary.csv.gz",
+      "sha256": "3c1cae8572a4baee59a026af0bdd4b8abc43595e0bfc9426fdabc10be47acc13",
+      "decompressed_sha256": "349f439907d5b0693f9fee36f4541901d306ce7b1fde0f2a6ea17fc451a79fbe"
+    }
+  ],
+  "release_checks": "docs/VALIDATION.json",
+  "independent_input_checks": "docs/GENERALIZATION_VALIDATION.json",
+  "file_manifest": "manifest.json"
+}

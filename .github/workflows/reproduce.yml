@@ -1,0 +1,18 @@
+name: Reproduction smoke check
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -B reproduce.py verify
+      - run: python -B reproduce.py smoke --output outputs/ci_smoke --workers 1
+      - run: python -B reproduce.py summary --output outputs/ci_summary
+      - run: python -B reproduce.py generalization-smoke --output outputs/ci_generalization_smoke --workers 1
+      - run: python -B reproduce.py generalization-summary --output outputs/ci_generalization_summary
+      - run: python -B reproduce.py mass-inertia --output outputs/ci_mass_inertia

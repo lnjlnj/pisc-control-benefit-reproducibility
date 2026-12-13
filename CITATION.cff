@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this software repository when using the code and data."
+title: "PISC control-benefit reproducibility"
+type: software
+authors:
+  - family-names: Lei
+    given-names: Ningjie
+  - family-names: Wu
+    given-names: Bingshi
+version: "2026.12.13"
+date-released: "2026-12-13"
+repository-code: "https://github.com/lnjlnj/pisc-control-benefit-reproducibility"
+url: "https://github.com/lnjlnj/pisc-control-benefit-reproducibility"

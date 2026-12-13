@@ -1,0 +1,488 @@
+{
+  "status": "COMPLETE",
+  "scenario": "primary",
+  "level": "mid",
+  "layer": "imu1",
+  "primary_method": "armwise_raw",
+  "actual_observations_per_controller": 108,
+  "replays": 2048,
+  "rows": [
+    {
+      "method": "raw",
+      "controller": "BPC",
+      "mse_m2": 0.0035811449453504573,
+      "mse_mcse_m2": 0.00013277262240575472,
+      "rmse_cm": 5.984266826730286,
+      "bias_cm": -0.3016979731864146,
+      "mse_mc95_m2": [
+        0.003320910605435178,
+        0.0038413792852657366
+      ],
+      "bias_mcse_cm": 0.25226068100241505,
+      "interpretation": "Monte Carlo uncertainty conditional on this simulated library; not a deployment confidence interval or real-world incidence estimate."
+    },
+    {
+      "method": "raw",
+      "controller": "SMC",
+      "mse_m2": 0.0037040968340385817,
+      "mse_mcse_m2": 0.00013641812880802807,
+      "rmse_cm": 6.086129175460033,
+      "bias_cm": -0.2923513749418026,
+      "mse_mc95_m2": [
+        0.003436717301574847,
+        0.003971476366502317
+      ],
+      "bias_mcse_cm": 0.2548475640122788,
+      "interpretation": "Monte Carlo uncertainty conditional on this simulated library; not a deployment confidence interval or real-world incidence estimate."
+    },
+    {
+      "method": "raw",
+      "controller": "PIB",
+      "mse_m2": 0.004102160941137346,
+      "mse_mcse_m2": 0.00012776970761874926,
+      "rmse_cm": 6.404811426683338,
+      "bias_cm": -0.2687632178013894,
+      "mse_mc95_m2": [
+        0.0038517323142045973,
+        0.004352589568070094
+      ],
+      "bias_mcse_cm": 0.22270295311855115,
+      "interpretation": "Monte Carlo uncertainty conditional on this simulated library; not a deployment confidence interval or real-world incidence estimate."
+    },
+    {
+      "method": "uge_p",
+      "controller": "BPC",
+      "mse_m2": 0.002157591687514152,
+      "mse_mcse_m2": 0.00011991302007641881,
+      "rmse_cm": 4.644988361141664,
+      "bias_cm": -0.37030775044690434,
+      "mse_mc95_m2": [
+        0.001922562168164371,
+        0.002392621206863933
+      ],
+      "bias_mcse_cm": 0.23703439366624884,
+      "interpretation": "Monte Carlo uncertainty conditional on this simulated library; not a deployment confidence interval or real-world incidence estimate."
+    },
+    {
+      "method": "uge_p",
+      "controller": "SMC",
+      "mse_m2": 0.0021711831182915043,
+      "mse_mcse_m2": 0.00012001626973515795,
+      "rmse_cm": 4.65959560293756,
+      "bias_cm": -0.35664466019530006,
+      "mse_mc95_m2": [
+        0.0019359512296105949,
+        0.002406415006972414
+      ],
+      "bias_mcse_cm": 0.2382598554586139,
+      "interpretation": "Monte Carlo uncertainty conditional on this simulated library; not a deployment confidence interval or real-world incidence estimate."
+    },
+    {
+      "method": "uge_p",
+      "controller": "PIB",
+      "mse_m2": 0.0017468932268924222,
+      "mse_mcse_m2": 8.381849505720377e-05,
+      "rmse_cm": 4.179585179048781,
+      "bias_cm": -0.3257129578703665,
+      "mse_mc95_m2": [
+        0.0015826089765803028,
+        0.0019111774772045415
+      ],
+      "bias_mcse_cm": 0.19487551777272347,
+      "interpretation": "Monte Carlo uncertainty conditional on this simulated library; not a deployment confidence interval or real-world incidence estimate."
+    },
+    {
+      "method": "pca1",
+      "controller": "BPC",
+      "mse_m2": 0.001572618008237835,
+      "mse_mcse_m2": 0.00010573507661613878,
+      "rmse_cm": 3.965624803530756,
+      "bias_cm": -0.3784243298605035,
+      "mse_mc95_m2": [
+        0.0013653772580702029,
+        0.001779858758405467
+      ],
+      "bias_mcse_cm": 0.22892765607945648,
+      "interpretation": "Monte Carlo uncertainty conditional on this simulated library; not a deployment confidence interval or real-world incidence estimate."
+    },
+    {
+      "method": "pca1",
+      "controller": "SMC",
+      "mse_m2": 0.0016084245090996377,
+      "mse_mcse_m2": 0.00010714204483275822,
+      "rmse_cm": 4.01051681096045,
+      "bias_cm": -0.3682354637654016,
+      "mse_mc95_m2": [
+        0.0013984261012274315,
+        0.0018184229169718438
+      ],
+      "bias_mcse_cm": 0.23055190222378807,
+      "interpretation": "Monte Carlo uncertainty conditional on this simulated library; not a deployment confidence interval or real-world incidence estimate."
+    },
+    {
+      "method": "pca1",
+      "controller": "PIB",
+      "mse_m2": 0.0011921300355819265,
+      "mse_mcse_m2": 6.954348451617154e-05,
+      "rmse_cm": 3.4527236141659623,
+      "bias_cm": -0.33696718924842406,
+      "mse_mc95_m2": [
+        0.0010558248059302302,
+        0.0013284352652336228
+      ],
+      "bias_mcse_cm": 0.1858361198690698,
+      "interpretation": "Monte Carlo uncertainty conditional on this simulated library; not a deployment confidence interval or real-world incidence estimate."
+    },
+    {
+      "method": "raw_geometry",
+      "controller": "BPC",
+      "mse_m2": 0.001875614813187283,
+      "mse_mcse_m2": 0.00010794599886868389,
+      "rmse_cm": 4.330836885853914,
+      "bias_cm": -0.363282024137423,
+      "mse_mc95_m2": [
+        0.0016640406554046625,
+        0.0020871889709699032
+      ],
+      "bias_mcse_cm": 0.23347672829567176,
+      "interpretation": "Monte Carlo uncertainty conditional on this simulated library; not a deployment confidence interval or real-world incidence estimate."
+    },
+    {
+      "method": "raw_geometry",
+      "controller": "SMC",
+      "mse_m2": 0.0019066695252166613,
+      "mse_mcse_m2": 0.00010925849137338804,
+      "rmse_cm": 4.366542711593076,
+      "bias_cm": -0.35199520004040613,
+      "mse_mc95_m2": [
+        0.0016925228821248208,
+        0.002120816168308502
+      ],
+      "bias_mcse_cm": 0.2351015252655569,
+      "interpretation": "Monte Carlo uncertainty conditional on this simulated library; not a deployment confidence interval or real-world incidence estimate."
+    },
+    {
+      "method": "raw_geometry",
+      "controller": "PIB",
+      "mse_m2": 0.0015779338671214002,
+      "mse_mcse_m2": 7.320930527781993e-05,
+      "rmse_cm": 3.9723215719795397,
+      "bias_cm": -0.33366745439919987,
+      "mse_mc95_m2": [
+        0.001434443628776873,
+        0.0017214241054659273
+      ],
+      "bias_mcse_cm": 0.19245324289209126,
+      "interpretation": "Monte Carlo uncertainty conditional on this simulated library; not a deployment confidence interval or real-world incidence estimate."
+    },
+    {
+      "method": "uge_p_l1cap2",
+      "controller": "BPC",
+      "mse_m2": 0.002060518563622424,
+      "mse_mcse_m2": 0.00011472397269381309,
+      "rmse_cm": 4.539293517302471,
+      "bias_cm": -0.3434382190761577,
+      "mse_mc95_m2": [
+        0.0018356595771425502,
+        0.0022853775501022974
+      ],
+      "bias_mcse_cm": 0.23551629183903236,
+      "interpretation": "Monte Carlo uncertainty conditional on this simulated library; not a deployment confidence interval or real-world incidence estimate."
+    },
+    {
+      "method": "uge_p_l1cap2",
+      "controller": "SMC",
+      "mse_m2": 0.0021470873668202805,
+      "mse_mcse_m2": 0.00011695583532566925,
+      "rmse_cm": 4.633667410184163,
+      "bias_cm": -0.3319870636736907,
+      "mse_mc95_m2": [
+        0.0019178539295819689,
+        0.002376320804058592
+      ],
+      "bias_mcse_cm": 0.23779003912068364,
+      "interpretation": "Monte Carlo uncertainty conditional on this simulated library; not a deployment confidence interval or real-world incidence estimate."
+    },
+    {
+      "method": "uge_p_l1cap2",
+      "controller": "PIB",
+      "mse_m2": 0.0018991019708178474,
+      "mse_mcse_m2": 8.447341247760848e-05,
+      "rmse_cm": 4.357868711672998,
+      "bias_cm": -0.307825871264542,
+      "mse_mc95_m2": [
+        0.0017335340823617347,
+        0.00206466985927396
+      ],
+      "bias_mcse_cm": 0.19645174723137154,
+      "interpretation": "Monte Carlo uncertainty conditional on this simulated library; not a deployment confidence interval or real-world incidence estimate."
+    },
+    {
+      "method": "armwise_pca",
+      "controller": "BPC",
+      "mse_m2": 0.0014934859862258823,
+      "mse_mcse_m2": 0.00010779070527066303,
+      "rmse_cm": 3.864564640714245,
+      "bias_cm": -0.34860061667034575,
+      "mse_mc95_m2": [
+        0.0012822162038953829,
+        0.0017047557685563818
+      ],
+      "bias_mcse_cm": 0.23074367640882193,
+      "interpretation": "Monte Carlo uncertainty conditional on this simulated library; not a deployment confidence interval or real-world incidence estimate."
+    },
+    {
+      "method": "armwise_pca",
+      "controller": "SMC",
+      "mse_m2": 0.001530419764346768,
+      "mse_mcse_m2": 0.00010906917177218501,
+      "rmse_cm": 3.9120579805861366,
+      "bias_cm": -0.3389224002146435,
+      "mse_mc95_m2": [
+        0.0013166441876732854,
+        0.0017441953410202507
+      ],
+      "bias_mcse_cm": 0.23226341841880097,
+      "interpretation": "Monte Carlo uncertainty conditional on this simulated library; not a deployment confidence interval or real-world incidence estimate."
+    },
+    {
+      "method": "armwise_pca",
+      "controller": "PIB",
+      "mse_m2": 0.0011536868637326801,
+      "mse_mcse_m2": 7.026402356495206e-05,
+      "rmse_cm": 3.396596625642615,
+      "bias_cm": -0.31871768487042984,
+      "mse_mc95_m2": [
+        0.0010159693775453741,
+        0.0012914043499199861
+      ],
+      "bias_mcse_cm": 0.1870925871579622,
+      "interpretation": "Monte Carlo uncertainty conditional on this simulated library; not a deployment confidence interval or real-world incidence estimate."
+    },
+    {
+      "method": "armwise_raw",
+      "controller": "BPC",
+      "mse_m2": 0.0016345242019647722,
+      "mse_mcse_m2": 0.00010961291987432304,
+      "rmse_cm": 4.042924933714169,
+      "bias_cm": -0.37930052701401784,
+      "mse_mc95_m2": [
+        0.001419682879011099,
+        0.0018493655249184455
+      ],
+      "bias_mcse_cm": 0.23199286095700483,
+      "interpretation": "Monte Carlo uncertainty conditional on this simulated library; not a deployment confidence interval or real-world incidence estimate."
+    },
+    {
+      "method": "armwise_raw",
+      "controller": "SMC",
+      "mse_m2": 0.001684888986874352,
+      "mse_mcse_m2": 0.0001108061913484007,
+      "rmse_cm": 4.104739927053055,
+      "bias_cm": -0.3692793390763871,
+      "mse_mc95_m2": [
+        0.0014677088518314867,
+        0.0019020691219172174
+      ],
+      "bias_mcse_cm": 0.23370629850288896,
+      "interpretation": "Monte Carlo uncertainty conditional on this simulated library; not a deployment confidence interval or real-world incidence estimate."
+    },
+    {
+      "method": "armwise_raw",
+      "controller": "PIB",
+      "mse_m2": 0.0013833090886403924,
+      "mse_mcse_m2": 7.348776037888744e-05,
+      "rmse_cm": 3.7192863410073613,
+      "bias_cm": -0.34672893249382897,
+      "mse_mc95_m2": [
+        0.0012392730782977732,
+        0.0015273450989830117
+      ],
+      "bias_mcse_cm": 0.1898745980978265,
+      "interpretation": "Monte Carlo uncertainty conditional on this simulated library; not a deployment confidence interval or real-world incidence estimate."
+    }
+  ],
+  "comparisons_to_raw": [
+    {
+      "method": "uge_p",
+      "controller": "BPC",
+      "mse_difference_m2": -0.001423553257836305,
+      "mc95_m2": [
+        -0.0016351992461512061,
+        -0.0012119072695214038
+      ],
+      "mse_ratio": 0.6024865567967137
+    },
+    {
+      "method": "uge_p",
+      "controller": "SMC",
+      "mse_difference_m2": -0.0015329137157470767,
+      "mc95_m2": [
+        -0.0017485474481715095,
+        -0.001317279983322644
+      ],
+      "mse_ratio": 0.5861572241685327
+    },
+    {
+      "method": "uge_p",
+      "controller": "PIB",
+      "mse_difference_m2": -0.002355267714244923,
+      "mc95_m2": [
+        -0.0026021497245906633,
+        -0.002108385703899183
+      ],
+      "mse_ratio": 0.42584707230138236
+    },
+    {
+      "method": "pca1",
+      "controller": "BPC",
+      "mse_difference_m2": -0.002008526937112623,
+      "mc95_m2": [
+        -0.0021779557818221522,
+        -0.0018390980924030932
+      ],
+      "mse_ratio": 0.4391383292875725
+    },
+    {
+      "method": "pca1",
+      "controller": "SMC",
+      "mse_difference_m2": -0.002095672324938944,
+      "mc95_m2": [
+        -0.0022701932561374613,
+        -0.0019211513937404268
+      ],
+      "mse_ratio": 0.4342285261873055
+    },
+    {
+      "method": "pca1",
+      "controller": "PIB",
+      "mse_difference_m2": -0.002910030905555419,
+      "mc95_m2": [
+        -0.003123385093535393,
+        -0.0026966767175754447
+      ],
+      "mse_ratio": 0.2906102546165345
+    },
+    {
+      "method": "raw_geometry",
+      "controller": "BPC",
+      "mse_difference_m2": -0.0017055301321631739,
+      "mc95_m2": [
+        -0.0018803991810764085,
+        -0.0015306610832499393
+      ],
+      "mse_ratio": 0.523747248941283
+    },
+    {
+      "method": "raw_geometry",
+      "controller": "SMC",
+      "mse_difference_m2": -0.0017974273088219202,
+      "mc95_m2": [
+        -0.001977746901113406,
+        -0.0016171077165304342
+      ],
+      "mse_ratio": 0.5147461339820907
+    },
+    {
+      "method": "raw_geometry",
+      "controller": "PIB",
+      "mse_difference_m2": -0.0025242270740159453,
+      "mc95_m2": [
+        -0.002744669516063627,
+        -0.0023037846319682634
+      ],
+      "mse_ratio": 0.38465918079847683
+    },
+    {
+      "method": "uge_p_l1cap2",
+      "controller": "BPC",
+      "mse_difference_m2": -0.0015206263817280335,
+      "mc95_m2": [
+        -0.0016637397633878371,
+        -0.0013775130000682298
+      ],
+      "mse_ratio": 0.5753798282579087
+    },
+    {
+      "method": "uge_p_l1cap2",
+      "controller": "SMC",
+      "mse_difference_m2": -0.0015570094672183012,
+      "mc95_m2": [
+        -0.001703717244822317,
+        -0.0014103016896142855
+      ],
+      "mse_ratio": 0.5796520617630042
+    },
+    {
+      "method": "uge_p_l1cap2",
+      "controller": "PIB",
+      "mse_difference_m2": -0.0022030589703194983,
+      "mc95_m2": [
+        -0.0023886420272681897,
+        -0.002017475913370807
+      ],
+      "mse_ratio": 0.46295159991731366
+    },
+    {
+      "method": "armwise_pca",
+      "controller": "BPC",
+      "mse_difference_m2": -0.0020876589591245754,
+      "mc95_m2": [
+        -0.002264309007886543,
+        -0.0019110089103626078
+      ],
+      "mse_ratio": 0.41704147947570075
+    },
+    {
+      "method": "armwise_pca",
+      "controller": "SMC",
+      "mse_difference_m2": -0.0021736770696918137,
+      "mc95_m2": [
+        -0.0023561477343125147,
+        -0.0019912064050711126
+      ],
+      "mse_ratio": 0.41316948042045365
+    },
+    {
+      "method": "armwise_pca",
+      "controller": "PIB",
+      "mse_difference_m2": -0.0029484740774046655,
+      "mc95_m2": [
+        -0.0031721710536658627,
+        -0.0027247771011434684
+      ],
+      "mse_ratio": 0.2812388105408693
+    },
+    {
+      "method": "armwise_raw",
+      "controller": "BPC",
+      "mse_difference_m2": -0.001946620743385685,
+      "mc95_m2": [
+        -0.002110845453372671,
+        -0.001782396033398699
+      ],
+      "mse_ratio": 0.45642503358791436
+    },
+    {
+      "method": "armwise_raw",
+      "controller": "SMC",
+      "mse_difference_m2": -0.0020192078471642297,
+      "mc95_m2": [
+        -0.0021881360590067025,
+        -0.0018502796353217566
+      ],
+      "mse_ratio": 0.4548717440081919
+    },
+    {
+      "method": "armwise_raw",
+      "controller": "PIB",
+      "mse_difference_m2": -0.002718851852496953,
+      "mc95_m2": [
+        -0.0029261347122635797,
+        -0.002511568992730326
+      ],
+      "mse_ratio": 0.33721472864905755
+    }
+  ],
+  "analysis_seal_sha256": "51232f0a088915718ced491ac4bb5c1e239125596b5cd4819a769759f87e5447"
+}

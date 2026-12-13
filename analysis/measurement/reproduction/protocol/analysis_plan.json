@@ -1,0 +1,128 @@
+{
+  "version": 13,
+  "seed": 2026092001,
+  "calibration_replays": 512,
+  "validation_replays": 1024,
+  "nominal_coverage": 0.95,
+  "methods": [
+    "raw",
+    "armwise_raw"
+  ],
+  "scenarios": [
+    "design",
+    "imu",
+    "response",
+    "joint",
+    "timing",
+    "clock",
+    "timing_interp",
+    "clock_interp"
+  ],
+  "selection": "Three of six pairs per vehicle-speed context within one side-impact region; six contexts, 18 pairs, 36 executed outcomes per controller.",
+  "target": "Region-specific medium-amplitude finite-library mean, equal weights across six contexts and all six pairs. Rear-side is primary after the multi-region characterization; middle and front are retained as comparisons.",
+  "assignments": "Independent fair OFF/ON assignment at each pair.",
+  "imu": {
+    "sample_hz": 100,
+    "channel_sd": [
+      0.2,
+      0.0980665,
+      0.0980665
+    ],
+    "units": [
+      "deg/s",
+      "m/s^2",
+      "m/s^2"
+    ],
+    "model": "Independent Gaussian sample errors; shared baseline subtraction induces covariance across the three feature windows."
+  },
+  "response": {
+    "sample_hz": 100,
+    "reference_offset_sd_m": 0.01,
+    "reference_heading_sd_rad": 0.0002,
+    "execution_offset_sd_m": 0.005,
+    "sample_lateral_noise_sd_m": 0.005,
+    "model": "One reference offset and heading error shared by all executions in a context; one independent offset per execution; independent lateral sample noise. Recompute max absolute displacement after reference rotation.",
+    "evidence": "Declared virtual-instrument assumptions for method validation; not hardware calibration or measured repeatability distributions."
+  },
+  "timing": {
+    "random_shift_s": [
+      -0.002,
+      0.002
+    ],
+    "random_probabilities": [
+      0.5,
+      0.5
+    ],
+    "model": "The timing scenario adds independent endpoint registration shifts before assignment; the clock stress scenario instead applies -2 ms to OFF and +2 ms to ON."
+  },
+  "scale": "sqrt(sum_c(var(z_c,ddof=1)/3)/6^2); diagnostic t with 12 degrees of freedom; empirical coverage checked.",
+  "intervals": {
+    "diagnostic": "Estimate plus/minus t(.975,12) times observable scale.",
+    "calibrated": "Use calibration mean error b and order-statistic quantiles of (error-b)/scale. Freeze b and quantiles before validation. Invert error interval around the observed estimate.",
+    "interpretation": "Simulation-calibrated repeated-procedure intervals conditional on the fixed library and declared observation law; not a physical GUM budget.",
+    "mismatch_test": "Apply the aligned joint calibration unchanged to hard-window and interpolated differential-clock scenarios. Also retain matched calibration of every scenario."
+  },
+  "validation": "Independent calibration and validation random seeds; reference outcomes are used by the calibration/scoring layer only. The estimator and observable scale receive only executed outcomes and early features.",
+  "source_decomposition": "Selection + clean adjustment residual + auxiliary-channel increment + response-channel increment. Sequential increments use shared draws; response increment includes interaction with auxiliary processing. Report full covariance, bias and variance closure.",
+  "exclusions": "Physical model discrepancy, calibrated hardware uncertainty, and real-world collision occurrence probabilities are not assigned invented distributions.",
+  "reporting": "Coverage and width are measured for each method/controller/scenario; report binomial Monte Carlo intervals. Keep any undercoverage or widening. No tuning on validation results.",
+  "scopes": {
+    "rear": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      15
+    ],
+    "middle": [
+      1,
+      4,
+      7,
+      10,
+      13,
+      16
+    ],
+    "front": [
+      2,
+      5,
+      8,
+      11,
+      14,
+      17
+    ]
+  },
+  "primary_scope": "rear",
+  "design_basis": "Regional focus and interpolation comparison were fixed before the regional replays, following inspection of pooled results; this is not a prospective preregistration.",
+  "interpolation": {
+    "rule": "Linearly interpolate the same noisy 100 Hz samples at three nominal nodes in each window, shifted by the actual registration error; average and subtract the similarly interpolated baseline.",
+    "baseline_nodes_s": [
+      -0.03,
+      -0.02,
+      -0.01
+    ],
+    "window_nodes_s": [
+      [
+        0.06,
+        0.07,
+        0.08
+      ],
+      [
+        0.1,
+        0.11,
+        0.12
+      ],
+      [
+        0.13,
+        0.14,
+        0.15
+      ]
+    ],
+    "residual_shift_s": [
+      -0.002,
+      0.002
+    ],
+    "latest_available_sample_s": 0.16,
+    "fairness": "Both rules use the same 100 Hz sample stream available through 160 ms, same outcomes, errors and assignments. Interpolation does not remove or observe the imposed registration error. PISC activation remains 200 ms."
+  }
+}

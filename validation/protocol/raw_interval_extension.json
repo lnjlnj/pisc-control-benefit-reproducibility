@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "date": "2026-12-04",
+  "extension": "raw_intervals_and_center_reporting",
+  "count": 1024,
+  "seed": 2026120401,
+  "phase": 1,
+  "scopes": [
+    "rear",
+    "middle",
+    "front"
+  ],
+  "scenarios": [
+    "design",
+    "joint",
+    "clock",
+    "clock_interp",
+    "reference_bias",
+    "differential_reference",
+    "noise_x3",
+    "clock_drift"
+  ],
+  "raw_interval": "mean(A*(y0-y1)) +/- t(.975,12)*sqrt(sum_c(var(R_c,ddof=1)/3)/36)",
+  "raw_calibration": "Frozen original raw design constants for design; frozen original raw joint constants for every other scenario.",
+  "comparisons": "Paired same-replay width and coverage differences; no tuning or changed algorithm.",
+  "center": "Arithmetic midpoint of each interval, distinct from the uncentered point estimate and from the bias-corrected point alone.",
+  "theory": "Descriptive computational validation; no added coverage theorem. Shared reference errors remain stress cases."
+}

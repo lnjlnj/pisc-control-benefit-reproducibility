@@ -1,0 +1,66 @@
+{
+  "status": "passed",
+  "enumeration": [
+    {
+      "C": 2,
+      "N": 3,
+      "m": 2,
+      "alpha": [
+        0.2,
+        0.8
+      ],
+      "designs": 144,
+      "mean_estimate": 0.7445052933180416,
+      "target": 0.7445052933180417,
+      "empirical_variance": 0.9287789493431435,
+      "mean_signed_variance": 0.9307562632300274,
+      "mean_positive_variance": 0.9319636086250019,
+      "derived_excess": 0.0019773138868837852,
+      "identity_absolute_error": 3.946495907847236e-17,
+      "negative_signed_fraction": 0.0
+    },
+    {
+      "C": 2,
+      "N": 4,
+      "m": 3,
+      "alpha": [
+        0.73,
+        0.27
+      ],
+      "designs": 1024,
+      "mean_estimate": 0.7939134514881612,
+      "target": 0.7939134514881612,
+      "empirical_variance": 0.2961947334524344,
+      "mean_signed_variance": 0.30470128045963113,
+      "mean_positive_variance": 0.30962885820377195,
+      "derived_excess": 0.008506547007196736,
+      "identity_absolute_error": 1.734723475976807e-17,
+      "negative_signed_fraction": 0.0048828125
+    },
+    {
+      "C": 2,
+      "N": 3,
+      "m": 2,
+      "alpha": [
+        0.0,
+        1.0
+      ],
+      "designs": 144,
+      "mean_estimate": 0.762363881292835,
+      "target": 0.7623638812928352,
+      "empirical_variance": 1.7235447885255444,
+      "mean_signed_variance": 1.7263791331373772,
+      "mean_positive_variance": 1.7263791331373772,
+      "derived_excess": 0.002834344611833055,
+      "identity_absolute_error": 2.0426368929626904e-16,
+      "negative_signed_fraction": 0.0
+    }
+  ],
+  "interface_checks": {
+    "default_vs_frozen_max_absolute_error": 6.661338147750939e-16,
+    "malformed_input_cases_rejected": 12,
+    "array_mapping_weights_equal": true,
+    "integral_float_labels_accepted": true
+  },
+  "scope": "Variance expectation identity and implementation checks only; no confidence coverage theorem."
+}

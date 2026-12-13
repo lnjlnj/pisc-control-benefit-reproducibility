@@ -1,0 +1,42 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "C": 2,
+      "N": 3,
+      "m": 2,
+      "exhaustive_designs": 144,
+      "estimate_mean": 1.1409883019610692,
+      "target": 1.140988301961069,
+      "true_variance": 0.7358795527814467,
+      "mean_signed_variance": 0.7521611553607573,
+      "mean_positive_variance": 0.7650157941968594,
+      "observed_excess": 0.01628160257931066,
+      "derived_excess": 0.016281602579310692,
+      "variance_identity_absolute_error": 3.122502256758253e-17,
+      "maximum_pair_covariance_absolute_error": 3.5670251474773096e-16,
+      "maximum_conditional_pair_mean_absolute_error": 4.440892098500626e-16,
+      "signed_negative_fraction": 0.006944444444444444,
+      "positive_negative_count": 0
+    },
+    {
+      "C": 2,
+      "N": 4,
+      "m": 3,
+      "exhaustive_designs": 1024,
+      "estimate_mean": 0.8011976611058425,
+      "target": 0.8011976611058423,
+      "true_variance": 0.21122046396502392,
+      "mean_signed_variance": 0.21714774479244164,
+      "mean_positive_variance": 0.22230669635056213,
+      "observed_excess": 0.005927280827417725,
+      "derived_excess": 0.0059272808274177325,
+      "variance_identity_absolute_error": 7.806255641895632e-18,
+      "maximum_pair_covariance_absolute_error": 1.5265566588595902e-16,
+      "maximum_conditional_pair_mean_absolute_error": 5.551115123125783e-16,
+      "signed_negative_fraction": 0.0,
+      "positive_negative_count": 0
+    }
+  ],
+  "scope": "Exact finite enumeration of assignment-excluded armwise ridge; not a confidence coverage theorem."
+}

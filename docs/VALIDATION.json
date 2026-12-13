@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-12",
+  "status": "passed",
+  "environment": {
+    "python": "3.11.4",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pandas": "2.2.2",
+    "matplotlib": "3.9.0"
+  },
+  "commands": {
+    "summary": {
+      "status": "COMPLETE",
+      "mode": "REPRODUCTION",
+      "elapsed_s": 4.368451100002858
+    },
+    "smoke": {
+      "status": "COMPLETE",
+      "mode": "SOFTWARE_SMOKE_NOT_SCIENTIFIC",
+      "elapsed_s": 5.914003800004139
+    },
+    "original": {
+      "status": "COMPLETE",
+      "mode": "REPRODUCTION",
+      "elapsed_s": 164.55372609999904
+    },
+    "angular": {
+      "status": "COMPLETE",
+      "mode": "REPRODUCTION",
+      "elapsed_s": 29.396246200005407
+    },
+    "transfer": {
+      "status": "COMPLETE",
+      "mode": "REPRODUCTION",
+      "elapsed_s": 68.79683120000118
+    },
+    "pooled": {
+      "status": "COMPLETE",
+      "mode": "REPRODUCTION",
+      "elapsed_s": 206.47245220000332
+    },
+    "exclusion": {
+      "status": "COMPLETE",
+      "mode": "REPRODUCTION",
+      "elapsed_s": 16.557483699987642
+    },
+    "figures": {
+      "status": "COMPLETE",
+      "mode": "REPRODUCTION",
+      "elapsed_s": 5.007954600005178
+    },
+    "characterization": {
+      "status": "COMPLETE",
+      "mode": "REPRODUCTION",
+      "elapsed_s": 0.5088375000050291
+    },
+    "observed-validation": {
+      "status": "COMPLETE",
+      "mode": "REPRODUCTION",
+      "elapsed_s": 262.13693069999863
+    }
+  },
+  "numeric_regression": {
+    "status": "passed",
+    "checks": [
+      {
+        "name": "angular all 36 summaries",
+        "values": 108,
+        "max_absolute_difference": 1.1102230246251565e-16
+      },
+      {
+        "name": "observed-validation interval_summary",
+        "values": 1944,
+        "max_absolute_difference": 4.440892098500626e-16
+      },
+      {
+        "name": "observed-validation baseline_summary",
+        "values": 648,
+        "max_absolute_difference": 5.684341886080802e-14
+      },
+      {
+        "name": "observed-validation regional_summary",
+        "values": 324,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "observed-validation raw_interval_summary",
+        "values": 1584,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "observed-validation pfe_summary",
+        "values": 252,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "observed-validation pfe_comparisons",
+        "values": 648,
+        "max_absolute_difference": 2.842170943040401e-14
+      },
+      {
+        "name": "observed-validation primary_interval_center_summary",
+        "values": 2376,
+        "max_absolute_difference": 4.440892098500626e-16
+      },
+      {
+        "name": "original rear estimates",
+        "values": 73728,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "original rear scales",
+        "values": 73728,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "original rear components",
+        "values": 294912,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "original rear truth",
+        "values": 3,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "original middle estimates",
+        "values": 73728,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "original middle scales",
+        "values": 73728,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "original middle components",
+        "values": 294912,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "original middle truth",
+        "values": 3,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "original front estimates",
+        "values": 73728,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "original front scales",
+        "values": 73728,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "original front components",
+        "values": 294912,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "original front truth",
+        "values": 3,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "pooled mse_m2",
+        "values": 21,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "pooled rmse_cm",
+        "values": 21,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "pooled bias_cm",
+        "values": 21,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "transfer mse_m2",
+        "values": 162,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "transfer rmse_cm",
+        "values": 162,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "transfer bias_cm",
+        "values": 162,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "exclusion all regional summaries",
+        "values": 486,
+        "max_absolute_difference": 4.440892098500626e-16
+      },
+      {
+        "name": "characterization impact",
+        "values": 8209,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "characterization axes",
+        "values": 3889,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "characterization absolute",
+        "values": 27,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "characterization tires",
+        "values": 540,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "name": "characterization numerical",
+        "values": 2125,
+        "max_absolute_difference": 0.0
+      }
+    ],
+    "total_numeric_values": 1350822,
+    "tolerance": 1e-09
+  },
+  "independent_copy_smoke": {
+    "status": "passed",
+    "performed_by": "independent verification",
+    "details": "Repository copied to a clean directory; verifier and full smoke path executed from an unrelated working directory with the pinned environment."
+  },
+  "scope": "Statistical reproduction from supplied simulation-derived records; no fresh CarSim trajectories were generated.",
+  "record_context": "Recorded command execution and numerical regression checks on supplied data. Test dates and timings describe the completed runs, not a later environment.",
+  "generalization_extension": {
+    "date": "2026-12-13",
+    "status": "passed",
+    "report": "docs/GENERALIZATION_VALIDATION.json",
+    "full_replay_elapsed_s": 266.25022780001746,
+    "interval_rows": 589824,
+    "point_rows": 516096,
+    "all_six_replay_files_byte_identical_to_original": true
+  },
+  "entry_point": "reproduce.py"
+}

@@ -1,0 +1,1298 @@
+[
+  {
+    "pair_id": "r20261204_iid_D_sedan_v54_rear_b0_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v54_rear_b0",
+    "block": 0,
+    "context": 0,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v54_rear_b0_mid_e0",
+      "r20261204_iid_D_sedan_v54_rear_b0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v54_rear_b1_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v54_rear_b1",
+    "block": 1,
+    "context": 0,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v54_rear_b1_mid_e0",
+      "r20261204_iid_D_sedan_v54_rear_b1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v54_rear_b2_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v54_rear_b2",
+    "block": 2,
+    "context": 0,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v54_rear_b2_mid_e0",
+      "r20261204_iid_D_sedan_v54_rear_b2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v54_rear_b3_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v54_rear_b3",
+    "block": 3,
+    "context": 0,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v54_rear_b3_mid_e0",
+      "r20261204_iid_D_sedan_v54_rear_b3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v54_rear_b4_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v54_rear_b4",
+    "block": 4,
+    "context": 0,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v54_rear_b4_mid_e0",
+      "r20261204_iid_D_sedan_v54_rear_b4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v54_rear_b5_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v54_rear_b5",
+    "block": 5,
+    "context": 0,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v54_rear_b5_mid_e0",
+      "r20261204_iid_D_sedan_v54_rear_b5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v54_central_b0_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v54_central_b0",
+    "block": 0,
+    "context": 1,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v54_central_b0_mid_e0",
+      "r20261204_iid_D_sedan_v54_central_b0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v54_central_b1_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v54_central_b1",
+    "block": 1,
+    "context": 1,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v54_central_b1_mid_e0",
+      "r20261204_iid_D_sedan_v54_central_b1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v54_central_b2_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v54_central_b2",
+    "block": 2,
+    "context": 1,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v54_central_b2_mid_e0",
+      "r20261204_iid_D_sedan_v54_central_b2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v54_central_b3_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v54_central_b3",
+    "block": 3,
+    "context": 1,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v54_central_b3_mid_e0",
+      "r20261204_iid_D_sedan_v54_central_b3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v54_central_b4_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v54_central_b4",
+    "block": 4,
+    "context": 1,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v54_central_b4_mid_e0",
+      "r20261204_iid_D_sedan_v54_central_b4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v54_central_b5_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v54_central_b5",
+    "block": 5,
+    "context": 1,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v54_central_b5_mid_e0",
+      "r20261204_iid_D_sedan_v54_central_b5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v54_front_b0_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v54_front_b0",
+    "block": 0,
+    "context": 2,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v54_front_b0_mid_e0",
+      "r20261204_iid_D_sedan_v54_front_b0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v54_front_b1_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v54_front_b1",
+    "block": 1,
+    "context": 2,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v54_front_b1_mid_e0",
+      "r20261204_iid_D_sedan_v54_front_b1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v54_front_b2_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v54_front_b2",
+    "block": 2,
+    "context": 2,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v54_front_b2_mid_e0",
+      "r20261204_iid_D_sedan_v54_front_b2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v54_front_b3_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v54_front_b3",
+    "block": 3,
+    "context": 2,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v54_front_b3_mid_e0",
+      "r20261204_iid_D_sedan_v54_front_b3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v54_front_b4_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v54_front_b4",
+    "block": 4,
+    "context": 2,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v54_front_b4_mid_e0",
+      "r20261204_iid_D_sedan_v54_front_b4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v54_front_b5_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v54_front_b5",
+    "block": 5,
+    "context": 2,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v54_front_b5_mid_e0",
+      "r20261204_iid_D_sedan_v54_front_b5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v66_rear_b0_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v66_rear_b0",
+    "block": 0,
+    "context": 3,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v66_rear_b0_mid_e0",
+      "r20261204_iid_D_sedan_v66_rear_b0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v66_rear_b1_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v66_rear_b1",
+    "block": 1,
+    "context": 3,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v66_rear_b1_mid_e0",
+      "r20261204_iid_D_sedan_v66_rear_b1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v66_rear_b2_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v66_rear_b2",
+    "block": 2,
+    "context": 3,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v66_rear_b2_mid_e0",
+      "r20261204_iid_D_sedan_v66_rear_b2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v66_rear_b3_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v66_rear_b3",
+    "block": 3,
+    "context": 3,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v66_rear_b3_mid_e0",
+      "r20261204_iid_D_sedan_v66_rear_b3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v66_rear_b4_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v66_rear_b4",
+    "block": 4,
+    "context": 3,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v66_rear_b4_mid_e0",
+      "r20261204_iid_D_sedan_v66_rear_b4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v66_rear_b5_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v66_rear_b5",
+    "block": 5,
+    "context": 3,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v66_rear_b5_mid_e0",
+      "r20261204_iid_D_sedan_v66_rear_b5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v66_central_b0_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v66_central_b0",
+    "block": 0,
+    "context": 4,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v66_central_b0_mid_e0",
+      "r20261204_iid_D_sedan_v66_central_b0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v66_central_b1_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v66_central_b1",
+    "block": 1,
+    "context": 4,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v66_central_b1_mid_e0",
+      "r20261204_iid_D_sedan_v66_central_b1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v66_central_b2_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v66_central_b2",
+    "block": 2,
+    "context": 4,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v66_central_b2_mid_e0",
+      "r20261204_iid_D_sedan_v66_central_b2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v66_central_b3_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v66_central_b3",
+    "block": 3,
+    "context": 4,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v66_central_b3_mid_e0",
+      "r20261204_iid_D_sedan_v66_central_b3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v66_central_b4_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v66_central_b4",
+    "block": 4,
+    "context": 4,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v66_central_b4_mid_e0",
+      "r20261204_iid_D_sedan_v66_central_b4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v66_central_b5_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v66_central_b5",
+    "block": 5,
+    "context": 4,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v66_central_b5_mid_e0",
+      "r20261204_iid_D_sedan_v66_central_b5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v66_front_b0_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v66_front_b0",
+    "block": 0,
+    "context": 5,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v66_front_b0_mid_e0",
+      "r20261204_iid_D_sedan_v66_front_b0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v66_front_b1_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v66_front_b1",
+    "block": 1,
+    "context": 5,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v66_front_b1_mid_e0",
+      "r20261204_iid_D_sedan_v66_front_b1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v66_front_b2_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v66_front_b2",
+    "block": 2,
+    "context": 5,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v66_front_b2_mid_e0",
+      "r20261204_iid_D_sedan_v66_front_b2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v66_front_b3_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v66_front_b3",
+    "block": 3,
+    "context": 5,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v66_front_b3_mid_e0",
+      "r20261204_iid_D_sedan_v66_front_b3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v66_front_b4_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v66_front_b4",
+    "block": 4,
+    "context": 5,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v66_front_b4_mid_e0",
+      "r20261204_iid_D_sedan_v66_front_b4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_sedan_v66_front_b5_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "r20261204_iid_v66_front_b5",
+    "block": 5,
+    "context": 5,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_sedan_v66_front_b5_mid_e0",
+      "r20261204_iid_D_sedan_v66_front_b5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v54_rear_b0_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v54_rear_b0",
+    "block": 0,
+    "context": 6,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v54_rear_b0_mid_e0",
+      "r20261204_iid_D_suv_v54_rear_b0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v54_rear_b1_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v54_rear_b1",
+    "block": 1,
+    "context": 6,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v54_rear_b1_mid_e0",
+      "r20261204_iid_D_suv_v54_rear_b1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v54_rear_b2_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v54_rear_b2",
+    "block": 2,
+    "context": 6,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v54_rear_b2_mid_e0",
+      "r20261204_iid_D_suv_v54_rear_b2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v54_rear_b3_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v54_rear_b3",
+    "block": 3,
+    "context": 6,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v54_rear_b3_mid_e0",
+      "r20261204_iid_D_suv_v54_rear_b3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v54_rear_b4_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v54_rear_b4",
+    "block": 4,
+    "context": 6,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v54_rear_b4_mid_e0",
+      "r20261204_iid_D_suv_v54_rear_b4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v54_rear_b5_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v54_rear_b5",
+    "block": 5,
+    "context": 6,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v54_rear_b5_mid_e0",
+      "r20261204_iid_D_suv_v54_rear_b5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v54_central_b0_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v54_central_b0",
+    "block": 0,
+    "context": 7,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v54_central_b0_mid_e0",
+      "r20261204_iid_D_suv_v54_central_b0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v54_central_b1_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v54_central_b1",
+    "block": 1,
+    "context": 7,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v54_central_b1_mid_e0",
+      "r20261204_iid_D_suv_v54_central_b1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v54_central_b2_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v54_central_b2",
+    "block": 2,
+    "context": 7,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v54_central_b2_mid_e0",
+      "r20261204_iid_D_suv_v54_central_b2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v54_central_b3_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v54_central_b3",
+    "block": 3,
+    "context": 7,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v54_central_b3_mid_e0",
+      "r20261204_iid_D_suv_v54_central_b3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v54_central_b4_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v54_central_b4",
+    "block": 4,
+    "context": 7,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v54_central_b4_mid_e0",
+      "r20261204_iid_D_suv_v54_central_b4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v54_central_b5_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v54_central_b5",
+    "block": 5,
+    "context": 7,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v54_central_b5_mid_e0",
+      "r20261204_iid_D_suv_v54_central_b5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v54_front_b0_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v54_front_b0",
+    "block": 0,
+    "context": 8,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v54_front_b0_mid_e0",
+      "r20261204_iid_D_suv_v54_front_b0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v54_front_b1_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v54_front_b1",
+    "block": 1,
+    "context": 8,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v54_front_b1_mid_e0",
+      "r20261204_iid_D_suv_v54_front_b1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v54_front_b2_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v54_front_b2",
+    "block": 2,
+    "context": 8,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v54_front_b2_mid_e0",
+      "r20261204_iid_D_suv_v54_front_b2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v54_front_b3_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v54_front_b3",
+    "block": 3,
+    "context": 8,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v54_front_b3_mid_e0",
+      "r20261204_iid_D_suv_v54_front_b3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v54_front_b4_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v54_front_b4",
+    "block": 4,
+    "context": 8,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v54_front_b4_mid_e0",
+      "r20261204_iid_D_suv_v54_front_b4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v54_front_b5_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v54_front_b5",
+    "block": 5,
+    "context": 8,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v54_front_b5_mid_e0",
+      "r20261204_iid_D_suv_v54_front_b5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v66_rear_b0_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v66_rear_b0",
+    "block": 0,
+    "context": 9,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v66_rear_b0_mid_e0",
+      "r20261204_iid_D_suv_v66_rear_b0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v66_rear_b1_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v66_rear_b1",
+    "block": 1,
+    "context": 9,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v66_rear_b1_mid_e0",
+      "r20261204_iid_D_suv_v66_rear_b1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v66_rear_b2_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v66_rear_b2",
+    "block": 2,
+    "context": 9,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v66_rear_b2_mid_e0",
+      "r20261204_iid_D_suv_v66_rear_b2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v66_rear_b3_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v66_rear_b3",
+    "block": 3,
+    "context": 9,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v66_rear_b3_mid_e0",
+      "r20261204_iid_D_suv_v66_rear_b3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v66_rear_b4_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v66_rear_b4",
+    "block": 4,
+    "context": 9,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v66_rear_b4_mid_e0",
+      "r20261204_iid_D_suv_v66_rear_b4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v66_rear_b5_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v66_rear_b5",
+    "block": 5,
+    "context": 9,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v66_rear_b5_mid_e0",
+      "r20261204_iid_D_suv_v66_rear_b5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v66_central_b0_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v66_central_b0",
+    "block": 0,
+    "context": 10,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v66_central_b0_mid_e0",
+      "r20261204_iid_D_suv_v66_central_b0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v66_central_b1_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v66_central_b1",
+    "block": 1,
+    "context": 10,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v66_central_b1_mid_e0",
+      "r20261204_iid_D_suv_v66_central_b1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v66_central_b2_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v66_central_b2",
+    "block": 2,
+    "context": 10,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v66_central_b2_mid_e0",
+      "r20261204_iid_D_suv_v66_central_b2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v66_central_b3_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v66_central_b3",
+    "block": 3,
+    "context": 10,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v66_central_b3_mid_e0",
+      "r20261204_iid_D_suv_v66_central_b3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v66_central_b4_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v66_central_b4",
+    "block": 4,
+    "context": 10,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v66_central_b4_mid_e0",
+      "r20261204_iid_D_suv_v66_central_b4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v66_central_b5_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v66_central_b5",
+    "block": 5,
+    "context": 10,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v66_central_b5_mid_e0",
+      "r20261204_iid_D_suv_v66_central_b5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v66_front_b0_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v66_front_b0",
+    "block": 0,
+    "context": 11,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v66_front_b0_mid_e0",
+      "r20261204_iid_D_suv_v66_front_b0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v66_front_b1_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v66_front_b1",
+    "block": 1,
+    "context": 11,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v66_front_b1_mid_e0",
+      "r20261204_iid_D_suv_v66_front_b1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v66_front_b2_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v66_front_b2",
+    "block": 2,
+    "context": 11,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v66_front_b2_mid_e0",
+      "r20261204_iid_D_suv_v66_front_b2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v66_front_b3_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v66_front_b3",
+    "block": 3,
+    "context": 11,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v66_front_b3_mid_e0",
+      "r20261204_iid_D_suv_v66_front_b3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v66_front_b4_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v66_front_b4",
+    "block": 4,
+    "context": 11,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v66_front_b4_mid_e0",
+      "r20261204_iid_D_suv_v66_front_b4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_suv_v66_front_b5_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "r20261204_iid_v66_front_b5",
+    "block": 5,
+    "context": 11,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_suv_v66_front_b5_mid_e0",
+      "r20261204_iid_D_suv_v66_front_b5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v54_rear_b0_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v54_rear_b0",
+    "block": 0,
+    "context": 12,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v54_rear_b0_mid_e0",
+      "r20261204_iid_D_mpv_v54_rear_b0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v54_rear_b1_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v54_rear_b1",
+    "block": 1,
+    "context": 12,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v54_rear_b1_mid_e0",
+      "r20261204_iid_D_mpv_v54_rear_b1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v54_rear_b2_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v54_rear_b2",
+    "block": 2,
+    "context": 12,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v54_rear_b2_mid_e0",
+      "r20261204_iid_D_mpv_v54_rear_b2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v54_rear_b3_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v54_rear_b3",
+    "block": 3,
+    "context": 12,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v54_rear_b3_mid_e0",
+      "r20261204_iid_D_mpv_v54_rear_b3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v54_rear_b4_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v54_rear_b4",
+    "block": 4,
+    "context": 12,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v54_rear_b4_mid_e0",
+      "r20261204_iid_D_mpv_v54_rear_b4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v54_rear_b5_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v54_rear_b5",
+    "block": 5,
+    "context": 12,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v54_rear_b5_mid_e0",
+      "r20261204_iid_D_mpv_v54_rear_b5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v54_central_b0_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v54_central_b0",
+    "block": 0,
+    "context": 13,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v54_central_b0_mid_e0",
+      "r20261204_iid_D_mpv_v54_central_b0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v54_central_b1_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v54_central_b1",
+    "block": 1,
+    "context": 13,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v54_central_b1_mid_e0",
+      "r20261204_iid_D_mpv_v54_central_b1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v54_central_b2_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v54_central_b2",
+    "block": 2,
+    "context": 13,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v54_central_b2_mid_e0",
+      "r20261204_iid_D_mpv_v54_central_b2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v54_central_b3_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v54_central_b3",
+    "block": 3,
+    "context": 13,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v54_central_b3_mid_e0",
+      "r20261204_iid_D_mpv_v54_central_b3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v54_central_b4_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v54_central_b4",
+    "block": 4,
+    "context": 13,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v54_central_b4_mid_e0",
+      "r20261204_iid_D_mpv_v54_central_b4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v54_central_b5_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v54_central_b5",
+    "block": 5,
+    "context": 13,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v54_central_b5_mid_e0",
+      "r20261204_iid_D_mpv_v54_central_b5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v54_front_b0_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v54_front_b0",
+    "block": 0,
+    "context": 14,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v54_front_b0_mid_e0",
+      "r20261204_iid_D_mpv_v54_front_b0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v54_front_b1_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v54_front_b1",
+    "block": 1,
+    "context": 14,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v54_front_b1_mid_e0",
+      "r20261204_iid_D_mpv_v54_front_b1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v54_front_b2_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v54_front_b2",
+    "block": 2,
+    "context": 14,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v54_front_b2_mid_e0",
+      "r20261204_iid_D_mpv_v54_front_b2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v54_front_b3_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v54_front_b3",
+    "block": 3,
+    "context": 14,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v54_front_b3_mid_e0",
+      "r20261204_iid_D_mpv_v54_front_b3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v54_front_b4_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v54_front_b4",
+    "block": 4,
+    "context": 14,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v54_front_b4_mid_e0",
+      "r20261204_iid_D_mpv_v54_front_b4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v54_front_b5_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v54_front_b5",
+    "block": 5,
+    "context": 14,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v54_front_b5_mid_e0",
+      "r20261204_iid_D_mpv_v54_front_b5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v66_rear_b0_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v66_rear_b0",
+    "block": 0,
+    "context": 15,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v66_rear_b0_mid_e0",
+      "r20261204_iid_D_mpv_v66_rear_b0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v66_rear_b1_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v66_rear_b1",
+    "block": 1,
+    "context": 15,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v66_rear_b1_mid_e0",
+      "r20261204_iid_D_mpv_v66_rear_b1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v66_rear_b2_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v66_rear_b2",
+    "block": 2,
+    "context": 15,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v66_rear_b2_mid_e0",
+      "r20261204_iid_D_mpv_v66_rear_b2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v66_rear_b3_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v66_rear_b3",
+    "block": 3,
+    "context": 15,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v66_rear_b3_mid_e0",
+      "r20261204_iid_D_mpv_v66_rear_b3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v66_rear_b4_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v66_rear_b4",
+    "block": 4,
+    "context": 15,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v66_rear_b4_mid_e0",
+      "r20261204_iid_D_mpv_v66_rear_b4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v66_rear_b5_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v66_rear_b5",
+    "block": 5,
+    "context": 15,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v66_rear_b5_mid_e0",
+      "r20261204_iid_D_mpv_v66_rear_b5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v66_central_b0_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v66_central_b0",
+    "block": 0,
+    "context": 16,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v66_central_b0_mid_e0",
+      "r20261204_iid_D_mpv_v66_central_b0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v66_central_b1_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v66_central_b1",
+    "block": 1,
+    "context": 16,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v66_central_b1_mid_e0",
+      "r20261204_iid_D_mpv_v66_central_b1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v66_central_b2_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v66_central_b2",
+    "block": 2,
+    "context": 16,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v66_central_b2_mid_e0",
+      "r20261204_iid_D_mpv_v66_central_b2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v66_central_b3_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v66_central_b3",
+    "block": 3,
+    "context": 16,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v66_central_b3_mid_e0",
+      "r20261204_iid_D_mpv_v66_central_b3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v66_central_b4_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v66_central_b4",
+    "block": 4,
+    "context": 16,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v66_central_b4_mid_e0",
+      "r20261204_iid_D_mpv_v66_central_b4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v66_central_b5_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v66_central_b5",
+    "block": 5,
+    "context": 16,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v66_central_b5_mid_e0",
+      "r20261204_iid_D_mpv_v66_central_b5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v66_front_b0_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v66_front_b0",
+    "block": 0,
+    "context": 17,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v66_front_b0_mid_e0",
+      "r20261204_iid_D_mpv_v66_front_b0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v66_front_b1_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v66_front_b1",
+    "block": 1,
+    "context": 17,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v66_front_b1_mid_e0",
+      "r20261204_iid_D_mpv_v66_front_b1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v66_front_b2_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v66_front_b2",
+    "block": 2,
+    "context": 17,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v66_front_b2_mid_e0",
+      "r20261204_iid_D_mpv_v66_front_b2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v66_front_b3_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v66_front_b3",
+    "block": 3,
+    "context": 17,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v66_front_b3_mid_e0",
+      "r20261204_iid_D_mpv_v66_front_b3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v66_front_b4_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v66_front_b4",
+    "block": 4,
+    "context": 17,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v66_front_b4_mid_e0",
+      "r20261204_iid_D_mpv_v66_front_b4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "r20261204_iid_D_mpv_v66_front_b5_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "r20261204_iid_v66_front_b5",
+    "block": 5,
+    "context": 17,
+    "level": "mid",
+    "endpoints": [
+      "r20261204_iid_D_mpv_v66_front_b5_mid_e0",
+      "r20261204_iid_D_mpv_v66_front_b5_mid_e1"
+    ]
+  }
+]

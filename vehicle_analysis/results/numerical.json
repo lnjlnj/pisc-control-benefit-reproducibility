@@ -1,0 +1,4599 @@
+{
+  "status": "COMPLETE",
+  "Q_differences": [
+    {
+      "run_id": "p3_D_sedan_v54_rear_r0_mid_e0_OFF_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 2.5593203033259466,
+      "Q_main_m": 2.558714794594624,
+      "difference_cm": 0.06055087313225904
+    },
+    {
+      "run_id": "p3_D_sedan_v54_rear_r0_mid_e0_OFF_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 2.5593973162769488,
+      "Q_main_m": 2.558714794594624,
+      "difference_cm": 0.06825216823247438
+    },
+    {
+      "run_id": "p3_D_sedan_v54_rear_r0_mid_e0_BPC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.32326101456938316,
+      "Q_main_m": 0.32327823168810227,
+      "difference_cm": -0.0017217118719103919
+    },
+    {
+      "run_id": "p3_D_sedan_v54_rear_r0_mid_e0_BPC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.3233557694441563,
+      "Q_main_m": 0.32327823168810227,
+      "difference_cm": 0.0077537756054013585
+    },
+    {
+      "run_id": "p3_D_sedan_v54_rear_r0_mid_e0_SMC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.19799390341925935,
+      "Q_main_m": 0.19793671018989206,
+      "difference_cm": 0.00571932293672861
+    },
+    {
+      "run_id": "p3_D_sedan_v54_rear_r0_mid_e0_SMC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.1980195529815273,
+      "Q_main_m": 0.19793671018989206,
+      "difference_cm": 0.008284279163522923
+    },
+    {
+      "run_id": "p3_D_sedan_v54_rear_r0_mid_e0_PIB_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.5238270005653697,
+      "Q_main_m": 0.5236823613528193,
+      "difference_cm": 0.014463921255036816
+    },
+    {
+      "run_id": "p3_D_sedan_v54_rear_r0_mid_e0_PIB_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.5237260361693,
+      "Q_main_m": 0.5236823613528193,
+      "difference_cm": 0.004367481648070992
+    },
+    {
+      "run_id": "p3_D_sedan_v54_rear_r0_mid_e1_OFF_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 4.103185324676913,
+      "Q_main_m": 4.101978814620275,
+      "difference_cm": 0.1206510056637633
+    },
+    {
+      "run_id": "p3_D_sedan_v54_rear_r0_mid_e1_OFF_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 4.104362504843009,
+      "Q_main_m": 4.101978814620275,
+      "difference_cm": 0.23836902227341028
+    },
+    {
+      "run_id": "p3_D_sedan_v54_rear_r0_mid_e1_BPC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.39619367584250886,
+      "Q_main_m": 0.39620034687395417,
+      "difference_cm": -0.0006671031445304454
+    },
+    {
+      "run_id": "p3_D_sedan_v54_rear_r0_mid_e1_BPC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.3963819085882337,
+      "Q_main_m": 0.39620034687395417,
+      "difference_cm": 0.018156171427952117
+    },
+    {
+      "run_id": "p3_D_sedan_v54_rear_r0_mid_e1_SMC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.3565892921324833,
+      "Q_main_m": 0.3564765554576521,
+      "difference_cm": 0.01127366748311931
+    },
+    {
+      "run_id": "p3_D_sedan_v54_rear_r0_mid_e1_SMC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.3567529666130721,
+      "Q_main_m": 0.3564765554576521,
+      "difference_cm": 0.027641115541998662
+    },
+    {
+      "run_id": "p3_D_sedan_v54_rear_r0_mid_e1_PIB_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.7583774478000073,
+      "Q_main_m": 0.7583028494532614,
+      "difference_cm": 0.007459834674583554
+    },
+    {
+      "run_id": "p3_D_sedan_v54_rear_r0_mid_e1_PIB_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.7585347032801791,
+      "Q_main_m": 0.7583028494532614,
+      "difference_cm": 0.023185382691770506
+    },
+    {
+      "run_id": "p3_D_sedan_v54_central_r0_mid_e0_OFF_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 0.09359365438183755,
+      "Q_main_m": 0.09393092998230616,
+      "difference_cm": -0.033727560046861726
+    },
+    {
+      "run_id": "p3_D_sedan_v54_central_r0_mid_e0_OFF_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 0.09343003805447422,
+      "Q_main_m": 0.09393092998230616,
+      "difference_cm": -0.05008919278319396
+    },
+    {
+      "run_id": "p3_D_sedan_v54_central_r0_mid_e0_BPC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.04443813109940737,
+      "Q_main_m": 0.04443644731193069,
+      "difference_cm": 0.0001683787476683407
+    },
+    {
+      "run_id": "p3_D_sedan_v54_central_r0_mid_e0_BPC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.04443896534639858,
+      "Q_main_m": 0.04443644731193069,
+      "difference_cm": 0.00025180344678937816
+    },
+    {
+      "run_id": "p3_D_sedan_v54_central_r0_mid_e0_SMC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.044436339415746845,
+      "Q_main_m": 0.04443468488265889,
+      "difference_cm": 0.00016545330879524922
+    },
+    {
+      "run_id": "p3_D_sedan_v54_central_r0_mid_e0_SMC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.04443716600711331,
+      "Q_main_m": 0.04443468488265889,
+      "difference_cm": 0.0002481124454417616
+    },
+    {
+      "run_id": "p3_D_sedan_v54_central_r0_mid_e0_PIB_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.051309013321633394,
+      "Q_main_m": 0.05113460033917842,
+      "difference_cm": 0.017441298245497727
+    },
+    {
+      "run_id": "p3_D_sedan_v54_central_r0_mid_e0_PIB_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.051319486547864036,
+      "Q_main_m": 0.05113460033917842,
+      "difference_cm": 0.018488620868561956
+    },
+    {
+      "run_id": "p3_D_sedan_v54_central_r0_mid_e1_OFF_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 0.15015069817213397,
+      "Q_main_m": 0.15030816095795996,
+      "difference_cm": -0.015746278582598472
+    },
+    {
+      "run_id": "p3_D_sedan_v54_central_r0_mid_e1_OFF_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 0.150104224611751,
+      "Q_main_m": 0.15030816095795996,
+      "difference_cm": -0.020393634620896606
+    },
+    {
+      "run_id": "p3_D_sedan_v54_central_r0_mid_e1_BPC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.05602917888402053,
+      "Q_main_m": 0.056025930771711745,
+      "difference_cm": 0.0003248112308784634
+    },
+    {
+      "run_id": "p3_D_sedan_v54_central_r0_mid_e1_BPC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.05603070673353282,
+      "Q_main_m": 0.056025930771711745,
+      "difference_cm": 0.0004775961821072705
+    },
+    {
+      "run_id": "p3_D_sedan_v54_central_r0_mid_e1_SMC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.05602669796159261,
+      "Q_main_m": 0.05602345820619885,
+      "difference_cm": 0.00032397553937635326
+    },
+    {
+      "run_id": "p3_D_sedan_v54_central_r0_mid_e1_SMC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.056028222774463794,
+      "Q_main_m": 0.05602345820619885,
+      "difference_cm": 0.0004764568264946367
+    },
+    {
+      "run_id": "p3_D_sedan_v54_central_r0_mid_e1_PIB_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.07110706643538744,
+      "Q_main_m": 0.07087534742577521,
+      "difference_cm": 0.02317190096122329
+    },
+    {
+      "run_id": "p3_D_sedan_v54_central_r0_mid_e1_PIB_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.07116198537259039,
+      "Q_main_m": 0.07087534742577521,
+      "difference_cm": 0.02866379468151742
+    },
+    {
+      "run_id": "p3_D_sedan_v54_front_r0_mid_e0_OFF_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 1.2873032327504945,
+      "Q_main_m": 1.286361576390594,
+      "difference_cm": 0.09416563599005112
+    },
+    {
+      "run_id": "p3_D_sedan_v54_front_r0_mid_e0_OFF_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 1.2877744706157124,
+      "Q_main_m": 1.286361576390594,
+      "difference_cm": 0.14128942251183663
+    },
+    {
+      "run_id": "p3_D_sedan_v54_front_r0_mid_e0_BPC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.13959601126987928,
+      "Q_main_m": 0.13954214090029698,
+      "difference_cm": 0.005387036958229285
+    },
+    {
+      "run_id": "p3_D_sedan_v54_front_r0_mid_e0_BPC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.1396170881070615,
+      "Q_main_m": 0.13954214090029698,
+      "difference_cm": 0.007494720676451405
+    },
+    {
+      "run_id": "p3_D_sedan_v54_front_r0_mid_e0_SMC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.1161955710691829,
+      "Q_main_m": 0.11618429232032242,
+      "difference_cm": 0.0011278748860490961
+    },
+    {
+      "run_id": "p3_D_sedan_v54_front_r0_mid_e0_SMC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.11620114246043199,
+      "Q_main_m": 0.11618429232032242,
+      "difference_cm": 0.0016850140109575529
+    },
+    {
+      "run_id": "p3_D_sedan_v54_front_r0_mid_e0_PIB_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.19871913275487563,
+      "Q_main_m": 0.1986409426640109,
+      "difference_cm": 0.007819009086473816
+    },
+    {
+      "run_id": "p3_D_sedan_v54_front_r0_mid_e0_PIB_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.19872412337293274,
+      "Q_main_m": 0.1986409426640109,
+      "difference_cm": 0.008318070892185392
+    },
+    {
+      "run_id": "p3_D_sedan_v54_front_r0_mid_e1_OFF_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 1.3429184659224802,
+      "Q_main_m": 1.34313752834769,
+      "difference_cm": -0.02190624252098594
+    },
+    {
+      "run_id": "p3_D_sedan_v54_front_r0_mid_e1_OFF_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 1.3428922092766056,
+      "Q_main_m": 1.34313752834769,
+      "difference_cm": -0.024531907108449325
+    },
+    {
+      "run_id": "p3_D_sedan_v54_front_r0_mid_e1_BPC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.15197568606911943,
+      "Q_main_m": 0.1519564552392848,
+      "difference_cm": 0.001923082983462665
+    },
+    {
+      "run_id": "p3_D_sedan_v54_front_r0_mid_e1_BPC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.15198465070362954,
+      "Q_main_m": 0.1519564552392848,
+      "difference_cm": 0.0028195464344737964
+    },
+    {
+      "run_id": "p3_D_sedan_v54_front_r0_mid_e1_SMC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.12832356902606332,
+      "Q_main_m": 0.12832857867016784,
+      "difference_cm": -0.0005009644104519984
+    },
+    {
+      "run_id": "p3_D_sedan_v54_front_r0_mid_e1_SMC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.12832141005035258,
+      "Q_main_m": 0.12832857867016784,
+      "difference_cm": -0.0007168619815256516
+    },
+    {
+      "run_id": "p3_D_sedan_v54_front_r0_mid_e1_PIB_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.18587636169663477,
+      "Q_main_m": 0.18595461583795084,
+      "difference_cm": -0.007825414131606978
+    },
+    {
+      "run_id": "p3_D_sedan_v54_front_r0_mid_e1_PIB_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.1858511540834735,
+      "Q_main_m": 0.18595461583795084,
+      "difference_cm": -0.010346175447734085
+    },
+    {
+      "run_id": "p3_D_sedan_v66_rear_r0_mid_e0_OFF_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 2.5923744901844463,
+      "Q_main_m": 2.5939921491463944,
+      "difference_cm": -0.16176589619480986
+    },
+    {
+      "run_id": "p3_D_sedan_v66_rear_r0_mid_e0_OFF_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 2.594172215630145,
+      "Q_main_m": 2.5939921491463944,
+      "difference_cm": 0.018006648375079592
+    },
+    {
+      "run_id": "p3_D_sedan_v66_rear_r0_mid_e0_BPC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.42510946275720596,
+      "Q_main_m": 0.4253796355876163,
+      "difference_cm": -0.027017283041036455
+    },
+    {
+      "run_id": "p3_D_sedan_v66_rear_r0_mid_e0_BPC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.42553009121613444,
+      "Q_main_m": 0.4253796355876163,
+      "difference_cm": 0.015045562851812022
+    },
+    {
+      "run_id": "p3_D_sedan_v66_rear_r0_mid_e0_SMC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.22698995839836988,
+      "Q_main_m": 0.2269868125332297,
+      "difference_cm": 0.00031458651401916615
+    },
+    {
+      "run_id": "p3_D_sedan_v66_rear_r0_mid_e0_SMC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.22713163161818847,
+      "Q_main_m": 0.2269868125332297,
+      "difference_cm": 0.014481908495878049
+    },
+    {
+      "run_id": "p3_D_sedan_v66_rear_r0_mid_e0_PIB_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.8571299010876076,
+      "Q_main_m": 0.8569017264782416,
+      "difference_cm": 0.0228174609365972
+    },
+    {
+      "run_id": "p3_D_sedan_v66_rear_r0_mid_e0_PIB_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.8574491564899045,
+      "Q_main_m": 0.8569017264782416,
+      "difference_cm": 0.05474300116629083
+    },
+    {
+      "run_id": "p3_D_sedan_v66_rear_r0_mid_e1_OFF_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 2.8994937539342365,
+      "Q_main_m": 2.8984431992763113,
+      "difference_cm": 0.10505546579251401
+    },
+    {
+      "run_id": "p3_D_sedan_v66_rear_r0_mid_e1_OFF_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 2.8998154343912654,
+      "Q_main_m": 2.8984431992763113,
+      "difference_cm": 0.13722351149541012
+    },
+    {
+      "run_id": "p3_D_sedan_v66_rear_r0_mid_e1_BPC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.4157827771265383,
+      "Q_main_m": 0.41778208678185313,
+      "difference_cm": -0.1999309655314807
+    },
+    {
+      "run_id": "p3_D_sedan_v66_rear_r0_mid_e1_BPC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.41608494131915524,
+      "Q_main_m": 0.41778208678185313,
+      "difference_cm": -0.1697145462697891
+    },
+    {
+      "run_id": "p3_D_sedan_v66_rear_r0_mid_e1_SMC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.2608391940159974,
+      "Q_main_m": 0.26071218132391244,
+      "difference_cm": 0.012701269208498234
+    },
+    {
+      "run_id": "p3_D_sedan_v66_rear_r0_mid_e1_SMC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.2608897496386328,
+      "Q_main_m": 0.26071218132391244,
+      "difference_cm": 0.01775683147203777
+    },
+    {
+      "run_id": "p3_D_sedan_v66_rear_r0_mid_e1_PIB_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.9365538271704763,
+      "Q_main_m": 0.9358810893744148,
+      "difference_cm": 0.06727377960614733
+    },
+    {
+      "run_id": "p3_D_sedan_v66_rear_r0_mid_e1_PIB_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.9364544382476692,
+      "Q_main_m": 0.9358810893744148,
+      "difference_cm": 0.057334887325433126
+    },
+    {
+      "run_id": "p3_D_sedan_v66_central_r0_mid_e0_OFF_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 0.11777916266431704,
+      "Q_main_m": 0.11792276753141685,
+      "difference_cm": -0.014360486709981413
+    },
+    {
+      "run_id": "p3_D_sedan_v66_central_r0_mid_e0_OFF_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 0.11768813780002199,
+      "Q_main_m": 0.11792276753141685,
+      "difference_cm": -0.023462973139486143
+    },
+    {
+      "run_id": "p3_D_sedan_v66_central_r0_mid_e0_BPC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.0513785591265544,
+      "Q_main_m": 0.05142169972854551,
+      "difference_cm": -0.004314060199110681
+    },
+    {
+      "run_id": "p3_D_sedan_v66_central_r0_mid_e0_BPC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.05134833479315309,
+      "Q_main_m": 0.05142169972854551,
+      "difference_cm": -0.0073364935392422614
+    },
+    {
+      "run_id": "p3_D_sedan_v66_central_r0_mid_e0_SMC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.04669277007344833,
+      "Q_main_m": 0.046691214019811134,
+      "difference_cm": 0.0001556053637198629
+    },
+    {
+      "run_id": "p3_D_sedan_v66_central_r0_mid_e0_SMC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.04669359345825773,
+      "Q_main_m": 0.046691214019811134,
+      "difference_cm": 0.00023794384465952723
+    },
+    {
+      "run_id": "p3_D_sedan_v66_central_r0_mid_e0_PIB_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.1646782256347891,
+      "Q_main_m": 0.16476612101183943,
+      "difference_cm": -0.00878953770503399
+    },
+    {
+      "run_id": "p3_D_sedan_v66_central_r0_mid_e0_PIB_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.1643172313030363,
+      "Q_main_m": 0.16476612101183943,
+      "difference_cm": -0.04488897088031352
+    },
+    {
+      "run_id": "p3_D_sedan_v66_central_r0_mid_e1_OFF_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 0.12635249602751292,
+      "Q_main_m": 0.12608685530433336,
+      "difference_cm": 0.026564072317955545
+    },
+    {
+      "run_id": "p3_D_sedan_v66_central_r0_mid_e1_OFF_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 0.12647517936718602,
+      "Q_main_m": 0.12608685530433336,
+      "difference_cm": 0.0388324062852663
+    },
+    {
+      "run_id": "p3_D_sedan_v66_central_r0_mid_e1_BPC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.053467414234704164,
+      "Q_main_m": 0.05346656549050976,
+      "difference_cm": 8.487441944052265e-05
+    },
+    {
+      "run_id": "p3_D_sedan_v66_central_r0_mid_e1_BPC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.05346786189259433,
+      "Q_main_m": 0.05346656549050976,
+      "difference_cm": 0.00012964020845718238
+    },
+    {
+      "run_id": "p3_D_sedan_v66_central_r0_mid_e1_SMC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.05346541248510261,
+      "Q_main_m": 0.05346461840984158,
+      "difference_cm": 7.940752610249846e-05
+    },
+    {
+      "run_id": "p3_D_sedan_v66_central_r0_mid_e1_SMC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.05346584115112123,
+      "Q_main_m": 0.05346461840984158,
+      "difference_cm": 0.00012227412796439463
+    },
+    {
+      "run_id": "p3_D_sedan_v66_central_r0_mid_e1_PIB_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.17963754586278174,
+      "Q_main_m": 0.1796187558495675,
+      "difference_cm": 0.0018790013214253776
+    },
+    {
+      "run_id": "p3_D_sedan_v66_central_r0_mid_e1_PIB_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.1793293778917067,
+      "Q_main_m": 0.1796187558495675,
+      "difference_cm": -0.0289377957860798
+    },
+    {
+      "run_id": "p3_D_sedan_v66_front_r0_mid_e0_OFF_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 1.838090473252416,
+      "Q_main_m": 1.837211416458692,
+      "difference_cm": 0.08790567937240201
+    },
+    {
+      "run_id": "p3_D_sedan_v66_front_r0_mid_e0_OFF_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 1.8381703091638504,
+      "Q_main_m": 1.837211416458692,
+      "difference_cm": 0.09588927051584761
+    },
+    {
+      "run_id": "p3_D_sedan_v66_front_r0_mid_e0_BPC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.20261358120759884,
+      "Q_main_m": 0.2024893740611798,
+      "difference_cm": 0.012420714641903086
+    },
+    {
+      "run_id": "p3_D_sedan_v66_front_r0_mid_e0_BPC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.20265426617361426,
+      "Q_main_m": 0.2024893740611798,
+      "difference_cm": 0.016489211243445046
+    },
+    {
+      "run_id": "p3_D_sedan_v66_front_r0_mid_e0_SMC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.16138514466039006,
+      "Q_main_m": 0.16138002729692996,
+      "difference_cm": 0.0005117363460094282
+    },
+    {
+      "run_id": "p3_D_sedan_v66_front_r0_mid_e0_SMC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.16138555514661543,
+      "Q_main_m": 0.16138002729692996,
+      "difference_cm": 0.0005527849685466046
+    },
+    {
+      "run_id": "p3_D_sedan_v66_front_r0_mid_e0_PIB_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.2689154856899237,
+      "Q_main_m": 0.26903387761410047,
+      "difference_cm": -0.011839192417678612
+    },
+    {
+      "run_id": "p3_D_sedan_v66_front_r0_mid_e0_PIB_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.2689677151871625,
+      "Q_main_m": 0.26903387761410047,
+      "difference_cm": -0.00661624269379657
+    },
+    {
+      "run_id": "p3_D_sedan_v66_front_r0_mid_e1_OFF_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 1.8887808617822113,
+      "Q_main_m": 1.887170850865905,
+      "difference_cm": 0.16100109163061926
+    },
+    {
+      "run_id": "p3_D_sedan_v66_front_r0_mid_e1_OFF_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 1.8896204934064549,
+      "Q_main_m": 1.887170850865905,
+      "difference_cm": 0.24496425405498012
+    },
+    {
+      "run_id": "p3_D_sedan_v66_front_r0_mid_e1_BPC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.21283333630302714,
+      "Q_main_m": 0.21270547453316993,
+      "difference_cm": 0.012786176985721265
+    },
+    {
+      "run_id": "p3_D_sedan_v66_front_r0_mid_e1_BPC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.2128929341191961,
+      "Q_main_m": 0.21270547453316993,
+      "difference_cm": 0.018745958602617296
+    },
+    {
+      "run_id": "p3_D_sedan_v66_front_r0_mid_e1_SMC_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.1666857222862383,
+      "Q_main_m": 0.166665414491458,
+      "difference_cm": 0.002030779478029432
+    },
+    {
+      "run_id": "p3_D_sedan_v66_front_r0_mid_e1_SMC_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.1666957913283394,
+      "Q_main_m": 0.166665414491458,
+      "difference_cm": 0.003037683688139614
+    },
+    {
+      "run_id": "p3_D_sedan_v66_front_r0_mid_e1_PIB_T31p25",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.28582937328341906,
+      "Q_main_m": 0.2860973246200635,
+      "difference_cm": -0.026795133664442305
+    },
+    {
+      "run_id": "p3_D_sedan_v66_front_r0_mid_e1_PIB_T15p625",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.28582415189233207,
+      "Q_main_m": 0.2860973246200635,
+      "difference_cm": -0.027317272773141887
+    },
+    {
+      "run_id": "p3_D_suv_v54_rear_r0_mid_e0_OFF_T31p25",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 2.190619695777604,
+      "Q_main_m": 2.1876959738791695,
+      "difference_cm": 0.29237218984343727
+    },
+    {
+      "run_id": "p3_D_suv_v54_rear_r0_mid_e0_OFF_T15p625",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 2.1907912216330994,
+      "Q_main_m": 2.1876959738791695,
+      "difference_cm": 0.3095247753929886
+    },
+    {
+      "run_id": "p3_D_suv_v54_rear_r0_mid_e0_BPC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.32962193281173063,
+      "Q_main_m": 0.329420792464671,
+      "difference_cm": 0.020114034705964734
+    },
+    {
+      "run_id": "p3_D_suv_v54_rear_r0_mid_e0_BPC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.3296909147890246,
+      "Q_main_m": 0.329420792464671,
+      "difference_cm": 0.02701223243536388
+    },
+    {
+      "run_id": "p3_D_suv_v54_rear_r0_mid_e0_SMC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.2304581257703613,
+      "Q_main_m": 0.23034833979014085,
+      "difference_cm": 0.010978598022043373
+    },
+    {
+      "run_id": "p3_D_suv_v54_rear_r0_mid_e0_SMC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.23045496906399235,
+      "Q_main_m": 0.23034833979014085,
+      "difference_cm": 0.010662927385149401
+    },
+    {
+      "run_id": "p3_D_suv_v54_rear_r0_mid_e0_PIB_T31p25",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.5884078132822237,
+      "Q_main_m": 0.5884107864915208,
+      "difference_cm": -0.00029732092970968793
+    },
+    {
+      "run_id": "p3_D_suv_v54_rear_r0_mid_e0_PIB_T15p625",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.5883942103225931,
+      "Q_main_m": 0.5884107864915208,
+      "difference_cm": -0.0016576168927695534
+    },
+    {
+      "run_id": "p3_D_suv_v54_rear_r0_mid_e1_OFF_T31p25",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 3.906888780616563,
+      "Q_main_m": 3.904715398490836,
+      "difference_cm": 0.21733821257270414
+    },
+    {
+      "run_id": "p3_D_suv_v54_rear_r0_mid_e1_OFF_T15p625",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 3.9078489492034874,
+      "Q_main_m": 3.904715398490836,
+      "difference_cm": 0.3133550712651534
+    },
+    {
+      "run_id": "p3_D_suv_v54_rear_r0_mid_e1_BPC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.44949604387482844,
+      "Q_main_m": 0.44920407988272454,
+      "difference_cm": 0.029196399210390522
+    },
+    {
+      "run_id": "p3_D_suv_v54_rear_r0_mid_e1_BPC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.4497125651693288,
+      "Q_main_m": 0.44920407988272454,
+      "difference_cm": 0.05084852866042433
+    },
+    {
+      "run_id": "p3_D_suv_v54_rear_r0_mid_e1_SMC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.40167532603272504,
+      "Q_main_m": 0.40149567668436564,
+      "difference_cm": 0.017964934835940083
+    },
+    {
+      "run_id": "p3_D_suv_v54_rear_r0_mid_e1_SMC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.4017739051186613,
+      "Q_main_m": 0.40149567668436564,
+      "difference_cm": 0.027822843429564648
+    },
+    {
+      "run_id": "p3_D_suv_v54_rear_r0_mid_e1_PIB_T31p25",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.9837079090721971,
+      "Q_main_m": 0.9835020857449217,
+      "difference_cm": 0.020582332727536734
+    },
+    {
+      "run_id": "p3_D_suv_v54_rear_r0_mid_e1_PIB_T15p625",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.9837929810852623,
+      "Q_main_m": 0.9835020857449217,
+      "difference_cm": 0.029089534034054676
+    },
+    {
+      "run_id": "p3_D_suv_v54_central_r0_mid_e0_OFF_T31p25",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 0.10599461814834799,
+      "Q_main_m": 0.10590980826974054,
+      "difference_cm": 0.008480987860744194
+    },
+    {
+      "run_id": "p3_D_suv_v54_central_r0_mid_e0_OFF_T15p625",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 0.10605312297843532,
+      "Q_main_m": 0.10590980826974054,
+      "difference_cm": 0.014331470869477503
+    },
+    {
+      "run_id": "p3_D_suv_v54_central_r0_mid_e0_BPC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.056026544550109726,
+      "Q_main_m": 0.056025044751482254,
+      "difference_cm": 0.0001499798627471738
+    },
+    {
+      "run_id": "p3_D_suv_v54_central_r0_mid_e0_BPC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.05602731309377176,
+      "Q_main_m": 0.056025044751482254,
+      "difference_cm": 0.0002268342289508951
+    },
+    {
+      "run_id": "p3_D_suv_v54_central_r0_mid_e0_SMC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.055939888572796304,
+      "Q_main_m": 0.05593837217210048,
+      "difference_cm": 0.00015164006958237608
+    },
+    {
+      "run_id": "p3_D_suv_v54_central_r0_mid_e0_SMC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.055940664640921164,
+      "Q_main_m": 0.05593837217210048,
+      "difference_cm": 0.00022924688206846233
+    },
+    {
+      "run_id": "p3_D_suv_v54_central_r0_mid_e0_PIB_T31p25",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.0561406475090722,
+      "Q_main_m": 0.05613839826567427,
+      "difference_cm": 0.000224924339792959
+    },
+    {
+      "run_id": "p3_D_suv_v54_central_r0_mid_e0_PIB_T15p625",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.05614079957156416,
+      "Q_main_m": 0.05613839826567427,
+      "difference_cm": 0.0002401305889888905
+    },
+    {
+      "run_id": "p3_D_suv_v54_central_r0_mid_e1_OFF_T31p25",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 0.10910874781363977,
+      "Q_main_m": 0.10913456375125691,
+      "difference_cm": -0.0025815937617135187
+    },
+    {
+      "run_id": "p3_D_suv_v54_central_r0_mid_e1_OFF_T15p625",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 0.10918594271370348,
+      "Q_main_m": 0.10913456375125691,
+      "difference_cm": 0.0051378962446571586
+    },
+    {
+      "run_id": "p3_D_suv_v54_central_r0_mid_e1_BPC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.07058006854490673,
+      "Q_main_m": 0.07057904866206474,
+      "difference_cm": 0.00010198828419849537
+    },
+    {
+      "run_id": "p3_D_suv_v54_central_r0_mid_e1_BPC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.07058069185659739,
+      "Q_main_m": 0.07057904866206474,
+      "difference_cm": 0.00016431945326494946
+    },
+    {
+      "run_id": "p3_D_suv_v54_central_r0_mid_e1_SMC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.07047828784298173,
+      "Q_main_m": 0.07047710605389577,
+      "difference_cm": 0.0001181789085952234
+    },
+    {
+      "run_id": "p3_D_suv_v54_central_r0_mid_e1_SMC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.07047898664284377,
+      "Q_main_m": 0.07047710605389577,
+      "difference_cm": 0.00018805889479972526
+    },
+    {
+      "run_id": "p3_D_suv_v54_central_r0_mid_e1_PIB_T31p25",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.07071314233448142,
+      "Q_main_m": 0.07071148585385433,
+      "difference_cm": 0.0001656480627096335
+    },
+    {
+      "run_id": "p3_D_suv_v54_central_r0_mid_e1_PIB_T15p625",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.07071285258319586,
+      "Q_main_m": 0.07071148585385433,
+      "difference_cm": 0.00013667293415342563
+    },
+    {
+      "run_id": "p3_D_suv_v54_front_r0_mid_e0_OFF_T31p25",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 1.4568376240341603,
+      "Q_main_m": 1.4565564310353236,
+      "difference_cm": 0.02811929988366657
+    },
+    {
+      "run_id": "p3_D_suv_v54_front_r0_mid_e0_OFF_T15p625",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 1.457002774059317,
+      "Q_main_m": 1.4565564310353236,
+      "difference_cm": 0.044634302399337855
+    },
+    {
+      "run_id": "p3_D_suv_v54_front_r0_mid_e0_BPC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.16382955950203412,
+      "Q_main_m": 0.16381994078693493,
+      "difference_cm": 0.00096187150991911
+    },
+    {
+      "run_id": "p3_D_suv_v54_front_r0_mid_e0_BPC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.16383410205026713,
+      "Q_main_m": 0.16381994078693493,
+      "difference_cm": 0.0014161263332201912
+    },
+    {
+      "run_id": "p3_D_suv_v54_front_r0_mid_e0_SMC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.14524530003697758,
+      "Q_main_m": 0.1452381438472142,
+      "difference_cm": 0.0007156189763379839
+    },
+    {
+      "run_id": "p3_D_suv_v54_front_r0_mid_e0_SMC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.14524894287740586,
+      "Q_main_m": 0.1452381438472142,
+      "difference_cm": 0.0010799030191660508
+    },
+    {
+      "run_id": "p3_D_suv_v54_front_r0_mid_e0_PIB_T31p25",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.27024264472299403,
+      "Q_main_m": 0.27025768490467833,
+      "difference_cm": -0.0015040181684300435
+    },
+    {
+      "run_id": "p3_D_suv_v54_front_r0_mid_e0_PIB_T15p625",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.27027711002477733,
+      "Q_main_m": 0.27025768490467833,
+      "difference_cm": 0.0019425120099003657
+    },
+    {
+      "run_id": "p3_D_suv_v54_front_r0_mid_e1_OFF_T31p25",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 1.4736387690030615,
+      "Q_main_m": 1.4738497467316218,
+      "difference_cm": -0.021097772856037977
+    },
+    {
+      "run_id": "p3_D_suv_v54_front_r0_mid_e1_OFF_T15p625",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 1.4740293715276436,
+      "Q_main_m": 1.4738497467316218,
+      "difference_cm": 0.017962479602173786
+    },
+    {
+      "run_id": "p3_D_suv_v54_front_r0_mid_e1_BPC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.17490021148346344,
+      "Q_main_m": 0.1748999619688864,
+      "difference_cm": 2.495145770275986e-05
+    },
+    {
+      "run_id": "p3_D_suv_v54_front_r0_mid_e1_BPC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.1749095990915947,
+      "Q_main_m": 0.1748999619688864,
+      "difference_cm": 0.0009637122708294754
+    },
+    {
+      "run_id": "p3_D_suv_v54_front_r0_mid_e1_SMC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.16183001889887622,
+      "Q_main_m": 0.16182863696198824,
+      "difference_cm": 0.00013819368879786076
+    },
+    {
+      "run_id": "p3_D_suv_v54_front_r0_mid_e1_SMC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.16183503846079939,
+      "Q_main_m": 0.16182863696198824,
+      "difference_cm": 0.0006401498811148265
+    },
+    {
+      "run_id": "p3_D_suv_v54_front_r0_mid_e1_PIB_T31p25",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.240775127372591,
+      "Q_main_m": 0.2408634049557262,
+      "difference_cm": -0.00882775831352045
+    },
+    {
+      "run_id": "p3_D_suv_v54_front_r0_mid_e1_PIB_T15p625",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.24082528540934117,
+      "Q_main_m": 0.2408634049557262,
+      "difference_cm": -0.0038119546385023684
+    },
+    {
+      "run_id": "p3_D_suv_v66_rear_r0_mid_e0_OFF_T31p25",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 2.2060221459476135,
+      "Q_main_m": 2.2047771675245413,
+      "difference_cm": 0.12449784230721406
+    },
+    {
+      "run_id": "p3_D_suv_v66_rear_r0_mid_e0_OFF_T15p625",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 2.2067410076324134,
+      "Q_main_m": 2.2047771675245413,
+      "difference_cm": 0.19638401078720946
+    },
+    {
+      "run_id": "p3_D_suv_v66_rear_r0_mid_e0_BPC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.4347117257402793,
+      "Q_main_m": 0.4344261732306307,
+      "difference_cm": 0.028555250964856782
+    },
+    {
+      "run_id": "p3_D_suv_v66_rear_r0_mid_e0_BPC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.43489822372902126,
+      "Q_main_m": 0.4344261732306307,
+      "difference_cm": 0.04720504983905527
+    },
+    {
+      "run_id": "p3_D_suv_v66_rear_r0_mid_e0_SMC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.2744112046191855,
+      "Q_main_m": 0.27425407394019824,
+      "difference_cm": 0.015713067898726063
+    },
+    {
+      "run_id": "p3_D_suv_v66_rear_r0_mid_e0_SMC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.2744539057756204,
+      "Q_main_m": 0.27425407394019824,
+      "difference_cm": 0.019983183542215954
+    },
+    {
+      "run_id": "p3_D_suv_v66_rear_r0_mid_e0_PIB_T31p25",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.8313383641611957,
+      "Q_main_m": 0.830930805593533,
+      "difference_cm": 0.04075585676626137
+    },
+    {
+      "run_id": "p3_D_suv_v66_rear_r0_mid_e0_PIB_T15p625",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.8312644049659172,
+      "Q_main_m": 0.830930805593533,
+      "difference_cm": 0.03335993723841968
+    },
+    {
+      "run_id": "p3_D_suv_v66_rear_r0_mid_e1_OFF_T31p25",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 2.5038534220719955,
+      "Q_main_m": 2.501982624916603,
+      "difference_cm": 0.18707971553926228
+    },
+    {
+      "run_id": "p3_D_suv_v66_rear_r0_mid_e1_OFF_T15p625",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 2.5050459275449475,
+      "Q_main_m": 2.501982624916603,
+      "difference_cm": 0.3063302628344644
+    },
+    {
+      "run_id": "p3_D_suv_v66_rear_r0_mid_e1_BPC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.43621716693833396,
+      "Q_main_m": 0.4066221840065436,
+      "difference_cm": 2.9594982931790357
+    },
+    {
+      "run_id": "p3_D_suv_v66_rear_r0_mid_e1_BPC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.43648559267815296,
+      "Q_main_m": 0.4066221840065436,
+      "difference_cm": 2.986340867160936
+    },
+    {
+      "run_id": "p3_D_suv_v66_rear_r0_mid_e1_SMC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.31451958555956927,
+      "Q_main_m": 0.3143187679585103,
+      "difference_cm": 0.020081760105894464
+    },
+    {
+      "run_id": "p3_D_suv_v66_rear_r0_mid_e1_SMC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.31462394870789795,
+      "Q_main_m": 0.3143187679585103,
+      "difference_cm": 0.030518074938762352
+    },
+    {
+      "run_id": "p3_D_suv_v66_rear_r0_mid_e1_PIB_T31p25",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 1.0223164962259537,
+      "Q_main_m": 1.0219733068422667,
+      "difference_cm": 0.03431893836869371
+    },
+    {
+      "run_id": "p3_D_suv_v66_rear_r0_mid_e1_PIB_T15p625",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 1.0224550123886753,
+      "Q_main_m": 1.0219733068422667,
+      "difference_cm": 0.0481705546408584
+    },
+    {
+      "run_id": "p3_D_suv_v66_central_r0_mid_e0_OFF_T31p25",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 0.1350701596871326,
+      "Q_main_m": 0.13536607551990987,
+      "difference_cm": -0.02959158327772715
+    },
+    {
+      "run_id": "p3_D_suv_v66_central_r0_mid_e0_OFF_T15p625",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 0.13500855989236554,
+      "Q_main_m": 0.13536607551990987,
+      "difference_cm": -0.035751562754432475
+    },
+    {
+      "run_id": "p3_D_suv_v66_central_r0_mid_e0_BPC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.059277156215061126,
+      "Q_main_m": 0.05927603219856152,
+      "difference_cm": 0.0001124016499605418
+    },
+    {
+      "run_id": "p3_D_suv_v66_central_r0_mid_e0_BPC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.05927781575160949,
+      "Q_main_m": 0.05927603219856152,
+      "difference_cm": 0.00017835530479667905
+    },
+    {
+      "run_id": "p3_D_suv_v66_central_r0_mid_e0_SMC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.059169547338234235,
+      "Q_main_m": 0.05916838454714892,
+      "difference_cm": 0.00011627910853143075
+    },
+    {
+      "run_id": "p3_D_suv_v66_central_r0_mid_e0_SMC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.059170222601567526,
+      "Q_main_m": 0.05916838454714892,
+      "difference_cm": 0.00018380544186055725
+    },
+    {
+      "run_id": "p3_D_suv_v66_central_r0_mid_e0_PIB_T31p25",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.1358196286126316,
+      "Q_main_m": 0.13580483454270412,
+      "difference_cm": 0.001479406992749288
+    },
+    {
+      "run_id": "p3_D_suv_v66_central_r0_mid_e0_PIB_T15p625",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.13575576635938494,
+      "Q_main_m": 0.13580483454270412,
+      "difference_cm": -0.0049068183319178615
+    },
+    {
+      "run_id": "p3_D_suv_v66_central_r0_mid_e1_OFF_T31p25",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 0.17902740724382576,
+      "Q_main_m": 0.1792312736237281,
+      "difference_cm": -0.02038663799023288
+    },
+    {
+      "run_id": "p3_D_suv_v66_central_r0_mid_e1_OFF_T15p625",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 0.178862474792982,
+      "Q_main_m": 0.1792312736237281,
+      "difference_cm": -0.036879883074608655
+    },
+    {
+      "run_id": "p3_D_suv_v66_central_r0_mid_e1_BPC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.0678747897875316,
+      "Q_main_m": 0.06787405200596981,
+      "difference_cm": 7.377815617881645e-05
+    },
+    {
+      "run_id": "p3_D_suv_v66_central_r0_mid_e1_BPC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.06787510499736915,
+      "Q_main_m": 0.06787405200596981,
+      "difference_cm": 0.00010529913993390094
+    },
+    {
+      "run_id": "p3_D_suv_v66_central_r0_mid_e1_SMC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.06777131709615482,
+      "Q_main_m": 0.06777037513044476,
+      "difference_cm": 9.419657100578904e-05
+    },
+    {
+      "run_id": "p3_D_suv_v66_central_r0_mid_e1_SMC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.06777173653036865,
+      "Q_main_m": 0.06777037513044476,
+      "difference_cm": 0.0001361399923890949
+    },
+    {
+      "run_id": "p3_D_suv_v66_central_r0_mid_e1_PIB_T31p25",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.1388597866636976,
+      "Q_main_m": 0.13876819983962596,
+      "difference_cm": 0.009158682407164886
+    },
+    {
+      "run_id": "p3_D_suv_v66_central_r0_mid_e1_PIB_T15p625",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.13882361213160718,
+      "Q_main_m": 0.13876819983962596,
+      "difference_cm": 0.005541229198122166
+    },
+    {
+      "run_id": "p3_D_suv_v66_front_r0_mid_e0_OFF_T31p25",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 1.8520416869474743,
+      "Q_main_m": 1.8531282409740957,
+      "difference_cm": -0.10865540266213891
+    },
+    {
+      "run_id": "p3_D_suv_v66_front_r0_mid_e0_OFF_T15p625",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 1.8524339562427445,
+      "Q_main_m": 1.8531282409740957,
+      "difference_cm": -0.06942847313511358
+    },
+    {
+      "run_id": "p3_D_suv_v66_front_r0_mid_e0_BPC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.22344713095600507,
+      "Q_main_m": 0.2234702034564619,
+      "difference_cm": -0.002307250045682774
+    },
+    {
+      "run_id": "p3_D_suv_v66_front_r0_mid_e0_BPC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.2234595506282235,
+      "Q_main_m": 0.2234702034564619,
+      "difference_cm": -0.0010652828238394418
+    },
+    {
+      "run_id": "p3_D_suv_v66_front_r0_mid_e0_SMC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.19953123211315255,
+      "Q_main_m": 0.19953892895623096,
+      "difference_cm": -0.0007696843078414117
+    },
+    {
+      "run_id": "p3_D_suv_v66_front_r0_mid_e0_SMC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.19953799778856557,
+      "Q_main_m": 0.19953892895623096,
+      "difference_cm": -9.311676653911416e-05
+    },
+    {
+      "run_id": "p3_D_suv_v66_front_r0_mid_e0_PIB_T31p25",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.31450535172845834,
+      "Q_main_m": 0.3145829683713829,
+      "difference_cm": -0.007761664292454951
+    },
+    {
+      "run_id": "p3_D_suv_v66_front_r0_mid_e0_PIB_T15p625",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.31455753028718453,
+      "Q_main_m": 0.3145829683713829,
+      "difference_cm": -0.0025438084198359245
+    },
+    {
+      "run_id": "p3_D_suv_v66_front_r0_mid_e1_OFF_T31p25",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 1.8956162977240867,
+      "Q_main_m": 1.895736696546702,
+      "difference_cm": -0.012039882261527524
+    },
+    {
+      "run_id": "p3_D_suv_v66_front_r0_mid_e1_OFF_T15p625",
+      "vehicle": "D_suv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 1.8961087112658241,
+      "Q_main_m": 1.895736696546702,
+      "difference_cm": 0.03720147191221823
+    },
+    {
+      "run_id": "p3_D_suv_v66_front_r0_mid_e1_BPC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.2291766381968029,
+      "Q_main_m": 0.22971559415064347,
+      "difference_cm": -0.05389559538405697
+    },
+    {
+      "run_id": "p3_D_suv_v66_front_r0_mid_e1_BPC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.2291850703993591,
+      "Q_main_m": 0.22971559415064347,
+      "difference_cm": -0.0530523751284373
+    },
+    {
+      "run_id": "p3_D_suv_v66_front_r0_mid_e1_SMC_T31p25",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.2030656753904412,
+      "Q_main_m": 0.20306996914460293,
+      "difference_cm": -0.0004293754161721619
+    },
+    {
+      "run_id": "p3_D_suv_v66_front_r0_mid_e1_SMC_T15p625",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.20307103290865203,
+      "Q_main_m": 0.20306996914460293,
+      "difference_cm": 0.00010637640490973599
+    },
+    {
+      "run_id": "p3_D_suv_v66_front_r0_mid_e1_PIB_T31p25",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.3243102315891048,
+      "Q_main_m": 0.32440365687854505,
+      "difference_cm": -0.009342528944022988
+    },
+    {
+      "run_id": "p3_D_suv_v66_front_r0_mid_e1_PIB_T15p625",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.324311496308884,
+      "Q_main_m": 0.32440365687854505,
+      "difference_cm": -0.009216056966104835
+    },
+    {
+      "run_id": "p3_D_mpv_v54_rear_r0_mid_e0_OFF_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 2.113253226589219,
+      "Q_main_m": 2.113545010055013,
+      "difference_cm": -0.029178346579383785
+    },
+    {
+      "run_id": "p3_D_mpv_v54_rear_r0_mid_e0_OFF_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 2.1135358493415612,
+      "Q_main_m": 2.113545010055013,
+      "difference_cm": -0.0009160713451805691
+    },
+    {
+      "run_id": "p3_D_mpv_v54_rear_r0_mid_e0_BPC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.3121323204768453,
+      "Q_main_m": 0.3122028400625541,
+      "difference_cm": -0.00705195857088059
+    },
+    {
+      "run_id": "p3_D_mpv_v54_rear_r0_mid_e0_BPC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.31215167664096083,
+      "Q_main_m": 0.3122028400625541,
+      "difference_cm": -0.005116342159328102
+    },
+    {
+      "run_id": "p3_D_mpv_v54_rear_r0_mid_e0_SMC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.23298576691686962,
+      "Q_main_m": 0.2329764630471748,
+      "difference_cm": 0.0009303869694832212
+    },
+    {
+      "run_id": "p3_D_mpv_v54_rear_r0_mid_e0_SMC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.23298613738326973,
+      "Q_main_m": 0.2329764630471748,
+      "difference_cm": 0.0009674336094944724
+    },
+    {
+      "run_id": "p3_D_mpv_v54_rear_r0_mid_e0_PIB_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.43935794278072776,
+      "Q_main_m": 0.43930376641787866,
+      "difference_cm": 0.005417636284910099
+    },
+    {
+      "run_id": "p3_D_mpv_v54_rear_r0_mid_e0_PIB_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.43928407939645053,
+      "Q_main_m": 0.43930376641787866,
+      "difference_cm": -0.0019687021428127505
+    },
+    {
+      "run_id": "p3_D_mpv_v54_rear_r0_mid_e1_OFF_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 3.3635467611157512,
+      "Q_main_m": 3.3626392450994476,
+      "difference_cm": 0.09075160163036777
+    },
+    {
+      "run_id": "p3_D_mpv_v54_rear_r0_mid_e1_OFF_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 3.364142366656229,
+      "Q_main_m": 3.3626392450994476,
+      "difference_cm": 0.15031215567815615
+    },
+    {
+      "run_id": "p3_D_mpv_v54_rear_r0_mid_e1_BPC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.4287705945744867,
+      "Q_main_m": 0.42865860325650434,
+      "difference_cm": 0.011199131798234063
+    },
+    {
+      "run_id": "p3_D_mpv_v54_rear_r0_mid_e1_BPC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.42882006998062816,
+      "Q_main_m": 0.42865860325650434,
+      "difference_cm": 0.016146672412381546
+    },
+    {
+      "run_id": "p3_D_mpv_v54_rear_r0_mid_e1_SMC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.3166008361797568,
+      "Q_main_m": 0.3165729510598723,
+      "difference_cm": 0.002788511988449649
+    },
+    {
+      "run_id": "p3_D_mpv_v54_rear_r0_mid_e1_SMC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.3166214998731716,
+      "Q_main_m": 0.3165729510598723,
+      "difference_cm": 0.004854881329929839
+    },
+    {
+      "run_id": "p3_D_mpv_v54_rear_r0_mid_e1_PIB_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.6997440210049447,
+      "Q_main_m": 0.6996014491317741,
+      "difference_cm": 0.014257187317057163
+    },
+    {
+      "run_id": "p3_D_mpv_v54_rear_r0_mid_e1_PIB_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.6997005929359047,
+      "Q_main_m": 0.6996014491317741,
+      "difference_cm": 0.009914380413056367
+    },
+    {
+      "run_id": "p3_D_mpv_v54_central_r0_mid_e0_OFF_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 0.062884620432126,
+      "Q_main_m": 0.062455800039624226,
+      "difference_cm": 0.04288203925017775
+    },
+    {
+      "run_id": "p3_D_mpv_v54_central_r0_mid_e0_OFF_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 0.06311551554225149,
+      "Q_main_m": 0.062455800039624226,
+      "difference_cm": 0.06597155026272644
+    },
+    {
+      "run_id": "p3_D_mpv_v54_central_r0_mid_e0_BPC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.056204999366183186,
+      "Q_main_m": 0.05620305155455506,
+      "difference_cm": 0.000194781162812796
+    },
+    {
+      "run_id": "p3_D_mpv_v54_central_r0_mid_e0_BPC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.05620601275994847,
+      "Q_main_m": 0.05620305155455506,
+      "difference_cm": 0.0002961205393413324
+    },
+    {
+      "run_id": "p3_D_mpv_v54_central_r0_mid_e0_SMC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.056166463594120974,
+      "Q_main_m": 0.056164608163555875,
+      "difference_cm": 0.00018554305650994585
+    },
+    {
+      "run_id": "p3_D_mpv_v54_central_r0_mid_e0_SMC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.05616745402807792,
+      "Q_main_m": 0.056164608163555875,
+      "difference_cm": 0.0002845864522045549
+    },
+    {
+      "run_id": "p3_D_mpv_v54_central_r0_mid_e0_PIB_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.05651088933182595,
+      "Q_main_m": 0.0565087715533251,
+      "difference_cm": 0.00021177785008499872
+    },
+    {
+      "run_id": "p3_D_mpv_v54_central_r0_mid_e0_PIB_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.05651191237500261,
+      "Q_main_m": 0.0565087715533251,
+      "difference_cm": 0.00031408216775094533
+    },
+    {
+      "run_id": "p3_D_mpv_v54_central_r0_mid_e1_OFF_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 0.07186710970630428,
+      "Q_main_m": 0.07186309928792382,
+      "difference_cm": 0.0004010418380454017
+    },
+    {
+      "run_id": "p3_D_mpv_v54_central_r0_mid_e1_OFF_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 0.0718690395664965,
+      "Q_main_m": 0.07186309928792382,
+      "difference_cm": 0.0005940278572674762
+    },
+    {
+      "run_id": "p3_D_mpv_v54_central_r0_mid_e1_BPC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.07185500464675285,
+      "Q_main_m": 0.07185102838215245,
+      "difference_cm": 0.00039762646003999036
+    },
+    {
+      "run_id": "p3_D_mpv_v54_central_r0_mid_e1_BPC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.07185692118004401,
+      "Q_main_m": 0.07185102838215245,
+      "difference_cm": 0.0005892797891565715
+    },
+    {
+      "run_id": "p3_D_mpv_v54_central_r0_mid_e1_SMC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.07181824370707801,
+      "Q_main_m": 0.07181426275735235,
+      "difference_cm": 0.0003980949725659877
+    },
+    {
+      "run_id": "p3_D_mpv_v54_central_r0_mid_e1_SMC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.07182016880318406,
+      "Q_main_m": 0.07181426275735235,
+      "difference_cm": 0.0005906045831713391
+    },
+    {
+      "run_id": "p3_D_mpv_v54_central_r0_mid_e1_PIB_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.07250158248412983,
+      "Q_main_m": 0.07249708064406149,
+      "difference_cm": 0.0004501840068338314
+    },
+    {
+      "run_id": "p3_D_mpv_v54_central_r0_mid_e1_PIB_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.07250297805963885,
+      "Q_main_m": 0.07249708064406149,
+      "difference_cm": 0.0005897415577355014
+    },
+    {
+      "run_id": "p3_D_mpv_v54_front_r0_mid_e0_OFF_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 1.4544884117033534,
+      "Q_main_m": 1.4541245276487977,
+      "difference_cm": 0.03638840545556743
+    },
+    {
+      "run_id": "p3_D_mpv_v54_front_r0_mid_e0_OFF_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 1.4546645273685257,
+      "Q_main_m": 1.4541245276487977,
+      "difference_cm": 0.05399997197279571
+    },
+    {
+      "run_id": "p3_D_mpv_v54_front_r0_mid_e0_BPC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.14797200619295353,
+      "Q_main_m": 0.1479348212168073,
+      "difference_cm": 0.003718497614624283
+    },
+    {
+      "run_id": "p3_D_mpv_v54_front_r0_mid_e0_BPC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.1479884492834386,
+      "Q_main_m": 0.1479348212168073,
+      "difference_cm": 0.005362806663131159
+    },
+    {
+      "run_id": "p3_D_mpv_v54_front_r0_mid_e0_SMC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.12771401173983207,
+      "Q_main_m": 0.12770489567131105,
+      "difference_cm": 0.0009116068521025644
+    },
+    {
+      "run_id": "p3_D_mpv_v54_front_r0_mid_e0_SMC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.12771848694482296,
+      "Q_main_m": 0.12770489567131105,
+      "difference_cm": 0.0013591273511914803
+    },
+    {
+      "run_id": "p3_D_mpv_v54_front_r0_mid_e0_PIB_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.29232235116146,
+      "Q_main_m": 0.2923503507093204,
+      "difference_cm": -0.0027999547860424467
+    },
+    {
+      "run_id": "p3_D_mpv_v54_front_r0_mid_e0_PIB_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.2922519392033652,
+      "Q_main_m": 0.2923503507093204,
+      "difference_cm": -0.009841150595524262
+    },
+    {
+      "run_id": "p3_D_mpv_v54_front_r0_mid_e1_OFF_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 1.6402686850930674,
+      "Q_main_m": 1.6400856998823758,
+      "difference_cm": 0.018298521069159968
+    },
+    {
+      "run_id": "p3_D_mpv_v54_front_r0_mid_e1_OFF_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 1.6403823686562244,
+      "Q_main_m": 1.6400856998823758,
+      "difference_cm": 0.029666877384859625
+    },
+    {
+      "run_id": "p3_D_mpv_v54_front_r0_mid_e1_BPC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.17556080812638533,
+      "Q_main_m": 0.17551479793488134,
+      "difference_cm": 0.004601019150399233
+    },
+    {
+      "run_id": "p3_D_mpv_v54_front_r0_mid_e1_BPC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.17557971052435692,
+      "Q_main_m": 0.17551479793488134,
+      "difference_cm": 0.006491258947557976
+    },
+    {
+      "run_id": "p3_D_mpv_v54_front_r0_mid_e1_SMC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.15430407305644858,
+      "Q_main_m": 0.15429980632493248,
+      "difference_cm": 0.0004266731516100464
+    },
+    {
+      "run_id": "p3_D_mpv_v54_front_r0_mid_e1_SMC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.15430589870761488,
+      "Q_main_m": 0.15429980632493248,
+      "difference_cm": 0.0006092382682398867
+    },
+    {
+      "run_id": "p3_D_mpv_v54_front_r0_mid_e1_PIB_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.3099138286051643,
+      "Q_main_m": 0.3099433995579124,
+      "difference_cm": -0.0029570952748081414
+    },
+    {
+      "run_id": "p3_D_mpv_v54_front_r0_mid_e1_PIB_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.3099394005484604,
+      "Q_main_m": 0.3099433995579124,
+      "difference_cm": -0.00039990094519715136
+    },
+    {
+      "run_id": "p3_D_mpv_v66_rear_r0_mid_e0_OFF_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 2.351273048596088,
+      "Q_main_m": 2.351086634288652,
+      "difference_cm": 0.018641430743615572
+    },
+    {
+      "run_id": "p3_D_mpv_v66_rear_r0_mid_e0_OFF_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 2.352115110855985,
+      "Q_main_m": 2.351086634288652,
+      "difference_cm": 0.10284765673329588
+    },
+    {
+      "run_id": "p3_D_mpv_v66_rear_r0_mid_e0_BPC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.4244804410635793,
+      "Q_main_m": 0.42437892247010495,
+      "difference_cm": 0.010151859347434788
+    },
+    {
+      "run_id": "p3_D_mpv_v66_rear_r0_mid_e0_BPC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.42463728780195126,
+      "Q_main_m": 0.42437892247010495,
+      "difference_cm": 0.025836533184631083
+    },
+    {
+      "run_id": "p3_D_mpv_v66_rear_r0_mid_e0_SMC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.2714195524423288,
+      "Q_main_m": 0.2713687633108147,
+      "difference_cm": 0.005078913151407294
+    },
+    {
+      "run_id": "p3_D_mpv_v66_rear_r0_mid_e0_SMC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.271436149794646,
+      "Q_main_m": 0.2713687633108147,
+      "difference_cm": 0.006738648383125545
+    },
+    {
+      "run_id": "p3_D_mpv_v66_rear_r0_mid_e0_PIB_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.6444865460394913,
+      "Q_main_m": 0.6442647557423775,
+      "difference_cm": 0.02217902971137775
+    },
+    {
+      "run_id": "p3_D_mpv_v66_rear_r0_mid_e0_PIB_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.6446232981836648,
+      "Q_main_m": 0.6442647557423775,
+      "difference_cm": 0.03585424412873017
+    },
+    {
+      "run_id": "p3_D_mpv_v66_rear_r0_mid_e1_OFF_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 2.558491487790105,
+      "Q_main_m": 2.5587643910239546,
+      "difference_cm": -0.02729032338497639
+    },
+    {
+      "run_id": "p3_D_mpv_v66_rear_r0_mid_e1_OFF_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 2.559304684777529,
+      "Q_main_m": 2.5587643910239546,
+      "difference_cm": 0.054029375357433906
+    },
+    {
+      "run_id": "p3_D_mpv_v66_rear_r0_mid_e1_BPC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.45637479359277916,
+      "Q_main_m": 0.4543349224667367,
+      "difference_cm": 0.20398711260424807
+    },
+    {
+      "run_id": "p3_D_mpv_v66_rear_r0_mid_e1_BPC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.45648232100905156,
+      "Q_main_m": 0.4543349224667367,
+      "difference_cm": 0.21473985423148823
+    },
+    {
+      "run_id": "p3_D_mpv_v66_rear_r0_mid_e1_SMC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.30401659527155894,
+      "Q_main_m": 0.30398175598129445,
+      "difference_cm": 0.0034839290264487843
+    },
+    {
+      "run_id": "p3_D_mpv_v66_rear_r0_mid_e1_SMC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.30403819969783746,
+      "Q_main_m": 0.30398175598129445,
+      "difference_cm": 0.005644371654300873
+    },
+    {
+      "run_id": "p3_D_mpv_v66_rear_r0_mid_e1_PIB_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.7000891551035154,
+      "Q_main_m": 0.7001050726883505,
+      "difference_cm": -0.0015917584835101195
+    },
+    {
+      "run_id": "p3_D_mpv_v66_rear_r0_mid_e1_PIB_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.7002602298550791,
+      "Q_main_m": 0.7001050726883505,
+      "difference_cm": 0.015515716672853674
+    },
+    {
+      "run_id": "p3_D_mpv_v66_central_r0_mid_e0_OFF_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 0.057984994771892014,
+      "Q_main_m": 0.05798326357417894,
+      "difference_cm": 0.00017311977130729517
+    },
+    {
+      "run_id": "p3_D_mpv_v66_central_r0_mid_e0_OFF_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 0.05798617096885927,
+      "Q_main_m": 0.05798326357417894,
+      "difference_cm": 0.0002907394680326525
+    },
+    {
+      "run_id": "p3_D_mpv_v66_central_r0_mid_e0_BPC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.05799587611994783,
+      "Q_main_m": 0.05799418124331803,
+      "difference_cm": 0.00016948766298000018
+    },
+    {
+      "run_id": "p3_D_mpv_v66_central_r0_mid_e0_BPC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.05799703047186459,
+      "Q_main_m": 0.05799418124331803,
+      "difference_cm": 0.0002849228546555893
+    },
+    {
+      "run_id": "p3_D_mpv_v66_central_r0_mid_e0_SMC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.05797727241211403,
+      "Q_main_m": 0.0579756861461898,
+      "difference_cm": 0.000158626592422495
+    },
+    {
+      "run_id": "p3_D_mpv_v66_central_r0_mid_e0_SMC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.05797841623989904,
+      "Q_main_m": 0.0579756861461898,
+      "difference_cm": 0.0002730093709241155
+    },
+    {
+      "run_id": "p3_D_mpv_v66_central_r0_mid_e0_PIB_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.08033744324234632,
+      "Q_main_m": 0.08073653392265719,
+      "difference_cm": -0.03990906803108679
+    },
+    {
+      "run_id": "p3_D_mpv_v66_central_r0_mid_e0_PIB_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.07997668772693955,
+      "Q_main_m": 0.08073653392265719,
+      "difference_cm": -0.07598461957176311
+    },
+    {
+      "run_id": "p3_D_mpv_v66_central_r0_mid_e1_OFF_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 0.06694746109718254,
+      "Q_main_m": 0.06694522554217691,
+      "difference_cm": 0.00022355550056279982
+    },
+    {
+      "run_id": "p3_D_mpv_v66_central_r0_mid_e1_OFF_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 0.0669485725645242,
+      "Q_main_m": 0.06694522554217691,
+      "difference_cm": 0.00033470223472914507
+    },
+    {
+      "run_id": "p3_D_mpv_v66_central_r0_mid_e1_BPC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.06694890211956354,
+      "Q_main_m": 0.0669466860240086,
+      "difference_cm": 0.0002216095554938291
+    },
+    {
+      "run_id": "p3_D_mpv_v66_central_r0_mid_e1_BPC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.06695001583701986,
+      "Q_main_m": 0.0669466860240086,
+      "difference_cm": 0.0003329813011251903
+    },
+    {
+      "run_id": "p3_D_mpv_v66_central_r0_mid_e1_SMC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.06692091748772883,
+      "Q_main_m": 0.06691863297298353,
+      "difference_cm": 0.00022845147452932313
+    },
+    {
+      "run_id": "p3_D_mpv_v66_central_r0_mid_e1_SMC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.06692211052667092,
+      "Q_main_m": 0.06691863297298353,
+      "difference_cm": 0.0003477553687389334
+    },
+    {
+      "run_id": "p3_D_mpv_v66_central_r0_mid_e1_PIB_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.07056030006017655,
+      "Q_main_m": 0.0707218570359201,
+      "difference_cm": -0.016155697574354866
+    },
+    {
+      "run_id": "p3_D_mpv_v66_central_r0_mid_e1_PIB_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.07036991463002647,
+      "Q_main_m": 0.0707218570359201,
+      "difference_cm": -0.03519424058936321
+    },
+    {
+      "run_id": "p3_D_mpv_v66_front_r0_mid_e0_OFF_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 2.0877724728810305,
+      "Q_main_m": 2.0872192587794647,
+      "difference_cm": 0.05532141015658354
+    },
+    {
+      "run_id": "p3_D_mpv_v66_front_r0_mid_e0_OFF_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 2.0880479886669012,
+      "Q_main_m": 2.0872192587794647,
+      "difference_cm": 0.08287298874365412
+    },
+    {
+      "run_id": "p3_D_mpv_v66_front_r0_mid_e0_BPC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.23551189239812212,
+      "Q_main_m": 0.23562586262832508,
+      "difference_cm": -0.011397023020295882
+    },
+    {
+      "run_id": "p3_D_mpv_v66_front_r0_mid_e0_BPC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.23554291616266465,
+      "Q_main_m": 0.23562586262832508,
+      "difference_cm": -0.00829464656604273
+    },
+    {
+      "run_id": "p3_D_mpv_v66_front_r0_mid_e0_SMC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.19318085734880702,
+      "Q_main_m": 0.19317062916623606,
+      "difference_cm": 0.0010228182570959365
+    },
+    {
+      "run_id": "p3_D_mpv_v66_front_r0_mid_e0_SMC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.1931852629425029,
+      "Q_main_m": 0.19317062916623606,
+      "difference_cm": 0.001463377626684248
+    },
+    {
+      "run_id": "p3_D_mpv_v66_front_r0_mid_e0_PIB_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.47814832340073615,
+      "Q_main_m": 0.478104903416835,
+      "difference_cm": 0.004341998390117174
+    },
+    {
+      "run_id": "p3_D_mpv_v66_front_r0_mid_e0_PIB_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.4780700061029024,
+      "Q_main_m": 0.478104903416835,
+      "difference_cm": -0.003489731393258033
+    },
+    {
+      "run_id": "p3_D_mpv_v66_front_r0_mid_e1_OFF_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 31.25,
+      "Q_m": 2.1275068165823354,
+      "Q_main_m": 2.127015874438001,
+      "difference_cm": 0.04909421443342055
+    },
+    {
+      "run_id": "p3_D_mpv_v66_front_r0_mid_e1_OFF_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "OFF",
+      "setting_us": 15.625,
+      "Q_m": 2.12775252732524,
+      "Q_main_m": 2.127015874438001,
+      "difference_cm": 0.07366528872387867
+    },
+    {
+      "run_id": "p3_D_mpv_v66_front_r0_mid_e1_BPC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 31.25,
+      "Q_m": 0.23877438820616034,
+      "Q_main_m": 0.2387158714630622,
+      "difference_cm": 0.005851674309814703
+    },
+    {
+      "run_id": "p3_D_mpv_v66_front_r0_mid_e1_BPC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "setting_us": 15.625,
+      "Q_m": 0.238800224637885,
+      "Q_main_m": 0.2387158714630622,
+      "difference_cm": 0.008435317482280436
+    },
+    {
+      "run_id": "p3_D_mpv_v66_front_r0_mid_e1_SMC_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 31.25,
+      "Q_m": 0.1958195955853334,
+      "Q_main_m": 0.1958127187268475,
+      "difference_cm": 0.0006876858485910242
+    },
+    {
+      "run_id": "p3_D_mpv_v66_front_r0_mid_e1_SMC_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "setting_us": 15.625,
+      "Q_m": 0.19582262160511088,
+      "Q_main_m": 0.1958127187268475,
+      "difference_cm": 0.0009902878263384762
+    },
+    {
+      "run_id": "p3_D_mpv_v66_front_r0_mid_e1_PIB_T31p25",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 31.25,
+      "Q_m": 0.5093632076386049,
+      "Q_main_m": 0.5096222371376622,
+      "difference_cm": -0.02590294990573172
+    },
+    {
+      "run_id": "p3_D_mpv_v66_front_r0_mid_e1_PIB_T15p625",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "setting_us": 15.625,
+      "Q_m": 0.5091327382951485,
+      "Q_main_m": 0.5096222371376622,
+      "difference_cm": -0.04894988425137026
+    }
+  ],
+  "pair_sensitivity": [
+    {
+      "pair_id": "p3_D_sedan_v54_rear_r0_mid",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 2.9706075153264213,
+          "mismatch_error_orientation0_m": -0.8080930676057514,
+          "observed_gains_m": [
+            2.16251444772067,
+            3.7787005829321725
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 2.971525468795484,
+          "mismatch_error_orientation0_m": -0.8083988413120462,
+          "observed_gains_m": [
+            2.1631266274834378,
+            3.77992431010753
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 2.972011071543784,
+          "mismatch_error_orientation0_m": -0.808995663855069,
+          "observed_gains_m": [
+            2.163015407688715,
+            3.781006735398853
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_sedan_v54_rear_r0_mid",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 3.0531401717836775,
+          "mismatch_error_orientation0_m": -0.8509019326467055,
+          "observed_gains_m": [
+            2.202238239136972,
+            3.904042104430383
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 3.0539612162255585,
+          "mismatch_error_orientation0_m": -0.851230205032095,
+          "observed_gains_m": [
+            2.2027310111934635,
+            3.9051914212576535
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 3.054493650762679,
+          "mismatch_error_orientation0_m": -0.8518493010988029,
+          "observed_gains_m": [
+            2.2026443496638763,
+            3.906342951861482
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_sedan_v54_rear_r0_mid",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 2.689354199204409,
+          "mismatch_error_orientation0_m": -0.8889422540630465,
+          "observed_gains_m": [
+            1.8004119451413627,
+            3.5782964532674555
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 2.6901505898187414,
+          "mismatch_error_orientation0_m": -0.8892077342928018,
+          "observed_gains_m": [
+            1.8009428555259397,
+            3.579358324111543
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 2.6907495408352395,
+          "mismatch_error_orientation0_m": -0.8898869278384698,
+          "observed_gains_m": [
+            1.8008626129967698,
+            3.5806364686737093
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_sedan_v54_central_r0_mid",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 0.07188835642831184,
+          "mismatch_error_orientation0_m": -0.03398335721771743,
+          "observed_gains_m": [
+            0.03790499921059441,
+            0.10587171364602928
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 0.0716385212852718,
+          "mismatch_error_orientation0_m": -0.03407404578745479,
+          "observed_gains_m": [
+            0.03756447549781701,
+            0.1057125670727266
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 0.0715322952931469,
+          "mismatch_error_orientation0_m": -0.03413296397220551,
+          "observed_gains_m": [
+            0.03739933132094139,
+            0.10566525926535242
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_sedan_v54_central_r0_mid",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 0.07189047392570419,
+          "mismatch_error_orientation0_m": -0.033983002149596875,
+          "observed_gains_m": [
+            0.037907471776107315,
+            0.10587347607530107
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 0.07164065758831603,
+          "mismatch_error_orientation0_m": -0.0340737011680711,
+          "observed_gains_m": [
+            0.037566956420244935,
+            0.10571435875638713
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 0.07153443694232406,
+          "mismatch_error_orientation0_m": -0.03413262166231362,
+          "observed_gains_m": [
+            0.037401815280010436,
+            0.10566705860463768
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_sedan_v54_central_r0_mid",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 0.06111457158765625,
+          "mismatch_error_orientation0_m": -0.0380589890311253,
+          "observed_gains_m": [
+            0.02305558255653095,
+            0.09917356061878155
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 0.06066413639847534,
+          "mismatch_error_orientation0_m": -0.03817754845202524,
+          "observed_gains_m": [
+            0.0224865879464501,
+            0.09884168485050059
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 0.0605263953728854,
+          "mismatch_error_orientation0_m": -0.03825834269100156,
+          "observed_gains_m": [
+            0.022268052681883838,
+            0.09878473806388696
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_sedan_v54_front_r0_mid",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 1.1690002542993512,
+          "mismatch_error_orientation0_m": -0.03459513314804186,
+          "observed_gains_m": [
+            1.1344051211513093,
+            1.203595387447393
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 1.169325000666988,
+          "mismatch_error_orientation0_m": -0.033997453985612935,
+          "observed_gains_m": [
+            1.135327546681375,
+            1.203322454652601
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 1.1695324705408134,
+          "mismatch_error_orientation0_m": -0.03374265062873061,
+          "observed_gains_m": [
+            1.1357898199120828,
+            1.203275121169544
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_sedan_v54_front_r0_mid",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 1.192493116873897,
+          "mismatch_error_orientation0_m": -0.03446011915347069,
+          "observed_gains_m": [
+            1.1580329977204262,
+            1.2269532360273678
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 1.1928512792888641,
+          "mismatch_error_orientation0_m": -0.03387161556443308,
+          "observed_gains_m": [
+            1.158979663724431,
+            1.2267228948532973
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 1.1930720636907668,
+          "mismatch_error_orientation0_m": -0.033619003125407,
+          "observed_gains_m": [
+            1.15945306056536,
+            1.2266910668161737
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_sedan_v54_front_r0_mid",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 1.1224517731181614,
+          "mismatch_error_orientation0_m": -0.022044812565518046,
+          "observed_gains_m": [
+            1.1004069605526432,
+            1.1444965856836795
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 1.1228131021107322,
+          "mismatch_error_orientation0_m": -0.02138623105687243,
+          "observed_gains_m": [
+            1.1014268710538597,
+            1.1441993331676046
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 1.123045701217956,
+          "mismatch_error_orientation0_m": -0.021122384685717033,
+          "observed_gains_m": [
+            1.1019233165322389,
+            1.1441680859036731
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_sedan_v66_rear_r0_mid",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 2.3246368130266184,
+          "mismatch_error_orientation0_m": -0.1484267506620769,
+          "observed_gains_m": [
+            2.1762100623645413,
+            2.4730635636886955
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 2.3254880021174693,
+          "mismatch_error_orientation0_m": -0.14889628905956132,
+          "observed_gains_m": [
+            2.176591713057908,
+            2.4743842911770306
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 2.3261863087430603,
+          "mismatch_error_orientation0_m": -0.1480990344320705,
+          "observed_gains_m": [
+            2.1780872743109896,
+            2.474285343175131
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_sedan_v66_rear_r0_mid",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 2.502368177282782,
+          "mismatch_error_orientation0_m": -0.1690882094602999,
+          "observed_gains_m": [
+            2.333279967822482,
+            2.671456386743082
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 2.502019545852158,
+          "mismatch_error_orientation0_m": -0.17048424968370868,
+          "observed_gains_m": [
+            2.3315352961684495,
+            2.6725037955358664
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 2.502983134382295,
+          "mismatch_error_orientation0_m": -0.16970066839078224,
+          "observed_gains_m": [
+            2.3332824659915126,
+            2.6726838027730775
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_sedan_v66_rear_r0_mid",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 1.8498262662850247,
+          "mismatch_error_orientation0_m": -0.19171520651304497,
+          "observed_gains_m": [
+            1.6581110597719797,
+            2.0415414727980696
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 1.8490922579302995,
+          "mismatch_error_orientation0_m": -0.19327159491632928,
+          "observed_gains_m": [
+            1.6558206630139702,
+            2.042363852846629
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 1.8500420276419185,
+          "mismatch_error_orientation0_m": -0.19232425025944244,
+          "observed_gains_m": [
+            1.657717777382476,
+            2.042366277901361
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_sedan_v66_central_r0_mid",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 0.06956067880834747,
+          "mismatch_error_orientation0_m": -0.005104476767440386,
+          "observed_gains_m": [
+            0.06445620204090709,
+            0.07466515557578786
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 0.0696428426652857,
+          "mismatch_error_orientation0_m": -0.005331094235672823,
+          "observed_gains_m": [
+            0.06431174842961287,
+            0.07497393690095852
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 0.06967356024073029,
+          "mismatch_error_orientation0_m": -0.005453284333302638,
+          "observed_gains_m": [
+            0.06422027590742765,
+            0.07512684457403293
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_sedan_v66_central_r0_mid",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 0.07192689520304875,
+          "mismatch_error_orientation0_m": -0.007468746081473493,
+          "observed_gains_m": [
+            0.06445814912157526,
+            0.07939564128452224
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 0.07198673806663951,
+          "mismatch_error_orientation0_m": -0.007672987887425084,
+          "observed_gains_m": [
+            0.06431375017921442,
+            0.07965972595406459
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 0.07200194127891453,
+          "mismatch_error_orientation0_m": -0.007779644630013766,
+          "observed_gains_m": [
+            0.06422229664890076,
+            0.0797815859089283
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_sedan_v66_central_r0_mid",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "grids": {
+        "62.5": {
+          "target_gain_m": -0.050187627012828355,
+          "mismatch_error_orientation0_m": -0.011508361305322262,
+          "observed_gains_m": [
+            -0.06169598831815062,
+            -0.03867926570750609
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": -0.05009205640287044,
+          "mismatch_error_orientation0_m": -0.01176632679559425,
+          "observed_gains_m": [
+            -0.06185838319846469,
+            -0.03832572960727619
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": -0.04974164601376749,
+          "mismatch_error_orientation0_m": -0.011899594077917214,
+          "observed_gains_m": [
+            -0.0616412400916847,
+            -0.037842051935850274
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_sedan_v66_front_r0_mid",
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 1.6545937093651237,
+          "mismatch_error_orientation0_m": -0.03008776743960162,
+          "observed_gains_m": [
+            1.6245059419255221,
+            1.6846814768047254
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 1.6557122087620004,
+          "mismatch_error_orientation0_m": -0.030455071812611978,
+          "observed_gains_m": [
+            1.6252571369493884,
+            1.6861672805746124
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 1.6561218011387475,
+          "mismatch_error_orientation0_m": -0.030844426094093214,
+          "observed_gains_m": [
+            1.6252773750446543,
+            1.6869662272328407
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_sedan_v66_front_r0_mid",
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 1.6981684127681045,
+          "mismatch_error_orientation0_m": -0.02762241080087069,
+          "observed_gains_m": [
+            1.6705460019672338,
+            1.7257908235689752
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 1.6994002340439995,
+          "mismatch_error_orientation0_m": -0.027995483077821848,
+          "observed_gains_m": [
+            1.6714047509661776,
+            1.7273957171218215
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 1.6998547280476752,
+          "mismatch_error_orientation0_m": -0.028380210212164192,
+          "observed_gains_m": [
+            1.671474517835511,
+            1.7282349382598394
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_sedan_v66_front_r0_mid",
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 1.5846255325452165,
+          "mismatch_error_orientation0_m": -0.03351144070658818,
+          "observed_gains_m": [
+            1.5511140918386284,
+            1.6181369732518047
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 1.586063238030642,
+          "mismatch_error_orientation0_m": -0.03380213806164534,
+          "observed_gains_m": [
+            1.5522610999689967,
+            1.6198653760922874
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 1.5864994677454054,
+          "mismatch_error_orientation0_m": -0.034153310473887144,
+          "observed_gains_m": [
+            1.5523461572715183,
+            1.6206527782192925
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_suv_v54_rear_r0_mid",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 2.656893250011305,
+          "mismatch_error_orientation0_m": -0.9184013560148601,
+          "observed_gains_m": [
+            1.738491893996445,
+            3.5752946060261652
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 2.659195249853804,
+          "mismatch_error_orientation0_m": -0.9180715979510283,
+          "observed_gains_m": [
+            1.7411236519027755,
+            3.5772668478048324
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 2.659618345439117,
+          "mismatch_error_orientation0_m": -0.9185396889753459,
+          "observed_gains_m": [
+            1.741078656463771,
+            3.5781580344144626
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_suv_v54_rear_r0_mid",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 2.7302836779477495,
+          "mismatch_error_orientation0_m": -0.9440833807529456,
+          "observed_gains_m": [
+            1.7862002971948039,
+            3.674367058700695
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 2.73268751229554,
+          "mismatch_error_orientation0_m": -0.9437431425506615,
+          "observed_gains_m": [
+            1.7889443697448786,
+            3.6764306548462016
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 2.7332056483269667,
+          "mismatch_error_orientation0_m": -0.9441883318125281,
+          "observed_gains_m": [
+            1.7890173165144385,
+            3.677393980139495
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_suv_v54_rear_r0_mid",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 2.2602492500667815,
+          "mismatch_error_orientation0_m": -1.0560553619325335,
+          "observed_gains_m": [
+            1.204193888134248,
+            3.316304611999315
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 2.262696377019873,
+          "mismatch_error_orientation0_m": -1.0557845903144663,
+          "observed_gains_m": [
+            1.2069117867054069,
+            3.3184809673343394
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 2.2632264897143655,
+          "mismatch_error_orientation0_m": -1.0562282491665287,
+          "observed_gains_m": [
+            1.2069982405478368,
+            3.319454738880894
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_suv_v54_central_r0_mid",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 0.04422013930372523,
+          "mismatch_error_orientation0_m": -0.00888937969604943,
+          "observed_gains_m": [
+            0.0353307596076758,
+            0.05310951899977466
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 0.044248376433485656,
+          "mismatch_error_orientation0_m": -0.008833826830044397,
+          "observed_gains_m": [
+            0.03541454960344126,
+            0.05308220326353005
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 0.04431553037088482,
+          "mismatch_error_orientation0_m": -0.008843099249046901,
+          "observed_gains_m": [
+            0.03547243112183792,
+            0.05315862961993172
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_suv_v54_central_r0_mid",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 0.044314446897500595,
+          "mismatch_error_orientation0_m": -0.00888174468165584,
+          "observed_gains_m": [
+            0.035432702215844755,
+            0.053196191579156435
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 0.044342594773104864,
+          "mismatch_error_orientation0_m": -0.008826264467738598,
+          "observed_gains_m": [
+            0.035516330305366266,
+            0.05316885924084346
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 0.04440970720418693,
+          "mismatch_error_orientation0_m": -0.008835570868595391,
+          "observed_gains_m": [
+            0.03557413633559154,
+            0.05324527807278232
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_suv_v54_central_r0_mid",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 0.04409724395073443,
+          "mismatch_error_orientation0_m": -0.008898921534848211,
+          "observed_gains_m": [
+            0.03519832241588622,
+            0.05299616548558264
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 0.04412478805921707,
+          "mismatch_error_orientation0_m": -0.008843312245350496,
+          "observed_gains_m": [
+            0.03528147581386657,
+            0.05296810030456756
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 0.04419270676868939,
+          "mismatch_error_orientation0_m": -0.008852436373449929,
+          "observed_gains_m": [
+            0.03534027039523946,
+            0.05304514314213932
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_suv_v54_front_r0_mid",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 1.2958431375055621,
+          "mismatch_error_orientation0_m": -0.014186668439124861,
+          "observed_gains_m": [
+            1.2816564690664372,
+            1.310029805944687
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 1.2958733110258622,
+          "mismatch_error_orientation0_m": -0.013935898475165298,
+          "observed_gains_m": [
+            1.2819374125506968,
+            1.3098092095010276
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 1.2961442222225492,
+          "mismatch_error_orientation0_m": -0.014051047254827087,
+          "observed_gains_m": [
+            1.2820931749677222,
+            1.3101952694773762
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_suv_v54_front_r0_mid",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 1.3116696984788714,
+          "mismatch_error_orientation0_m": -0.016941904405536223,
+          "observed_gains_m": [
+            1.294727794073335,
+            1.3286116028844077
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 1.311700537050684,
+          "mismatch_error_orientation0_m": -0.01669293191539989,
+          "observed_gains_m": [
+            1.2950076051352841,
+            1.328393468966084
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 1.3119740821243777,
+          "mismatch_error_orientation0_m": -0.016806346525860105,
+          "observed_gains_m": [
+            1.2951677355985176,
+            1.3287804286502378
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_suv_v54_front_r0_mid",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 1.2096425439532705,
+          "mismatch_error_orientation0_m": 0.006050482126326973,
+          "observed_gains_m": [
+            1.2156930260795975,
+            1.2035920618269436
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 1.2097293104708184,
+          "mismatch_error_orientation0_m": 0.006333186190750961,
+          "observed_gains_m": [
+            1.2160624966615694,
+            1.2033961242800675
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 1.209964875076421,
+          "mismatch_error_orientation0_m": 0.006212613573554848,
+          "observed_gains_m": [
+            1.2161774886499757,
+            1.2037522615028662
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_suv_v66_rear_r0_mid",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 1.932855717601985,
+          "mismatch_error_orientation0_m": -0.13470073408398742,
+          "observed_gains_m": [
+            1.7981549835179975,
+            2.0675564516859724
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 1.9194733376704978,
+          "mismatch_error_orientation0_m": -0.14966835866121841,
+          "observed_gains_m": [
+            1.7698049790092794,
+            2.069141696331716
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 1.9202015593850934,
+          "mismatch_error_orientation0_m": -0.14994614443083298,
+          "observed_gains_m": [
+            1.7702554149542604,
+            2.0701477038159264
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_suv_v66_rear_r0_mid",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 2.0590934752712178,
+          "mismatch_error_orientation0_m": -0.16863507570518665,
+          "observed_gains_m": [
+            1.8904583995660311,
+            2.2277285509764044
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 2.060472388920427,
+          "mismatch_error_orientation0_m": -0.16896982853238307,
+          "observed_gains_m": [
+            1.8915025603880438,
+            2.22944221745281
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 2.061354540346921,
+          "mismatch_error_orientation0_m": -0.1692374814224058,
+          "observed_gains_m": [
+            1.8921170589245153,
+            2.230592021769327
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_suv_v66_rear_r0_mid",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 1.4269278400026721,
+          "mismatch_error_orientation0_m": -0.24412397932039753,
+          "observed_gains_m": [
+            1.1828038606822746,
+            1.6710518193230697
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 1.4281103538162299,
+          "mismatch_error_orientation0_m": -0.24440470409457005,
+          "observed_gains_m": [
+            1.1837056497216598,
+            1.6725150579108
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 1.4290337589113842,
+          "mismatch_error_orientation0_m": -0.24474776366764606,
+          "observed_gains_m": [
+            1.1842859952437381,
+            1.6737815225790302
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_suv_v66_central_r0_mid",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 0.09372363246955331,
+          "mismatch_error_orientation0_m": -0.026231608955613245,
+          "observed_gains_m": [
+            0.06749202351394007,
+            0.11995524142516656
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 0.09347281046418282,
+          "mismatch_error_orientation0_m": -0.02627744056458181,
+          "observed_gains_m": [
+            0.06719536989960101,
+            0.11975025102876463
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 0.09335905696818446,
+          "mismatch_error_orientation0_m": -0.026225602073188067,
+          "observed_gains_m": [
+            0.06713345489499639,
+            0.11958465904137253
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_suv_v66_central_r0_mid",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 0.09382929473302214,
+          "mismatch_error_orientation0_m": -0.02623359434355703,
+          "observed_gains_m": [
+            0.06759570038946511,
+            0.12006288907657917
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 0.09357835124828465,
+          "mismatch_error_orientation0_m": -0.02627950865730687,
+          "observed_gains_m": [
+            0.06729884259097778,
+            0.11985785990559152
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 0.09346453777670569,
+          "mismatch_error_orientation0_m": -0.026227714414708808,
+          "observed_gains_m": [
+            0.06723682336199688,
+            0.1196922521914145
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_suv_v66_central_r0_mid",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 0.02001215738065394,
+          "mismatch_error_orientation0_m": -0.02341428170037005,
+          "observed_gains_m": [
+            -0.003402124319716107,
+            0.04342643908102399
+          ],
+          "strict_flips": 1,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 0.01970907582731457,
+          "mismatch_error_orientation0_m": -0.023498702803879612,
+          "observed_gains_m": [
+            -0.0037896269765650414,
+            0.04320777863119418
+          ],
+          "strict_flips": 1,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 0.019645828097177714,
+          "mismatch_error_orientation0_m": -0.023460880336419354,
+          "observed_gains_m": [
+            -0.0038150522392416397,
+            0.04310670843359707
+          ],
+          "strict_flips": 1,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_suv_v66_front_r0_mid",
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 1.647839569956846,
+          "mismatch_error_orientation0_m": -0.024426923133394007,
+          "observed_gains_m": [
+            1.623412646823452,
+            1.67226649309024
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 1.6475171077593767,
+          "mismatch_error_orientation0_m": -0.02465205900870515,
+          "observed_gains_m": [
+            1.6228650487506715,
+            1.6721691667680818
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 1.647949023240493,
+          "mismatch_error_orientation0_m": -0.024700137397107635,
+          "observed_gains_m": [
+            1.6232488858433853,
+            1.6726491606376006
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_suv_v66_front_r0_mid",
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 1.6731280197099818,
+          "mismatch_error_orientation0_m": -0.0230697478804891,
+          "observed_gains_m": [
+            1.6500582718294927,
+            1.696197767590471
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 1.6725305385839837,
+          "mismatch_error_orientation0_m": -0.0235545270269506,
+          "observed_gains_m": [
+            1.648976011557033,
+            1.6960850656109343
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 1.6729668184056754,
+          "mismatch_error_orientation0_m": -0.023603895071583114,
+          "observed_gains_m": [
+            1.6493629233340923,
+            1.6965707134772585
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_suv_v66_front_r0_mid",
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 1.5549391561354349,
+          "mismatch_error_orientation0_m": -0.02621457203988431,
+          "observed_gains_m": [
+            1.5287245840955506,
+            1.5811537281753192
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 1.5544212006769988,
+          "mismatch_error_orientation0_m": -0.026689745318629443,
+          "observed_gains_m": [
+            1.5277314553583694,
+            1.5811109459956283
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 1.55483682045625,
+          "mismatch_error_orientation0_m": -0.026714360522389624,
+          "observed_gains_m": [
+            1.5281224599338603,
+            1.5815511809786396
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_mpv_v54_rear_r0_mid",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 2.3676614059177012,
+          "mismatch_error_orientation0_m": -0.6827749991191923,
+          "observed_gains_m": [
+            1.684886406798509,
+            3.0504364050368933
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 2.367948536326819,
+          "mismatch_error_orientation0_m": -0.6834659043120868,
+          "observed_gains_m": [
+            1.6844826320147324,
+            3.051414440638906
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 2.3683532346881004,
+          "mismatch_error_orientation0_m": -0.6836374553271678,
+          "observed_gains_m": [
+            1.6847157793609326,
+            3.051990690015268
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_mpv_v54_rear_r0_mid",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 2.4633174205237065,
+          "mismatch_error_orientation0_m": -0.6663453615285662,
+          "observed_gains_m": [
+            1.7969720589951403,
+            3.1296627820522724
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 2.463606692304172,
+          "mismatch_error_orientation0_m": -0.6669543018947095,
+          "observed_gains_m": [
+            1.7966523904094627,
+            3.1305609941988815
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 2.4640352893706745,
+          "mismatch_error_orientation0_m": -0.667120939902285,
+          "observed_gains_m": [
+            1.7969143494683895,
+            3.1311562292729596
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_mpv_v54_rear_r0_mid",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 2.1686395198024035,
+          "mismatch_error_orientation0_m": -0.7546959588791651,
+          "observed_gains_m": [
+            1.4139435609232385,
+            2.923335478681569
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 2.168849011959649,
+          "mismatch_error_orientation0_m": -0.7553398063753742,
+          "observed_gains_m": [
+            1.4135092055842748,
+            2.9241888183350233
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 2.1693467718327177,
+          "mismatch_error_orientation0_m": -0.7555115154270611,
+          "observed_gains_m": [
+            1.4138352564056567,
+            2.924858287259779
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_mpv_v54_central_r0_mid",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 0.0031324096954202726,
+          "mismatch_error_orientation0_m": -0.012527638037948492,
+          "observed_gains_m": [
+            -0.00939522834252822,
+            0.015660047733368765
+          ],
+          "strict_flips": 1,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 0.0033458630627471245,
+          "mismatch_error_orientation0_m": -0.012316247277373966,
+          "observed_gains_m": [
+            -0.008970384214626842,
+            0.01566211034012109
+          ],
+          "strict_flips": 1,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 0.0034608105843777527,
+          "mismatch_error_orientation0_m": -0.01220221622217027,
+          "observed_gains_m": [
+            -0.008741405637792517,
+            0.015663026806548023
+          ],
+          "strict_flips": 1,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_mpv_v54_central_r0_mid",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 0.0031700142033199118,
+          "mismatch_error_orientation0_m": -0.01252847692104804,
+          "observed_gains_m": [
+            -0.009358462717728128,
+            0.015698491124367952
+          ],
+          "strict_flips": 1,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 0.003383511418615648,
+          "mismatch_error_orientation0_m": -0.012317134693567655,
+          "observed_gains_m": [
+            -0.008933623274952007,
+            0.015700646112183303
+          ],
+          "strict_flips": 1,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 0.003498466138743002,
+          "mismatch_error_orientation0_m": -0.012203119399675583,
+          "observed_gains_m": [
+            -0.00870465326093258,
+            0.015701585538418585
+          ],
+          "strict_flips": 1,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_mpv_v54_central_r0_mid",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 0.0026565235650807296,
+          "mismatch_error_orientation0_m": -0.01269780416951799,
+          "observed_gains_m": [
+            -0.01004128060443726,
+            0.01535432773459872
+          ],
+          "strict_flips": 1,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 0.0028696291612372513,
+          "mismatch_error_orientation0_m": -0.012486591213241076,
+          "observed_gains_m": [
+            -0.009616962052003825,
+            0.015356220374478327
+          ],
+          "strict_flips": 1,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 0.002984832337053267,
+          "mismatch_error_orientation0_m": -0.012372294854440614,
+          "observed_gains_m": [
+            -0.009387462517387347,
+            0.015357127191493881
+          ],
+          "strict_flips": 1,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_mpv_v54_front_r0_mid",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 1.3853803041897426,
+          "mismatch_error_orientation0_m": -0.10677057447582605,
+          "observed_gains_m": [
+            1.2786097297139165,
+            1.4921508786655686
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 1.385612141238541,
+          "mismatch_error_orientation0_m": -0.10668453766157293,
+          "observed_gains_m": [
+            1.2789276035769679,
+            1.492296678900114
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 1.3857393681084773,
+          "mismatch_error_orientation0_m": -0.10665455126430845,
+          "observed_gains_m": [
+            1.2790848168441689,
+            1.4923939193727858
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_mpv_v54_front_r0_mid",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 1.406102762767465,
+          "mismatch_error_orientation0_m": -0.10627804144359987,
+          "observed_gains_m": [
+            1.2998247213238652,
+            1.5123808042110647
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 1.40636950600007,
+          "mismatch_error_orientation0_m": -0.1061851673531653,
+          "observed_gains_m": [
+            1.3001843386469047,
+            1.5125546733532353
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 1.4065112551861563,
+          "mismatch_error_orientation0_m": -0.10615262652524537,
+          "observed_gains_m": [
+            1.300358628660911,
+            1.5126638817114015
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_mpv_v54_front_r0_mid",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 1.2459582386319705,
+          "mismatch_error_orientation0_m": -0.10177711054108507,
+          "observed_gains_m": [
+            1.1441811280908856,
+            1.3477353491730555
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 1.2462604585148982,
+          "mismatch_error_orientation0_m": -0.10168587541670915,
+          "observed_gains_m": [
+            1.144574583098189,
+            1.3479463339316073
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 1.2464277781364623,
+          "mismatch_error_orientation0_m": -0.101702651316397,
+          "observed_gains_m": [
+            1.1447251268200653,
+            1.3481304294528593
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_mpv_v66_rear_r0_mid",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 2.0155685901878826,
+          "mismatch_error_orientation0_m": -0.1188168783659671,
+          "observed_gains_m": [
+            1.8967517118219155,
+            2.13438546855385
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 2.0144546508649173,
+          "mismatch_error_orientation0_m": -0.11955639586160838,
+          "observed_gains_m": [
+            1.8948982550033089,
+            2.134011046726526
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 2.0151500934112554,
+          "mismatch_error_orientation0_m": -0.11951730356432222,
+          "observed_gains_m": [
+            1.8956327898469332,
+            2.1346673969755776
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_mpv_v66_rear_r0_mid",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 2.1672502530102484,
+          "mismatch_error_orientation0_m": -0.1201453747028911,
+          "observed_gains_m": [
+            2.0471048783073575,
+            2.2873956277131393
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 2.1671641943361526,
+          "mismatch_error_orientation0_m": -0.1199077410116236,
+          "observed_gains_m": [
+            2.047256453324529,
+            2.287071935347776
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 2.1679727230705153,
+          "mismatch_error_orientation0_m": -0.11989581191236787,
+          "observed_gains_m": [
+            2.048076911158147,
+            2.2878685349828833
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_mpv_v66_rear_r0_mid",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 1.782740598440939,
+          "mismatch_error_orientation0_m": -0.13175903684063806,
+          "observed_gains_m": [
+            1.650981561600301,
+            1.914499635281577
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 1.7825944176215929,
+          "mismatch_error_orientation0_m": -0.13141052412902043,
+          "observed_gains_m": [
+            1.6511838934925724,
+            1.9140049417506133
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 1.7832681337973848,
+          "mismatch_error_orientation0_m": -0.13141325279647909,
+          "observed_gains_m": [
+            1.6518548810009057,
+            1.9146813865938639
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_mpv_v66_central_r0_mid",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": -6.189075485392437e-06,
+          "mismatch_error_orientation0_m": -0.008957233374344273,
+          "observed_gains_m": [
+            -0.008963422449829665,
+            0.00895104429885888
+          ],
+          "strict_flips": 1,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": -6.161185218411108e-06,
+          "mismatch_error_orientation0_m": -0.008957746162453123,
+          "observed_gains_m": [
+            -0.008963907347671534,
+            0.008951584977234712
+          ],
+          "strict_flips": 1,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": -6.151387750487347e-06,
+          "mismatch_error_orientation0_m": -0.008957693480410103,
+          "observed_gains_m": [
+            -0.00896384486816059,
+            0.008951542092659616
+          ],
+          "strict_flips": 1,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_mpv_v66_central_r0_mid",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 1.7084998591258838e-05,
+          "mismatch_error_orientation0_m": -0.008952454397395851,
+          "observed_gains_m": [
+            -0.008935369398804592,
+            0.00896953939598711
+          ],
+          "strict_flips": 1,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 1.7132984615850222e-05,
+          "mismatch_error_orientation0_m": -0.008953055700452656,
+          "observed_gains_m": [
+            -0.008935922715836805,
+            0.008970188685068506
+          ],
+          "strict_flips": 1,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 1.710838340675258e-05,
+          "mismatch_error_orientation0_m": -0.008953047941218407,
+          "observed_gains_m": [
+            -0.008935939557811655,
+            0.00897015632462516
+          ],
+          "strict_flips": 1,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_mpv_v66_central_r0_mid",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "grids": {
+        "62.5": {
+          "target_gain_m": -0.013264950921110717,
+          "mismatch_error_orientation0_m": 0.0005263574593695614,
+          "observed_gains_m": [
+            -0.012738593461741155,
+            -0.013791308380480278
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": -0.012982643716724158,
+          "mismatch_error_orientation0_m": 0.0004073384284396242,
+          "observed_gains_m": [
+            -0.012575305288284534,
+            -0.013389982145163782
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": -0.012705929411791276,
+          "mismatch_error_orientation0_m": 0.0003221857506240794,
+          "observed_gains_m": [
+            -0.012383743661167197,
+            -0.013028115162415355
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_mpv_v66_front_r0_mid",
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 1.8699466995630394,
+          "mismatch_error_orientation0_m": -0.02144331224663687,
+          "observed_gains_m": [
+            1.8485033873164025,
+            1.8913900118096763
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 1.8704965044295419,
+          "mismatch_error_orientation0_m": -0.021498419754671483,
+          "observed_gains_m": [
+            1.8489980846748704,
+            1.8919949241842133
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 1.8707286875957958,
+          "mismatch_error_orientation0_m": -0.021480923566779664,
+          "observed_gains_m": [
+            1.8492477640290161,
+            1.8922096111625755
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_mpv_v66_front_r0_mid",
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 1.912625892662191,
+          "mismatch_error_orientation0_m": -0.021219352609574083,
+          "observed_gains_m": [
+            1.891406540052617,
+            1.9338452452717652
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 1.9131394182646129,
+          "mismatch_error_orientation0_m": -0.02118654096891559,
+          "observed_gains_m": [
+            1.8919528772956973,
+            1.9343259592335285
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 1.9133963157222638,
+          "mismatch_error_orientation0_m": -0.0211709486604732,
+          "observed_gains_m": [
+            1.8922253670617906,
+            1.934567264382737
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    },
+    {
+      "pair_id": "p3_D_mpv_v66_front_r0_mid",
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "grids": {
+        "62.5": {
+          "target_gain_m": 1.6132539963314843,
+          "mismatch_error_orientation0_m": -0.035656974689681986,
+          "observed_gains_m": [
+            1.5775970216418023,
+            1.6489109710211662
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "31.25": {
+          "target_gain_m": 1.6138838792120125,
+          "mismatch_error_orientation0_m": -0.035474613969586954,
+          "observed_gains_m": [
+            1.5784092652424255,
+            1.6493584931815994
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        },
+        "15.625": {
+          "target_gain_m": 1.6142988857970453,
+          "mismatch_error_orientation0_m": -0.035383635425292326,
+          "observed_gains_m": [
+            1.578915250371753,
+            1.6496825212223376
+          ],
+          "strict_flips": 0,
+          "material_5cm_flips": 0
+        }
+      }
+    }
+  ],
+  "max_fine_adjacent_Q_change_cm": 0.17977254456988945,
+  "interpretation": "Same 144 predeclared trajectories on 3 step sizes; numerical sensitivity of this subset, not a bound for the full library."
+}

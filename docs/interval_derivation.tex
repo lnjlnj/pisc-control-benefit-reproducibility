@@ -1,0 +1,265 @@
+% Standalone derivation of the executed-record variance estimator.
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm,geometry}
+\usepackage[hidelinks]{hyperref}
+\geometry{left=1in,right=1in,top=.85in,bottom=.85in}
+\newtheorem{proposition}{Proposition}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\begin{document}
+\title{Observed-record variance estimation for stratified paired LOPO adjustment}
+\author{}
+\date{}
+\maketitle
+
+\paragraph{Construction.}
+The observed-record variance estimator corrects the within-context sample
+variance for dependence caused by leave-one-pair-out (LOPO) fitting while
+retaining the point estimator. A positive-part correction provides numerical
+stability. The variance result below is conservative \emph{in expectation}; it
+is not an exact confidence-coverage theorem. Evaluate a prespecified approximate
+interval using simulation truth only for scoring, never for construction or
+critical-value selection. Shared measurement uncertainty requires a separate
+argument and is not solved by this variance formula.
+
+\section{Design, target, and required independence}
+There are $C=6$ fixed contexts. Context $c$ contains $N=6$ fixed input pairs.
+A simple random sample $S_c$ of $m=3$ pairs is selected without replacement,
+independently between contexts. Let $S=\cup_c S_c$, $n=Cm=18$, and
+$w=1/(Cm)=1/18$. For each selected pair, $A_i$ is an independent fair sign.
+For exact outcomes, write
+\[
+ R_i=\tau_i+A_i d_i,\qquad
+ Z_i=R_i-A_i\widehat d_i,\qquad
+ \widehat\theta=w\sum_{i\in S}Z_i.
+\]
+The finite-library target and selected-sample target are
+\[
+ \theta=\frac1C\sum_c\frac1N\sum_{i\in I_c}\tau_i,
+ \qquad \theta_S=w\sum_{i\in S}\tau_i.
+\]
+For each $i$, $\widehat d_i$ excludes pair $i$'s outcomes and assignment.
+Its preprocessing may depend on the entire selected set's unlabeled features,
+provided those features and preprocessing are independent of all assignments.
+Thus preprocessing may change with $S$: all subsequent assignment calculations
+condition on $S$. It must not change with $A_i$ through an assignment-linked
+clock rule, branch-dependent early sensing, label-informed tuning, or use of
+the excluded pair's outcome.
+
+The regional scaling and context centering in the current method can therefore
+be retained in a double-exclusion fit. Only the response fitting data must
+exclude both pairs. A double-exclusion preprocessing variant is also permissible
+if it remains independent of both assignments; using the same feature-only
+selected-set transform is simpler and matches the main estimator.
+
+\section{An observable unbiased estimate of each cross-pair covariance}
+All expectations in this section condition on $S$ and the fixed potential
+outcomes and features. Define
+\[
+ V_i=\Var_A(Z_i),\qquad \gamma_{ij}=\Cov_A(Z_i,Z_j).
+\]
+The paired LOPO argument gives $\E_A Z_i=\tau_i$.
+Because $\widehat d_i$ is independent of $A_i$,
+\[
+ \gamma_{ij}=\E_A\{A_i A_j\widehat d_i\widehat d_j\}.
+\]
+Let $\widehat d_i^{(-j)}$ be the prediction for pair $i$ from a response fit
+excluding both $i$ and $j$; similarly define $\widehat d_j^{(-i)}$.
+Both double-exclusion predictions are independent of $A_i,A_j$. Set
+\begin{equation}
+ \widehat\gamma_{ij}=A_i A_j
+ \bigl(\widehat d_i-\widehat d_i^{(-j)}\bigr)
+ \bigl(\widehat d_j-\widehat d_j^{(-i)}\bigr).
+ \label{eq:gamma}
+\end{equation}
+Then $\E_A\widehat\gamma_{ij}=\gamma_{ij}$.
+To see this, expand the product. The first term has expectation
+$\gamma_{ij}$. In the term containing $\widehat d_i$ and
+$\widehat d_j^{(-i)}$, everything except $A_i$ is independent of $A_i$,
+so its expectation is zero. The symmetric term vanishes by averaging over
+$A_j$; the double-exclusion product vanishes by averaging either sign.
+This proof does not assume that the ridge model is correct or linear in the
+assignment. The formula is the paired-sign version of the double-deletion
+covariance construction discussed by Wu and Gagnon-Bartsch.
+
+Every quantity in (\ref{eq:gamma}) is computed from current executed outcomes,
+early features, context labels, and observed assignments. No $d_i$, $\tau_i$,
+unexecuted outcome, or calibration error is used.
+
+\section{Within-context variance plus covariance correction}
+Define
+\[
+ \bar Z_c=\frac1m\sum_{i\in S_c}Z_i,\qquad
+ s^2_{Z,c}=\frac1{m-1}\sum_{i\in S_c}(Z_i-\bar Z_c)^2,
+ \qquad V_0=\frac1{C^2m}\sum_c s^2_{Z,c}.
+\]
+Let $S^2_{\tau,S_c}$ denote the sample variance of the fixed $\tau_i$ in
+$S_c$. This quantity is used only in the proof and is not computed by the
+interval procedure. Expanding the sample variance gives
+\begin{equation}
+ \E_A s^2_{Z,c}=S^2_{\tau,S_c}
+  +\frac1m\sum_{i\in S_c}V_i
+  -\frac{2}{m(m-1)}\sum_{i<j:\,i,j\in S_c}\gamma_{ij}.
+ \label{eq:samplevar}
+\end{equation}
+Consequently, define the signed correction
+\begin{equation}
+ K=2w^2\left[
+ \frac{m}{m-1}\sum_{i<j:\,c_i=c_j}\widehat\gamma_{ij}
+ +\sum_{i<j:\,c_i\ne c_j}\widehat\gamma_{ij}\right],
+ \qquad \widehat V=V_0+K.
+ \label{eq:variance}
+\end{equation}
+All sums are over selected pairs. The within-context multiplier is
+$m/(m-1)=3/2$, not one: a within-context covariance both contributes to
+the mean's variance and is subtracted by the sample-variance centering.
+For the present design,
+\[
+ V_0=\frac1{108}\sum_{c=1}^6s^2_{Z,c},\qquad
+ K=\frac1{162}\left[\frac32\sum_{\mathrm{same}}\widehat\gamma_{ij}
+                  +\sum_{\mathrm{different}}\widehat\gamma_{ij}\right].
+\]
+There are 18 same-context and 135 different-context unordered pairs.
+
+\begin{proposition}
+Under the stated sampling and assignment design,
+\begin{align}
+ \E_A(\widehat V\mid S)
+ &=\Var_A(\widehat\theta\mid S)
+   +\frac1{C^2m}\sum_c S^2_{\tau,S_c},\label{eq:conditional}\\
+ \E_{S,A}\widehat V
+ &=\Var_{S,A}(\widehat\theta)
+   +\frac1{C^2N}\sum_c S^2_{\tau,c},\label{eq:finite}
+\end{align}
+where $S^2_{\tau,c}=(N-1)^{-1}\sum_{i\in I_c}(\tau_i-\bar\tau_c)^2$.
+\end{proposition}
+\begin{proof}
+Equation (\ref{eq:samplevar}) and unbiasedness of (\ref{eq:gamma}) imply
+(\ref{eq:conditional}) after collecting the diagonal variances and all
+cross-pair covariances. Furthermore,
+\[
+ \Var_{S,A}(\widehat\theta)
+ =\E_S\Var_A(\widehat\theta\mid S)
+ +\frac1{C^2}\sum_c\frac{1-m/N}{m}S^2_{\tau,c},
+\]
+and $\E_S S^2_{\tau,S_c}=S^2_{\tau,c}$. Subtracting the preceding expression
+from the expectation of (\ref{eq:conditional}) proves (\ref{eq:finite}).
+\end{proof}
+For $C=N=6$, the excess expectation is
+$\sum_c S^2_{\tau,c}/216$. This is a proof quantity, not a required input.
+Multiplying the entire $\widehat V$ by the sampling fraction correction
+$1-m/N$ would incorrectly reduce assignment variation and is not justified.
+
+\paragraph{Nonnegative implementation.}
+The signed estimate can be negative in individual realizations. Prespecify
+\begin{equation}
+ \widehat V_+=V_0+\max(0,K).
+ \label{eq:positive}
+\end{equation}
+It is nonnegative and pointwise at least $\widehat V$, so
+$\E\widehat V_+\ge\Var(\widehat\theta)$ remains valid under the same
+assumptions. Save $V_0,K,\widehat V,\widehat V_+$ and the frequency of negative
+$\widehat V$; do not suppress evidence of unstable covariance estimates.
+Clipping the total signed variance at zero also retains the expectation bound
+but can produce zero-width intervals; (\ref{eq:positive}) preserves the
+nonnegative observable within-context scale.
+
+\section{Approximate interval: what is and is not established}
+A fully observable candidate is
+\[
+ I_{\rm obs}=\left[\widehat\theta
+       -t_{0.975,12}\sqrt{\widehat V_+},\,
+                  \widehat\theta+t_{0.975,12}\sqrt{\widehat V_+}\right].
+\]
+The reference degrees of freedom $12=C(m-1)$ come from the within-context
+scale and are a prespecified small-sample convention, not the actual degrees
+of freedom of the covariance-corrected statistic. Neither the Student law,
+finite-sample 95\% coverage, nor asymptotic normality of this particular
+implementation follows from the expectation identity. An upper bound in
+expectation on variance does not itself justify any data-dependent 95\%
+interval, including replacing $t$ by a Chebyshev multiplier.
+
+The appropriate empirical study freezes this entire rule, evaluates coverage
+and width on untouched simulation replays, and discloses any undercoverage.
+The truth can be used to score coverage, not to choose a new multiplier or
+bias correction on that validation sample. Compare against the identical raw
+rule ($\widehat d_i=0$, $K=0$), the existing uncorrected observable scale,
+and the original simulation-calibrated interval. Do not label the new rule a
+calibrated interval: it uses no oracle calibration.
+
+\section{Shared reference errors and physical versus recorded targets}
+If all measurement-potential records can be fixed before assignment, the
+design proof applies conditionally to those records, even when a reference
+error is shared across contexts or trials. Its target is then the mean benefit
+of those \emph{measured potential outcomes}, denoted $\widetilde\theta(\eta)$,
+where $\eta$ contains measurement errors. It need not equal the physical
+target $\theta$. In particular, recomputing a maximum after adding zero-mean
+noise need not have zero mean error, and shared reference orientation can
+change OFF and ON peaks differently. Conditioning on $\eta$ cannot justify
+omitting this target displacement.
+
+Unconditionally, the identity controls
+$\E_\eta\Var_{S,A}(\widehat\theta\mid\eta)$, with its conditional
+heterogeneity excess. It does not generally control
+$\Var_\eta\{\widetilde\theta(\eta)\}$ or the bias
+$\E_\eta\widetilde\theta(\eta)-\theta$. Existing separate response and
+reference calibration data or declared nuisance bounds are needed for those
+terms. Unknown systematic error is not identified by the paired outcomes.
+
+\paragraph{Practical extension with observed streams.}
+An engineering extension can use independently established sensor/reference
+uncertainty to perturb or correct the recorded streams and recompute the
+whole estimator. For shared nuisance coordinates $\eta$, a local sensitivity
+vector $g=\partial\widehat\theta/\partial\eta$ gives the first-order term
+$g^T\Sigma_\eta g$. This must be labeled a linearized propagation
+approximation and tested for peak switching. Avoid blindly adding another
+realization of per-trial noise already represented in the empirical scale.
+This does not identify an unknown fixed bias or prove coverage.
+
+If independent calibration instead supplies a simultaneous nuisance set
+$\mathcal H$ with probability at least $1-\alpha_M$, one can envelope
+design intervals computed from records corrected under each
+$\eta\in\mathcal H$. If each correct-nuisance design interval has coverage
+$1-\alpha_D$, a union-bound argument gives at least
+$1-\alpha_D-\alpha_M$ for the envelope. With the approximate $t$ interval
+above, the first premise is approximate, so the envelope has no automatic
+exact guarantee. High-dimensional sensor-noise sets may make it wide.
+
+Assignment-linked timing shifts invalidate the fixed-feature premise unless
+removed or accounted for before inference. Such scenarios should remain
+prespecified failure/stress tests; the theorem must not be applied to them.
+
+\section{Implementation and verification contract}
+For each observed replay, compute all 18 LOPO predictions once. For each of
+the $\binom{18}{2}=153$ unordered pair pairs, fit the two armwise response
+models excluding both pairs and evaluate predictions at both excluded pairs.
+Use exactly the main method's selected-set feature transform and training-only
+ridge rule. Exclusion is at the pair level; no reassignment of observed
+outcomes is needed. Within-context, within-arm centering is recalculated on
+the reduced training data; an empty or zero-information design follows the
+existing zero-coefficient convention. The additional cost is computation,
+not additional executed trials or reference trajectories.
+
+The accompanying \texttt{validation/src/check\_variance\_identity.py} exhaustively
+enumerates smaller stratified populations and all assignment vectors. It
+uses assignment-dependent armwise ridge fits, selected-set-dependent
+unlabeled preprocessing, and nonlinear fixed potential outcomes. It checks
+the sign and pairwise covariance identity, the within-context coefficient,
+the full selection-plus-assignment variance identity, and the nonnegative
+version's expectation inequality. This finite enumeration verifies the
+implementation algebra; the proof above supplies the general statement.
+
+\paragraph{Primary sources and attribution.}
+Wu and Gagnon-Bartsch, \emph{The P-LOOP Estimator: Covariate Adjustment for
+Paired Experiments}, \url{https://arxiv.org/abs/1905.08450}, establish the
+LOPO covariance decomposition and discuss the
+double-deletion covariance estimator. Their standard plug-in MSE bound is not
+the stratified finite-library estimator derived here. The context-centering
+correction and finite-library expectation identity above are direct
+derivations for the stratified sampling design specified here. Fogarty,
+\emph{Regression assisted inference for the average treatment effect in
+paired experiments}, \url{https://arxiv.org/abs/1612.05179}, gives
+asymptotically conservative inference for different regression-assisted
+estimators; its theorem must not be claimed for this small-sample LOPO rule.
+\end{document}

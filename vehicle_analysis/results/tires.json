@@ -1,0 +1,1131 @@
+{
+  "status": "COMPLETE",
+  "rows": [
+    {
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "variant": "native",
+      "baseline": {
+        "target_gain_m": 2.9706075153264213,
+        "mismatch_error_orientation0_m": -0.8080930676057514,
+        "observed_gains_m": [
+          2.16251444772067,
+          3.7787005829321725
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.977246655595242,
+        "mismatch_error_orientation0_m": -0.8103411043716471,
+        "observed_gains_m": [
+          2.166905551223595,
+          3.7875877599668892
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "variant": "native",
+      "baseline": {
+        "target_gain_m": 3.0531401717836775,
+        "mismatch_error_orientation0_m": -0.8509019326467055,
+        "observed_gains_m": [
+          2.202238239136972,
+          3.904042104430383
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 3.0642935994099743,
+        "mismatch_error_orientation0_m": -0.854579448027929,
+        "observed_gains_m": [
+          2.2097141513820455,
+          3.918873047437903
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "variant": "native",
+      "baseline": {
+        "target_gain_m": 2.689354199204409,
+        "mismatch_error_orientation0_m": -0.8889422540630465,
+        "observed_gains_m": [
+          1.8004119451413627,
+          3.5782964532674555
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.6949705156989383,
+        "mismatch_error_orientation0_m": -0.8926005158451573,
+        "observed_gains_m": [
+          1.802369999853781,
+          3.587571031544096
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "variant": "c080",
+      "baseline": {
+        "target_gain_m": 2.9706075153264213,
+        "mismatch_error_orientation0_m": -0.8080930676057514,
+        "observed_gains_m": [
+          2.16251444772067,
+          3.7787005829321725
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 3.073787582111941,
+        "mismatch_error_orientation0_m": -0.7444180876001749,
+        "observed_gains_m": [
+          2.3293694945117664,
+          3.818205669712116
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "variant": "c080",
+      "baseline": {
+        "target_gain_m": 3.0531401717836775,
+        "mismatch_error_orientation0_m": -0.8509019326467055,
+        "observed_gains_m": [
+          2.202238239136972,
+          3.904042104430383
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 3.122590695356692,
+        "mismatch_error_orientation0_m": -0.7772897745513567,
+        "observed_gains_m": [
+          2.345300920805335,
+          3.899880469908049
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "variant": "c080",
+      "baseline": {
+        "target_gain_m": 2.689354199204409,
+        "mismatch_error_orientation0_m": -0.8889422540630465,
+        "observed_gains_m": [
+          1.8004119451413627,
+          3.5782964532674555
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.7388762607961583,
+        "mismatch_error_orientation0_m": -0.8116057686451399,
+        "observed_gains_m": [
+          1.9272704921510184,
+          3.550482029441298
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "variant": "c120",
+      "baseline": {
+        "target_gain_m": 2.9706075153264213,
+        "mismatch_error_orientation0_m": -0.8080930676057514,
+        "observed_gains_m": [
+          2.16251444772067,
+          3.7787005829321725
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.907344923738674,
+        "mismatch_error_orientation0_m": -0.8568171233324531,
+        "observed_gains_m": [
+          2.050527800406221,
+          3.7641620470711272
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "variant": "c120",
+      "baseline": {
+        "target_gain_m": 3.0531401717836775,
+        "mismatch_error_orientation0_m": -0.8509019326467055,
+        "observed_gains_m": [
+          2.202238239136972,
+          3.904042104430383
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 3.0122790102427723,
+        "mismatch_error_orientation0_m": -0.9172277043697878,
+        "observed_gains_m": [
+          2.0950513058729845,
+          3.92950671461256
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "variant": "c120",
+      "baseline": {
+        "target_gain_m": 2.689354199204409,
+        "mismatch_error_orientation0_m": -0.8889422540630465,
+        "observed_gains_m": [
+          1.8004119451413627,
+          3.5782964532674555
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.6681424589779694,
+        "mismatch_error_orientation0_m": -0.9614619852106538,
+        "observed_gains_m": [
+          1.7066804737673156,
+          3.6296044441886233
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "variant": "r080",
+      "baseline": {
+        "target_gain_m": 2.9706075153264213,
+        "mismatch_error_orientation0_m": -0.8080930676057514,
+        "observed_gains_m": [
+          2.16251444772067,
+          3.7787005829321725
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.892918762352352,
+        "mismatch_error_orientation0_m": -0.7850242642571776,
+        "observed_gains_m": [
+          2.107894498095174,
+          3.6779430266095297
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "variant": "r080",
+      "baseline": {
+        "target_gain_m": 3.0531401717836775,
+        "mismatch_error_orientation0_m": -0.8509019326467055,
+        "observed_gains_m": [
+          2.202238239136972,
+          3.904042104430383
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.9747434786873703,
+        "mismatch_error_orientation0_m": -0.8284646536942819,
+        "observed_gains_m": [
+          2.1462788249930886,
+          3.803208132381652
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "variant": "r080",
+      "baseline": {
+        "target_gain_m": 2.689354199204409,
+        "mismatch_error_orientation0_m": -0.8889422540630465,
+        "observed_gains_m": [
+          1.8004119451413627,
+          3.5782964532674555
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.612670312134531,
+        "mismatch_error_orientation0_m": -0.8677999808130494,
+        "observed_gains_m": [
+          1.7448703313214817,
+          3.4804702929475804
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "variant": "r120",
+      "baseline": {
+        "target_gain_m": 2.9706075153264213,
+        "mismatch_error_orientation0_m": -0.8080930676057514,
+        "observed_gains_m": [
+          2.16251444772067,
+          3.7787005829321725
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 3.057207064941914,
+        "mismatch_error_orientation0_m": -0.8315357538971535,
+        "observed_gains_m": [
+          2.225671311044761,
+          3.8887428188390674
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "variant": "r120",
+      "baseline": {
+        "target_gain_m": 3.0531401717836775,
+        "mismatch_error_orientation0_m": -0.8509019326467055,
+        "observed_gains_m": [
+          2.202238239136972,
+          3.904042104430383
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 3.133598486335461,
+        "mismatch_error_orientation0_m": -0.8809657764289938,
+        "observed_gains_m": [
+          2.252632709906467,
+          4.014564262764455
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "variant": "r120",
+      "baseline": {
+        "target_gain_m": 2.689354199204409,
+        "mismatch_error_orientation0_m": -0.8889422540630465,
+        "observed_gains_m": [
+          1.8004119451413627,
+          3.5782964532674555
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.7685560237083715,
+        "mismatch_error_orientation0_m": -0.9184510830097887,
+        "observed_gains_m": [
+          1.8501049406985828,
+          3.68700710671816
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "variant": "native",
+      "baseline": {
+        "target_gain_m": 2.656893250011305,
+        "mismatch_error_orientation0_m": -0.9184013560148601,
+        "observed_gains_m": [
+          1.738491893996445,
+          3.5752946060261652
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.6561315161961354,
+        "mismatch_error_orientation0_m": -0.9178863230956711,
+        "observed_gains_m": [
+          1.7382451931004643,
+          3.5740178392918063
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "variant": "native",
+      "baseline": {
+        "target_gain_m": 2.7302836779477495,
+        "mismatch_error_orientation0_m": -0.9440833807529456,
+        "observed_gains_m": [
+          1.7862002971948039,
+          3.674367058700695
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.7292003261577236,
+        "mismatch_error_orientation0_m": -0.9436873375152819,
+        "observed_gains_m": [
+          1.7855129886424417,
+          3.6728876636730057
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "variant": "native",
+      "baseline": {
+        "target_gain_m": 2.2602492500667815,
+        "mismatch_error_orientation0_m": -1.0560553619325335,
+        "observed_gains_m": [
+          1.204193888134248,
+          3.316304611999315
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.260249574541073,
+        "mismatch_error_orientation0_m": -1.0555302600908978,
+        "observed_gains_m": [
+          1.204719314450175,
+          3.3157798346319707
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "variant": "c080",
+      "baseline": {
+        "target_gain_m": 2.656893250011305,
+        "mismatch_error_orientation0_m": -0.9184013560148601,
+        "observed_gains_m": [
+          1.738491893996445,
+          3.5752946060261652
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.8924961966454603,
+        "mismatch_error_orientation0_m": -0.8580043582401038,
+        "observed_gains_m": [
+          2.0344918384053567,
+          3.750500554885564
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "variant": "c080",
+      "baseline": {
+        "target_gain_m": 2.7302836779477495,
+        "mismatch_error_orientation0_m": -0.9440833807529456,
+        "observed_gains_m": [
+          1.7862002971948039,
+          3.674367058700695
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.954770049902417,
+        "mismatch_error_orientation0_m": -0.877565811788025,
+        "observed_gains_m": [
+          2.0772042381143923,
+          3.832335861690442
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "variant": "c080",
+      "baseline": {
+        "target_gain_m": 2.2602492500667815,
+        "mismatch_error_orientation0_m": -1.0560553619325335,
+        "observed_gains_m": [
+          1.204193888134248,
+          3.316304611999315
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.426738624674546,
+        "mismatch_error_orientation0_m": -0.9713903763658622,
+        "observed_gains_m": [
+          1.455348248308684,
+          3.3981290010404086
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "variant": "c120",
+      "baseline": {
+        "target_gain_m": 2.656893250011305,
+        "mismatch_error_orientation0_m": -0.9184013560148601,
+        "observed_gains_m": [
+          1.738491893996445,
+          3.5752946060261652
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.5508968677771766,
+        "mismatch_error_orientation0_m": -0.9271345085985383,
+        "observed_gains_m": [
+          1.6237623591786383,
+          3.478031376375715
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "variant": "c120",
+      "baseline": {
+        "target_gain_m": 2.7302836779477495,
+        "mismatch_error_orientation0_m": -0.9440833807529456,
+        "observed_gains_m": [
+          1.7862002971948039,
+          3.674367058700695
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.619300824761877,
+        "mismatch_error_orientation0_m": -0.9564741032738078,
+        "observed_gains_m": [
+          1.6628267214880692,
+          3.5757749280356848
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "variant": "c120",
+      "baseline": {
+        "target_gain_m": 2.2602492500667815,
+        "mismatch_error_orientation0_m": -1.0560553619325335,
+        "observed_gains_m": [
+          1.204193888134248,
+          3.316304611999315
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.213891587458792,
+        "mismatch_error_orientation0_m": -1.0897283908646156,
+        "observed_gains_m": [
+          1.1241631965941765,
+          3.3036199783234075
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "variant": "r080",
+      "baseline": {
+        "target_gain_m": 2.656893250011305,
+        "mismatch_error_orientation0_m": -0.9184013560148601,
+        "observed_gains_m": [
+          1.738491893996445,
+          3.5752946060261652
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.6263640206423036,
+        "mismatch_error_orientation0_m": -0.9013348734792139,
+        "observed_gains_m": [
+          1.7250291471630896,
+          3.5276988941215173
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "variant": "r080",
+      "baseline": {
+        "target_gain_m": 2.7302836779477495,
+        "mismatch_error_orientation0_m": -0.9440833807529456,
+        "observed_gains_m": [
+          1.7862002971948039,
+          3.674367058700695
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.6961549205765727,
+        "mismatch_error_orientation0_m": -0.9270435001952475,
+        "observed_gains_m": [
+          1.7691114203813252,
+          3.6231984207718204
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "variant": "r080",
+      "baseline": {
+        "target_gain_m": 2.2602492500667815,
+        "mismatch_error_orientation0_m": -1.0560553619325335,
+        "observed_gains_m": [
+          1.204193888134248,
+          3.316304611999315
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.2321576261348035,
+        "mismatch_error_orientation0_m": -1.0389150005004455,
+        "observed_gains_m": [
+          1.193242625634358,
+          3.271072626635249
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "variant": "r120",
+      "baseline": {
+        "target_gain_m": 2.656893250011305,
+        "mismatch_error_orientation0_m": -0.9184013560148601,
+        "observed_gains_m": [
+          1.738491893996445,
+          3.5752946060261652
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.6962966757453093,
+        "mismatch_error_orientation0_m": -0.9297379572170823,
+        "observed_gains_m": [
+          1.766558718528227,
+          3.6260346329623916
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "variant": "r120",
+      "baseline": {
+        "target_gain_m": 2.7302836779477495,
+        "mismatch_error_orientation0_m": -0.9440833807529456,
+        "observed_gains_m": [
+          1.7862002971948039,
+          3.674367058700695
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.7655101422299655,
+        "mismatch_error_orientation0_m": -0.9590953272900091,
+        "observed_gains_m": [
+          1.8064148149399564,
+          3.7246054695199744
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "variant": "r120",
+      "baseline": {
+        "target_gain_m": 2.2602492500667815,
+        "mismatch_error_orientation0_m": -1.0560553619325335,
+        "observed_gains_m": [
+          1.204193888134248,
+          3.316304611999315
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.290502907672474,
+        "mismatch_error_orientation0_m": -1.0702318797212995,
+        "observed_gains_m": [
+          1.2202710279511746,
+          3.3607347873937736
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "variant": "native",
+      "baseline": {
+        "target_gain_m": 2.3676614059177012,
+        "mismatch_error_orientation0_m": -0.6827749991191923,
+        "observed_gains_m": [
+          1.684886406798509,
+          3.0504364050368933
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.3658703318146057,
+        "mismatch_error_orientation0_m": -0.6811808887495154,
+        "observed_gains_m": [
+          1.6846894430650903,
+          3.0470512205641214
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "variant": "native",
+      "baseline": {
+        "target_gain_m": 2.4633174205237065,
+        "mismatch_error_orientation0_m": -0.6663453615285662,
+        "observed_gains_m": [
+          1.7969720589951403,
+          3.1296627820522724
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.462177032217523,
+        "mismatch_error_orientation0_m": -0.6661779614734451,
+        "observed_gains_m": [
+          1.7959990707440778,
+          3.128354993690968
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "variant": "native",
+      "baseline": {
+        "target_gain_m": 2.1686395198024035,
+        "mismatch_error_orientation0_m": -0.7546959588791651,
+        "observed_gains_m": [
+          1.4139435609232385,
+          2.923335478681569
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.167910190140728,
+        "mismatch_error_orientation0_m": -0.7545874769350536,
+        "observed_gains_m": [
+          1.4133227132056745,
+          2.9224976670757816
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "variant": "c080",
+      "baseline": {
+        "target_gain_m": 2.3676614059177012,
+        "mismatch_error_orientation0_m": -0.6827749991191923,
+        "observed_gains_m": [
+          1.684886406798509,
+          3.0504364050368933
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.56750733720548,
+        "mismatch_error_orientation0_m": -0.6999603665800613,
+        "observed_gains_m": [
+          1.8675469706254186,
+          3.2674677037855413
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "variant": "c080",
+      "baseline": {
+        "target_gain_m": 2.4633174205237065,
+        "mismatch_error_orientation0_m": -0.6663453615285662,
+        "observed_gains_m": [
+          1.7969720589951403,
+          3.1296627820522724
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.6662233510611815,
+        "mismatch_error_orientation0_m": -0.6789592333088925,
+        "observed_gains_m": [
+          1.987264117752289,
+          3.345182584370074
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "variant": "c080",
+      "baseline": {
+        "target_gain_m": 2.1686395198024035,
+        "mismatch_error_orientation0_m": -0.7546959588791651,
+        "observed_gains_m": [
+          1.4139435609232385,
+          2.923335478681569
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.312264414407,
+        "mismatch_error_orientation0_m": -0.77652439476508,
+        "observed_gains_m": [
+          1.5357400196419202,
+          3.08878880917208
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "variant": "c120",
+      "baseline": {
+        "target_gain_m": 2.3676614059177012,
+        "mismatch_error_orientation0_m": -0.6827749991191923,
+        "observed_gains_m": [
+          1.684886406798509,
+          3.0504364050368933
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.2185798213788077,
+        "mismatch_error_orientation0_m": -0.6761508147878965,
+        "observed_gains_m": [
+          1.5424290065909112,
+          2.8947306361667042
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "variant": "c120",
+      "baseline": {
+        "target_gain_m": 2.4633174205237065,
+        "mismatch_error_orientation0_m": -0.6663453615285662,
+        "observed_gains_m": [
+          1.7969720589951403,
+          3.1296627820522724
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.3114168100555386,
+        "mismatch_error_orientation0_m": -0.6586014343723281,
+        "observed_gains_m": [
+          1.6528153756832105,
+          2.970018244427867
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "variant": "c120",
+      "baseline": {
+        "target_gain_m": 2.1686395198024035,
+        "mismatch_error_orientation0_m": -0.7546959588791651,
+        "observed_gains_m": [
+          1.4139435609232385,
+          2.923335478681569
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.055922938230572,
+        "mismatch_error_orientation0_m": -0.7399030020079795,
+        "observed_gains_m": [
+          1.3160199362225926,
+          2.7958259402385517
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "variant": "r080",
+      "baseline": {
+        "target_gain_m": 2.3676614059177012,
+        "mismatch_error_orientation0_m": -0.6827749991191923,
+        "observed_gains_m": [
+          1.684886406798509,
+          3.0504364050368933
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.3249298661114364,
+        "mismatch_error_orientation0_m": -0.6519866090322481,
+        "observed_gains_m": [
+          1.6729432570791882,
+          2.9769164751436845
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "variant": "r080",
+      "baseline": {
+        "target_gain_m": 2.4633174205237065,
+        "mismatch_error_orientation0_m": -0.6663453615285662,
+        "observed_gains_m": [
+          1.7969720589951403,
+          3.1296627820522724
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.42117847884912,
+        "mismatch_error_orientation0_m": -0.6376657349711345,
+        "observed_gains_m": [
+          1.7835127438779856,
+          3.0588442138202545
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "variant": "r080",
+      "baseline": {
+        "target_gain_m": 2.1686395198024035,
+        "mismatch_error_orientation0_m": -0.7546959588791651,
+        "observed_gains_m": [
+          1.4139435609232385,
+          2.923335478681569
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.129510891483795,
+        "mismatch_error_orientation0_m": -0.7225021146632724,
+        "observed_gains_m": [
+          1.4070087768205226,
+          2.852013006147067
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "variant": "r120",
+      "baseline": {
+        "target_gain_m": 2.3676614059177012,
+        "mismatch_error_orientation0_m": -0.6827749991191923,
+        "observed_gains_m": [
+          1.684886406798509,
+          3.0504364050368933
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.394849057992361,
+        "mismatch_error_orientation0_m": -0.713128681062934,
+        "observed_gains_m": [
+          1.6817203769294269,
+          3.107977739055295
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "variant": "r120",
+      "baseline": {
+        "target_gain_m": 2.4633174205237065,
+        "mismatch_error_orientation0_m": -0.6663453615285662,
+        "observed_gains_m": [
+          1.7969720589951403,
+          3.1296627820522724
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.4969995283268025,
+        "mismatch_error_orientation0_m": -0.6866017654010845,
+        "observed_gains_m": [
+          1.810397762925718,
+          3.183601293727887
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    },
+    {
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "variant": "r120",
+      "baseline": {
+        "target_gain_m": 2.1686395198024035,
+        "mismatch_error_orientation0_m": -0.7546959588791651,
+        "observed_gains_m": [
+          1.4139435609232385,
+          2.923335478681569
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      },
+      "variant_result": {
+        "target_gain_m": 2.2004551356567044,
+        "mismatch_error_orientation0_m": -0.7776274052949055,
+        "observed_gains_m": [
+          1.4228277303617989,
+          2.97808254095161
+        ],
+        "strict_flips": 0,
+        "material_5cm_flips": 0
+      }
+    }
+  ],
+  "scope": "Sensitivity analysis: one endpoint pair per vehicle, 54 km/h rear contact. No population tyre-variability claim."
+}

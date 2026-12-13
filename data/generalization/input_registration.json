@@ -1,0 +1,15 @@
+{
+  "status": "FROZEN_BEFORE_ANY_NEW_RUN",
+  "seed": 2026120411,
+  "bank": "fresh_iid_medium",
+  "runs": 864,
+  "design": "3 vehicles x 2 speeds x 3 regions x 6 pairs x 2 endpoints x 4 branches",
+  "reuse": "Existing frozen vehicle/control setup and no-impact calibration; all collision inputs newly generated.",
+  "nominal_law": "Same center and symmetric direction law as original medium library; independent seed.",
+  "pilot": "D_sedan / 54 kmh / rear / block 0; both endpoints and all four branches; 8 planned runs.",
+  "purpose": "New impact conditions under same CarSim model; no claim of external model/physical validation.",
+  "evaluation": "Freeze original interval calibration before scoring; each new regional target belongs to this new finite library.",
+  "storage": "20 selected native exports, all native time points, imports, requests and timing; exact peak checked before/after storage.",
+  "distribution_shift": "No second native bank authorized yet. Any weighted target must be predefined using inputs only and analyzed with correct estimand/weights; no post-result choice.",
+  "stop_rule": "Fixed 864 planned runs. Preserve technical failures. No addition/removal based on estimator performance."
+}

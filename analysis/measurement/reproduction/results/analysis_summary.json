@@ -1,0 +1,14 @@
+{
+  "BPC": {
+    "rmse_reduction_pct": 32.06092121304462,
+    "width_reduction_pct": 33.45837423481955
+  },
+  "SMC": {
+    "rmse_reduction_pct": 32.15931978408696,
+    "width_reduction_pct": 30.48606692148289
+  },
+  "PIB": {
+    "rmse_reduction_pct": 41.844338129263505,
+    "width_reduction_pct": 35.599747389816386
+  }
+}

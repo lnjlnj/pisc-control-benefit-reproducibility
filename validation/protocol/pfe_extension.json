@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "date": "2026-12-04",
+  "purpose": "Matched-pair covariate-adjustment comparator; definition frozen before this comparator is scored.",
+  "selection_basis": "Bai et al. (2024), selected by the matched-pair study design rather than observed estimator performance.",
+  "source": "https://arxiv.org/html/2302.04380v3#S4.SS2",
+  "publication": "https://doi.org/10.1016/j.jeconom.2024.105740",
+  "definition": "Section 4.2, equation (15), Remark 4.3: unregularized full-sample ordinary least squares with pair fixed effects. Equivalent implementation regresses R_i=A_i(y_i0-y_i1) on a global intercept and x_i=A_i(z_i0-z_i1). The intercept estimates OFF-minus-ON benefit.",
+  "method": "published_pfe",
+  "features": "Same nine visible pre-control features and primary context centering/regional RMS scaling. Centering cancels in within-pair differences. This invertible scaling changes no exact full-rank OLS estimand.",
+  "excluded_modifications": [
+    "No ridge",
+    "No context fixed effects in the pair-difference regression",
+    "No leave-pair-out fitting",
+    "No treatment-by-covariate interaction",
+    "No validation-driven parameter tuning"
+  ],
+  "svd": {
+    "relative_cutoff": 1e-12,
+    "rule": "Retain singular values strictly greater than relative_cutoff times the largest singular value of [ones,x]. Use the numerical Moore-Penrose solution.",
+    "intercept_estimability_tolerance": 1e-10,
+    "estimability": "The Euclidean norm of the intercept-coordinate projection onto the discarded right-singular subspace must not exceed 1e-10. Rank deficiency confined to nuisance slopes does not itself make the intercept unidentified.",
+    "failure": "If the intercept is not identifiable under the frozen numerical rank, retain the replay with NaN estimate and explicit failure status. Report attempted and identified counts; do not present identified-only RMSE as unconditional performance. Keep ill-conditioned identified fits without trimming or shrinkage."
+  },
+  "validation": {
+    "count": 1024,
+    "seed": 2026120401,
+    "phase": 1,
+    "scopes": [
+      "rear",
+      "middle",
+      "front"
+    ],
+    "scenarios": [
+      "design",
+      "joint"
+    ],
+    "generator": "src/replay_data.py::draw",
+    "budget": "18 pairs / 36 executed outcomes per controller; equal three pairs in each of six contexts",
+    "target": "Same fixed region-specific finite-library mean as all existing baselines",
+    "truth_access": "Only scoring layer; estimator accepts E, y, off, contexts only",
+    "comparison": "Read completed baseline_replays.csv from each region; join exact scope/scenario/controller/replay keys. Compare against every preregistered method without selection."
+  },
+  "reporting": [
+    "Attempted count and identified count",
+    "Bias and RMSE",
+    "Paired MSE difference with Monte Carlo interval",
+    "Rank distribution",
+    "Condition diagnostics",
+    "Non-identifiable intercept count",
+    "Finite-library scope and asymptotic assumptions not asserted here"
+  ],
+  "interval_scope": "Point-estimator comparator only. Does not implement or claim the published pairs-of-pairs asymptotic variance estimator."
+}

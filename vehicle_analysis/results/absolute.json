@@ -1,0 +1,70 @@
+{
+  "status": "COMPLETE",
+  "rows": [
+    {
+      "vehicle": "D_sedan",
+      "controller": "BPC",
+      "rays": 6,
+      "equal_J_over_m_rms_cm": 33.62360102325108,
+      "equal_J_rms_cm": 33.62360102325108
+    },
+    {
+      "vehicle": "D_sedan",
+      "controller": "SMC",
+      "rays": 6,
+      "equal_J_over_m_rms_cm": 35.49145544010186,
+      "equal_J_rms_cm": 35.49145544010186
+    },
+    {
+      "vehicle": "D_sedan",
+      "controller": "PIB",
+      "rays": 6,
+      "equal_J_over_m_rms_cm": 37.19684061208054,
+      "equal_J_rms_cm": 37.19684061208054
+    },
+    {
+      "vehicle": "D_suv",
+      "controller": "BPC",
+      "rays": 6,
+      "equal_J_over_m_rms_cm": 37.92910916010828,
+      "equal_J_rms_cm": 32.01732299818481
+    },
+    {
+      "vehicle": "D_suv",
+      "controller": "SMC",
+      "rays": 6,
+      "equal_J_over_m_rms_cm": 39.185829641698575,
+      "equal_J_rms_cm": 31.509120697224862
+    },
+    {
+      "vehicle": "D_suv",
+      "controller": "PIB",
+      "rays": 6,
+      "equal_J_over_m_rms_cm": 44.27566442676502,
+      "equal_J_rms_cm": 36.13857616360792
+    },
+    {
+      "vehicle": "D_mpv",
+      "controller": "BPC",
+      "rays": 6,
+      "equal_J_over_m_rms_cm": 28.647166670992757,
+      "equal_J_rms_cm": 13.995724709900811
+    },
+    {
+      "vehicle": "D_mpv",
+      "controller": "SMC",
+      "rays": 6,
+      "equal_J_over_m_rms_cm": 28.0009953419841,
+      "equal_J_rms_cm": 13.541291550523244
+    },
+    {
+      "vehicle": "D_mpv",
+      "controller": "PIB",
+      "rays": 6,
+      "equal_J_over_m_rms_cm": 31.588973432057223,
+      "equal_J_rms_cm": 14.703192774501666
+    }
+  ],
+  "reference_vehicle": "D_sedan",
+  "interpretation": "Same absolute impulse; contact coordinates still scale with vehicle geometry."
+}

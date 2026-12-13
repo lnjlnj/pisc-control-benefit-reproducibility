@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-13",
+  "status": "passed",
+  "environment": {
+    "python": "3.11.4",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pandas": "2.2.2"
+  },
+  "commands": {
+    "generalization": {
+      "status": "COMPLETE",
+      "mode": "REPRODUCTION",
+      "elapsed_s": 266.25022780001746
+    },
+    "generalization-summary": {
+      "status": "COMPLETE",
+      "mode": "REPRODUCTION",
+      "elapsed_s": 18.944493800023338
+    },
+    "generalization-smoke": {
+      "status": "COMPLETE",
+      "mode": "SOFTWARE_SMOKE_NOT_SCIENTIFIC",
+      "elapsed_s": 11.226308600016637
+    }
+  },
+  "registered_replays_per_region": 1024,
+  "input_seed": 2026120411,
+  "replay_seed": 2026120421,
+  "replay_phase": 1,
+  "scenarios": [
+    "design",
+    "joint",
+    "clock",
+    "clock_interp",
+    "reference_bias",
+    "differential_reference",
+    "noise_x3",
+    "clock_drift"
+  ],
+  "mixtures": [
+    "balanced",
+    "high_speed_weighted"
+  ],
+  "row_counts": {
+    "interval_rows": 589824,
+    "point_rows": 516096,
+    "interval_groups": 576,
+    "point_groups": 504,
+    "paired_mse_groups": 504,
+    "incomplete_performance_groups": 0,
+    "interval_failed_or_unscorable_attempt_rows": 0,
+    "point_failed_or_unscorable_attempt_rows": 0
+  },
+  "comparison_with_original_complete_outputs": {
+    "status": "passed",
+    "checks": [
+      {
+        "file": "interval_summary.csv",
+        "rows": 576,
+        "numeric_values": 24768,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "file": "point_summary.csv",
+        "rows": 504,
+        "numeric_values": 14616,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "file": "paired_mse_vs_primary.csv",
+        "rows": 504,
+        "numeric_values": 8064,
+        "max_absolute_difference": 0.0
+      },
+      {
+        "file": "rear/interval_replays.csv",
+        "byte_identical": true,
+        "sha256": "430aea89baac4c737fee4385aa90faccbc9ddd9ee182e5086aeb992959c3d8fb",
+        "rows": 196608
+      },
+      {
+        "file": "rear/point_replays.csv",
+        "byte_identical": true,
+        "sha256": "729ab30561843fe75c735f95d744c575b10606c9dc8bacd93e5d147fefc1dbbb",
+        "rows": 172032
+      },
+      {
+        "file": "middle/interval_replays.csv",
+        "byte_identical": true,
+        "sha256": "2ce5be88ae598aacd85b20e230f07fc4b87dbae9fbbe19923f4c1ef11c3df9da",
+        "rows": 196608
+      },
+      {
+        "file": "middle/point_replays.csv",
+        "byte_identical": true,
+        "sha256": "0fcd3a2f6d08106e04983ff78040e5174d780fdae24361820ff86c9694083505",
+        "rows": 172032
+      },
+      {
+        "file": "front/interval_replays.csv",
+        "byte_identical": true,
+        "sha256": "8e17d894a4fccac646faf3f3510f95f3a4929a9d7bc78e42f0520fa54c0bedde",
+        "rows": 196608
+      },
+      {
+        "file": "front/point_replays.csv",
+        "byte_identical": true,
+        "sha256": "099a01c1c19c5740543e5adbff81e545fc620d1d89215d703f97aea16cc1ee37",
+        "rows": 172032
+      }
+    ]
+  },
+  "scope": "Complete statistical re-execution from the existing 216-endpoint/864-trajectory bank. No new native simulation, recalibration, retuning, row exclusion, or new input law. High-speed weighting changes only the target context mixture.",
+  "tested_adapter_sha256": "0a91608b6e88f2b7dbf9adbd58c6d2c1798f075b82e39e3d1a2c687daa444d7c",
+  "record_sources": {
+    "entry_point": "reproduce.py",
+    "analysis_protocol": "validation/protocol/generalization.json",
+    "reference_outputs": "data/generalization/"
+  },
+  "record_context": "Results of the completed statistical re-execution at the recorded date. The adapter digest identifies the implementation used for those tests."
+}

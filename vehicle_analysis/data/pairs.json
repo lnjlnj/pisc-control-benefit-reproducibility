@@ -1,0 +1,3890 @@
+[
+  {
+    "pair_id": "p3_D_sedan_v54_rear_r0_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_rear_r0",
+    "block": 0,
+    "context": 0,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v54_rear_r0_low_e0",
+      "p3_D_sedan_v54_rear_r0_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_rear_r0_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_rear_r0",
+    "block": 0,
+    "context": 0,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v54_rear_r0_mid_e0",
+      "p3_D_sedan_v54_rear_r0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_rear_r0_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_rear_r0",
+    "block": 0,
+    "context": 0,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v54_rear_r0_high_e0",
+      "p3_D_sedan_v54_rear_r0_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_rear_r1_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_rear_r1",
+    "block": 1,
+    "context": 0,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v54_rear_r1_low_e0",
+      "p3_D_sedan_v54_rear_r1_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_rear_r1_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_rear_r1",
+    "block": 1,
+    "context": 0,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v54_rear_r1_mid_e0",
+      "p3_D_sedan_v54_rear_r1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_rear_r1_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_rear_r1",
+    "block": 1,
+    "context": 0,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v54_rear_r1_high_e0",
+      "p3_D_sedan_v54_rear_r1_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_rear_r2_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_rear_r2",
+    "block": 2,
+    "context": 0,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v54_rear_r2_low_e0",
+      "p3_D_sedan_v54_rear_r2_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_rear_r2_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_rear_r2",
+    "block": 2,
+    "context": 0,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v54_rear_r2_mid_e0",
+      "p3_D_sedan_v54_rear_r2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_rear_r2_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_rear_r2",
+    "block": 2,
+    "context": 0,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v54_rear_r2_high_e0",
+      "p3_D_sedan_v54_rear_r2_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_rear_r3_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_rear_r3",
+    "block": 3,
+    "context": 0,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v54_rear_r3_low_e0",
+      "p3_D_sedan_v54_rear_r3_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_rear_r3_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_rear_r3",
+    "block": 3,
+    "context": 0,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v54_rear_r3_mid_e0",
+      "p3_D_sedan_v54_rear_r3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_rear_r3_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_rear_r3",
+    "block": 3,
+    "context": 0,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v54_rear_r3_high_e0",
+      "p3_D_sedan_v54_rear_r3_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_rear_r4_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_rear_r4",
+    "block": 4,
+    "context": 0,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v54_rear_r4_low_e0",
+      "p3_D_sedan_v54_rear_r4_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_rear_r4_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_rear_r4",
+    "block": 4,
+    "context": 0,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v54_rear_r4_mid_e0",
+      "p3_D_sedan_v54_rear_r4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_rear_r4_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_rear_r4",
+    "block": 4,
+    "context": 0,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v54_rear_r4_high_e0",
+      "p3_D_sedan_v54_rear_r4_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_rear_r5_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_rear_r5",
+    "block": 5,
+    "context": 0,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v54_rear_r5_low_e0",
+      "p3_D_sedan_v54_rear_r5_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_rear_r5_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_rear_r5",
+    "block": 5,
+    "context": 0,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v54_rear_r5_mid_e0",
+      "p3_D_sedan_v54_rear_r5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_rear_r5_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_rear_r5",
+    "block": 5,
+    "context": 0,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v54_rear_r5_high_e0",
+      "p3_D_sedan_v54_rear_r5_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_central_r0_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_central_r0",
+    "block": 0,
+    "context": 1,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v54_central_r0_low_e0",
+      "p3_D_sedan_v54_central_r0_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_central_r0_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_central_r0",
+    "block": 0,
+    "context": 1,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v54_central_r0_mid_e0",
+      "p3_D_sedan_v54_central_r0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_central_r0_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_central_r0",
+    "block": 0,
+    "context": 1,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v54_central_r0_high_e0",
+      "p3_D_sedan_v54_central_r0_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_central_r1_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_central_r1",
+    "block": 1,
+    "context": 1,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v54_central_r1_low_e0",
+      "p3_D_sedan_v54_central_r1_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_central_r1_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_central_r1",
+    "block": 1,
+    "context": 1,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v54_central_r1_mid_e0",
+      "p3_D_sedan_v54_central_r1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_central_r1_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_central_r1",
+    "block": 1,
+    "context": 1,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v54_central_r1_high_e0",
+      "p3_D_sedan_v54_central_r1_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_central_r2_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_central_r2",
+    "block": 2,
+    "context": 1,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v54_central_r2_low_e0",
+      "p3_D_sedan_v54_central_r2_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_central_r2_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_central_r2",
+    "block": 2,
+    "context": 1,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v54_central_r2_mid_e0",
+      "p3_D_sedan_v54_central_r2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_central_r2_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_central_r2",
+    "block": 2,
+    "context": 1,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v54_central_r2_high_e0",
+      "p3_D_sedan_v54_central_r2_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_central_r3_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_central_r3",
+    "block": 3,
+    "context": 1,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v54_central_r3_low_e0",
+      "p3_D_sedan_v54_central_r3_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_central_r3_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_central_r3",
+    "block": 3,
+    "context": 1,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v54_central_r3_mid_e0",
+      "p3_D_sedan_v54_central_r3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_central_r3_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_central_r3",
+    "block": 3,
+    "context": 1,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v54_central_r3_high_e0",
+      "p3_D_sedan_v54_central_r3_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_central_r4_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_central_r4",
+    "block": 4,
+    "context": 1,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v54_central_r4_low_e0",
+      "p3_D_sedan_v54_central_r4_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_central_r4_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_central_r4",
+    "block": 4,
+    "context": 1,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v54_central_r4_mid_e0",
+      "p3_D_sedan_v54_central_r4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_central_r4_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_central_r4",
+    "block": 4,
+    "context": 1,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v54_central_r4_high_e0",
+      "p3_D_sedan_v54_central_r4_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_central_r5_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_central_r5",
+    "block": 5,
+    "context": 1,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v54_central_r5_low_e0",
+      "p3_D_sedan_v54_central_r5_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_central_r5_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_central_r5",
+    "block": 5,
+    "context": 1,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v54_central_r5_mid_e0",
+      "p3_D_sedan_v54_central_r5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_central_r5_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_central_r5",
+    "block": 5,
+    "context": 1,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v54_central_r5_high_e0",
+      "p3_D_sedan_v54_central_r5_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_front_r0_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_front_r0",
+    "block": 0,
+    "context": 2,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v54_front_r0_low_e0",
+      "p3_D_sedan_v54_front_r0_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_front_r0_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_front_r0",
+    "block": 0,
+    "context": 2,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v54_front_r0_mid_e0",
+      "p3_D_sedan_v54_front_r0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_front_r0_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_front_r0",
+    "block": 0,
+    "context": 2,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v54_front_r0_high_e0",
+      "p3_D_sedan_v54_front_r0_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_front_r1_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_front_r1",
+    "block": 1,
+    "context": 2,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v54_front_r1_low_e0",
+      "p3_D_sedan_v54_front_r1_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_front_r1_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_front_r1",
+    "block": 1,
+    "context": 2,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v54_front_r1_mid_e0",
+      "p3_D_sedan_v54_front_r1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_front_r1_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_front_r1",
+    "block": 1,
+    "context": 2,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v54_front_r1_high_e0",
+      "p3_D_sedan_v54_front_r1_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_front_r2_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_front_r2",
+    "block": 2,
+    "context": 2,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v54_front_r2_low_e0",
+      "p3_D_sedan_v54_front_r2_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_front_r2_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_front_r2",
+    "block": 2,
+    "context": 2,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v54_front_r2_mid_e0",
+      "p3_D_sedan_v54_front_r2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_front_r2_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_front_r2",
+    "block": 2,
+    "context": 2,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v54_front_r2_high_e0",
+      "p3_D_sedan_v54_front_r2_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_front_r3_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_front_r3",
+    "block": 3,
+    "context": 2,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v54_front_r3_low_e0",
+      "p3_D_sedan_v54_front_r3_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_front_r3_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_front_r3",
+    "block": 3,
+    "context": 2,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v54_front_r3_mid_e0",
+      "p3_D_sedan_v54_front_r3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_front_r3_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_front_r3",
+    "block": 3,
+    "context": 2,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v54_front_r3_high_e0",
+      "p3_D_sedan_v54_front_r3_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_front_r4_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_front_r4",
+    "block": 4,
+    "context": 2,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v54_front_r4_low_e0",
+      "p3_D_sedan_v54_front_r4_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_front_r4_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_front_r4",
+    "block": 4,
+    "context": 2,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v54_front_r4_mid_e0",
+      "p3_D_sedan_v54_front_r4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_front_r4_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_front_r4",
+    "block": 4,
+    "context": 2,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v54_front_r4_high_e0",
+      "p3_D_sedan_v54_front_r4_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_front_r5_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_front_r5",
+    "block": 5,
+    "context": 2,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v54_front_r5_low_e0",
+      "p3_D_sedan_v54_front_r5_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_front_r5_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_front_r5",
+    "block": 5,
+    "context": 2,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v54_front_r5_mid_e0",
+      "p3_D_sedan_v54_front_r5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v54_front_r5_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v54_front_r5",
+    "block": 5,
+    "context": 2,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v54_front_r5_high_e0",
+      "p3_D_sedan_v54_front_r5_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_rear_r0_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_rear_r0",
+    "block": 0,
+    "context": 3,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v66_rear_r0_low_e0",
+      "p3_D_sedan_v66_rear_r0_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_rear_r0_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_rear_r0",
+    "block": 0,
+    "context": 3,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v66_rear_r0_mid_e0",
+      "p3_D_sedan_v66_rear_r0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_rear_r0_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_rear_r0",
+    "block": 0,
+    "context": 3,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v66_rear_r0_high_e0",
+      "p3_D_sedan_v66_rear_r0_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_rear_r1_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_rear_r1",
+    "block": 1,
+    "context": 3,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v66_rear_r1_low_e0",
+      "p3_D_sedan_v66_rear_r1_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_rear_r1_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_rear_r1",
+    "block": 1,
+    "context": 3,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v66_rear_r1_mid_e0",
+      "p3_D_sedan_v66_rear_r1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_rear_r1_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_rear_r1",
+    "block": 1,
+    "context": 3,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v66_rear_r1_high_e0",
+      "p3_D_sedan_v66_rear_r1_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_rear_r2_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_rear_r2",
+    "block": 2,
+    "context": 3,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v66_rear_r2_low_e0",
+      "p3_D_sedan_v66_rear_r2_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_rear_r2_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_rear_r2",
+    "block": 2,
+    "context": 3,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v66_rear_r2_mid_e0",
+      "p3_D_sedan_v66_rear_r2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_rear_r2_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_rear_r2",
+    "block": 2,
+    "context": 3,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v66_rear_r2_high_e0",
+      "p3_D_sedan_v66_rear_r2_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_rear_r3_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_rear_r3",
+    "block": 3,
+    "context": 3,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v66_rear_r3_low_e0",
+      "p3_D_sedan_v66_rear_r3_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_rear_r3_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_rear_r3",
+    "block": 3,
+    "context": 3,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v66_rear_r3_mid_e0",
+      "p3_D_sedan_v66_rear_r3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_rear_r3_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_rear_r3",
+    "block": 3,
+    "context": 3,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v66_rear_r3_high_e0",
+      "p3_D_sedan_v66_rear_r3_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_rear_r4_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_rear_r4",
+    "block": 4,
+    "context": 3,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v66_rear_r4_low_e0",
+      "p3_D_sedan_v66_rear_r4_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_rear_r4_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_rear_r4",
+    "block": 4,
+    "context": 3,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v66_rear_r4_mid_e0",
+      "p3_D_sedan_v66_rear_r4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_rear_r4_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_rear_r4",
+    "block": 4,
+    "context": 3,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v66_rear_r4_high_e0",
+      "p3_D_sedan_v66_rear_r4_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_rear_r5_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_rear_r5",
+    "block": 5,
+    "context": 3,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v66_rear_r5_low_e0",
+      "p3_D_sedan_v66_rear_r5_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_rear_r5_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_rear_r5",
+    "block": 5,
+    "context": 3,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v66_rear_r5_mid_e0",
+      "p3_D_sedan_v66_rear_r5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_rear_r5_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_rear_r5",
+    "block": 5,
+    "context": 3,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v66_rear_r5_high_e0",
+      "p3_D_sedan_v66_rear_r5_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_central_r0_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_central_r0",
+    "block": 0,
+    "context": 4,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v66_central_r0_low_e0",
+      "p3_D_sedan_v66_central_r0_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_central_r0_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_central_r0",
+    "block": 0,
+    "context": 4,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v66_central_r0_mid_e0",
+      "p3_D_sedan_v66_central_r0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_central_r0_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_central_r0",
+    "block": 0,
+    "context": 4,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v66_central_r0_high_e0",
+      "p3_D_sedan_v66_central_r0_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_central_r1_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_central_r1",
+    "block": 1,
+    "context": 4,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v66_central_r1_low_e0",
+      "p3_D_sedan_v66_central_r1_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_central_r1_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_central_r1",
+    "block": 1,
+    "context": 4,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v66_central_r1_mid_e0",
+      "p3_D_sedan_v66_central_r1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_central_r1_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_central_r1",
+    "block": 1,
+    "context": 4,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v66_central_r1_high_e0",
+      "p3_D_sedan_v66_central_r1_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_central_r2_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_central_r2",
+    "block": 2,
+    "context": 4,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v66_central_r2_low_e0",
+      "p3_D_sedan_v66_central_r2_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_central_r2_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_central_r2",
+    "block": 2,
+    "context": 4,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v66_central_r2_mid_e0",
+      "p3_D_sedan_v66_central_r2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_central_r2_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_central_r2",
+    "block": 2,
+    "context": 4,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v66_central_r2_high_e0",
+      "p3_D_sedan_v66_central_r2_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_central_r3_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_central_r3",
+    "block": 3,
+    "context": 4,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v66_central_r3_low_e0",
+      "p3_D_sedan_v66_central_r3_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_central_r3_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_central_r3",
+    "block": 3,
+    "context": 4,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v66_central_r3_mid_e0",
+      "p3_D_sedan_v66_central_r3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_central_r3_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_central_r3",
+    "block": 3,
+    "context": 4,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v66_central_r3_high_e0",
+      "p3_D_sedan_v66_central_r3_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_central_r4_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_central_r4",
+    "block": 4,
+    "context": 4,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v66_central_r4_low_e0",
+      "p3_D_sedan_v66_central_r4_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_central_r4_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_central_r4",
+    "block": 4,
+    "context": 4,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v66_central_r4_mid_e0",
+      "p3_D_sedan_v66_central_r4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_central_r4_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_central_r4",
+    "block": 4,
+    "context": 4,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v66_central_r4_high_e0",
+      "p3_D_sedan_v66_central_r4_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_central_r5_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_central_r5",
+    "block": 5,
+    "context": 4,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v66_central_r5_low_e0",
+      "p3_D_sedan_v66_central_r5_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_central_r5_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_central_r5",
+    "block": 5,
+    "context": 4,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v66_central_r5_mid_e0",
+      "p3_D_sedan_v66_central_r5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_central_r5_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_central_r5",
+    "block": 5,
+    "context": 4,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v66_central_r5_high_e0",
+      "p3_D_sedan_v66_central_r5_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_front_r0_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_front_r0",
+    "block": 0,
+    "context": 5,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v66_front_r0_low_e0",
+      "p3_D_sedan_v66_front_r0_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_front_r0_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_front_r0",
+    "block": 0,
+    "context": 5,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v66_front_r0_mid_e0",
+      "p3_D_sedan_v66_front_r0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_front_r0_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_front_r0",
+    "block": 0,
+    "context": 5,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v66_front_r0_high_e0",
+      "p3_D_sedan_v66_front_r0_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_front_r1_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_front_r1",
+    "block": 1,
+    "context": 5,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v66_front_r1_low_e0",
+      "p3_D_sedan_v66_front_r1_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_front_r1_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_front_r1",
+    "block": 1,
+    "context": 5,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v66_front_r1_mid_e0",
+      "p3_D_sedan_v66_front_r1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_front_r1_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_front_r1",
+    "block": 1,
+    "context": 5,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v66_front_r1_high_e0",
+      "p3_D_sedan_v66_front_r1_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_front_r2_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_front_r2",
+    "block": 2,
+    "context": 5,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v66_front_r2_low_e0",
+      "p3_D_sedan_v66_front_r2_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_front_r2_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_front_r2",
+    "block": 2,
+    "context": 5,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v66_front_r2_mid_e0",
+      "p3_D_sedan_v66_front_r2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_front_r2_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_front_r2",
+    "block": 2,
+    "context": 5,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v66_front_r2_high_e0",
+      "p3_D_sedan_v66_front_r2_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_front_r3_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_front_r3",
+    "block": 3,
+    "context": 5,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v66_front_r3_low_e0",
+      "p3_D_sedan_v66_front_r3_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_front_r3_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_front_r3",
+    "block": 3,
+    "context": 5,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v66_front_r3_mid_e0",
+      "p3_D_sedan_v66_front_r3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_front_r3_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_front_r3",
+    "block": 3,
+    "context": 5,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v66_front_r3_high_e0",
+      "p3_D_sedan_v66_front_r3_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_front_r4_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_front_r4",
+    "block": 4,
+    "context": 5,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v66_front_r4_low_e0",
+      "p3_D_sedan_v66_front_r4_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_front_r4_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_front_r4",
+    "block": 4,
+    "context": 5,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v66_front_r4_mid_e0",
+      "p3_D_sedan_v66_front_r4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_front_r4_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_front_r4",
+    "block": 4,
+    "context": 5,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v66_front_r4_high_e0",
+      "p3_D_sedan_v66_front_r4_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_front_r5_low",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_front_r5",
+    "block": 5,
+    "context": 5,
+    "level": "low",
+    "endpoints": [
+      "p3_D_sedan_v66_front_r5_low_e0",
+      "p3_D_sedan_v66_front_r5_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_front_r5_mid",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_front_r5",
+    "block": 5,
+    "context": 5,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_sedan_v66_front_r5_mid_e0",
+      "p3_D_sedan_v66_front_r5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_sedan_v66_front_r5_high",
+    "vehicle_id": "D_sedan",
+    "ray_id": "v66_front_r5",
+    "block": 5,
+    "context": 5,
+    "level": "high",
+    "endpoints": [
+      "p3_D_sedan_v66_front_r5_high_e0",
+      "p3_D_sedan_v66_front_r5_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_rear_r0_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_rear_r0",
+    "block": 0,
+    "context": 6,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v54_rear_r0_low_e0",
+      "p3_D_suv_v54_rear_r0_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_rear_r0_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_rear_r0",
+    "block": 0,
+    "context": 6,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v54_rear_r0_mid_e0",
+      "p3_D_suv_v54_rear_r0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_rear_r0_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_rear_r0",
+    "block": 0,
+    "context": 6,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v54_rear_r0_high_e0",
+      "p3_D_suv_v54_rear_r0_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_rear_r1_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_rear_r1",
+    "block": 1,
+    "context": 6,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v54_rear_r1_low_e0",
+      "p3_D_suv_v54_rear_r1_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_rear_r1_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_rear_r1",
+    "block": 1,
+    "context": 6,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v54_rear_r1_mid_e0",
+      "p3_D_suv_v54_rear_r1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_rear_r1_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_rear_r1",
+    "block": 1,
+    "context": 6,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v54_rear_r1_high_e0",
+      "p3_D_suv_v54_rear_r1_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_rear_r2_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_rear_r2",
+    "block": 2,
+    "context": 6,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v54_rear_r2_low_e0",
+      "p3_D_suv_v54_rear_r2_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_rear_r2_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_rear_r2",
+    "block": 2,
+    "context": 6,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v54_rear_r2_mid_e0",
+      "p3_D_suv_v54_rear_r2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_rear_r2_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_rear_r2",
+    "block": 2,
+    "context": 6,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v54_rear_r2_high_e0",
+      "p3_D_suv_v54_rear_r2_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_rear_r3_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_rear_r3",
+    "block": 3,
+    "context": 6,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v54_rear_r3_low_e0",
+      "p3_D_suv_v54_rear_r3_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_rear_r3_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_rear_r3",
+    "block": 3,
+    "context": 6,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v54_rear_r3_mid_e0",
+      "p3_D_suv_v54_rear_r3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_rear_r3_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_rear_r3",
+    "block": 3,
+    "context": 6,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v54_rear_r3_high_e0",
+      "p3_D_suv_v54_rear_r3_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_rear_r4_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_rear_r4",
+    "block": 4,
+    "context": 6,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v54_rear_r4_low_e0",
+      "p3_D_suv_v54_rear_r4_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_rear_r4_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_rear_r4",
+    "block": 4,
+    "context": 6,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v54_rear_r4_mid_e0",
+      "p3_D_suv_v54_rear_r4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_rear_r4_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_rear_r4",
+    "block": 4,
+    "context": 6,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v54_rear_r4_high_e0",
+      "p3_D_suv_v54_rear_r4_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_rear_r5_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_rear_r5",
+    "block": 5,
+    "context": 6,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v54_rear_r5_low_e0",
+      "p3_D_suv_v54_rear_r5_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_rear_r5_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_rear_r5",
+    "block": 5,
+    "context": 6,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v54_rear_r5_mid_e0",
+      "p3_D_suv_v54_rear_r5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_rear_r5_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_rear_r5",
+    "block": 5,
+    "context": 6,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v54_rear_r5_high_e0",
+      "p3_D_suv_v54_rear_r5_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_central_r0_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_central_r0",
+    "block": 0,
+    "context": 7,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v54_central_r0_low_e0",
+      "p3_D_suv_v54_central_r0_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_central_r0_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_central_r0",
+    "block": 0,
+    "context": 7,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v54_central_r0_mid_e0",
+      "p3_D_suv_v54_central_r0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_central_r0_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_central_r0",
+    "block": 0,
+    "context": 7,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v54_central_r0_high_e0",
+      "p3_D_suv_v54_central_r0_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_central_r1_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_central_r1",
+    "block": 1,
+    "context": 7,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v54_central_r1_low_e0",
+      "p3_D_suv_v54_central_r1_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_central_r1_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_central_r1",
+    "block": 1,
+    "context": 7,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v54_central_r1_mid_e0",
+      "p3_D_suv_v54_central_r1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_central_r1_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_central_r1",
+    "block": 1,
+    "context": 7,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v54_central_r1_high_e0",
+      "p3_D_suv_v54_central_r1_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_central_r2_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_central_r2",
+    "block": 2,
+    "context": 7,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v54_central_r2_low_e0",
+      "p3_D_suv_v54_central_r2_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_central_r2_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_central_r2",
+    "block": 2,
+    "context": 7,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v54_central_r2_mid_e0",
+      "p3_D_suv_v54_central_r2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_central_r2_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_central_r2",
+    "block": 2,
+    "context": 7,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v54_central_r2_high_e0",
+      "p3_D_suv_v54_central_r2_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_central_r3_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_central_r3",
+    "block": 3,
+    "context": 7,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v54_central_r3_low_e0",
+      "p3_D_suv_v54_central_r3_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_central_r3_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_central_r3",
+    "block": 3,
+    "context": 7,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v54_central_r3_mid_e0",
+      "p3_D_suv_v54_central_r3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_central_r3_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_central_r3",
+    "block": 3,
+    "context": 7,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v54_central_r3_high_e0",
+      "p3_D_suv_v54_central_r3_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_central_r4_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_central_r4",
+    "block": 4,
+    "context": 7,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v54_central_r4_low_e0",
+      "p3_D_suv_v54_central_r4_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_central_r4_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_central_r4",
+    "block": 4,
+    "context": 7,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v54_central_r4_mid_e0",
+      "p3_D_suv_v54_central_r4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_central_r4_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_central_r4",
+    "block": 4,
+    "context": 7,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v54_central_r4_high_e0",
+      "p3_D_suv_v54_central_r4_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_central_r5_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_central_r5",
+    "block": 5,
+    "context": 7,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v54_central_r5_low_e0",
+      "p3_D_suv_v54_central_r5_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_central_r5_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_central_r5",
+    "block": 5,
+    "context": 7,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v54_central_r5_mid_e0",
+      "p3_D_suv_v54_central_r5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_central_r5_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_central_r5",
+    "block": 5,
+    "context": 7,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v54_central_r5_high_e0",
+      "p3_D_suv_v54_central_r5_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_front_r0_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_front_r0",
+    "block": 0,
+    "context": 8,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v54_front_r0_low_e0",
+      "p3_D_suv_v54_front_r0_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_front_r0_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_front_r0",
+    "block": 0,
+    "context": 8,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v54_front_r0_mid_e0",
+      "p3_D_suv_v54_front_r0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_front_r0_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_front_r0",
+    "block": 0,
+    "context": 8,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v54_front_r0_high_e0",
+      "p3_D_suv_v54_front_r0_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_front_r1_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_front_r1",
+    "block": 1,
+    "context": 8,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v54_front_r1_low_e0",
+      "p3_D_suv_v54_front_r1_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_front_r1_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_front_r1",
+    "block": 1,
+    "context": 8,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v54_front_r1_mid_e0",
+      "p3_D_suv_v54_front_r1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_front_r1_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_front_r1",
+    "block": 1,
+    "context": 8,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v54_front_r1_high_e0",
+      "p3_D_suv_v54_front_r1_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_front_r2_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_front_r2",
+    "block": 2,
+    "context": 8,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v54_front_r2_low_e0",
+      "p3_D_suv_v54_front_r2_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_front_r2_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_front_r2",
+    "block": 2,
+    "context": 8,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v54_front_r2_mid_e0",
+      "p3_D_suv_v54_front_r2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_front_r2_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_front_r2",
+    "block": 2,
+    "context": 8,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v54_front_r2_high_e0",
+      "p3_D_suv_v54_front_r2_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_front_r3_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_front_r3",
+    "block": 3,
+    "context": 8,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v54_front_r3_low_e0",
+      "p3_D_suv_v54_front_r3_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_front_r3_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_front_r3",
+    "block": 3,
+    "context": 8,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v54_front_r3_mid_e0",
+      "p3_D_suv_v54_front_r3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_front_r3_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_front_r3",
+    "block": 3,
+    "context": 8,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v54_front_r3_high_e0",
+      "p3_D_suv_v54_front_r3_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_front_r4_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_front_r4",
+    "block": 4,
+    "context": 8,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v54_front_r4_low_e0",
+      "p3_D_suv_v54_front_r4_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_front_r4_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_front_r4",
+    "block": 4,
+    "context": 8,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v54_front_r4_mid_e0",
+      "p3_D_suv_v54_front_r4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_front_r4_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_front_r4",
+    "block": 4,
+    "context": 8,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v54_front_r4_high_e0",
+      "p3_D_suv_v54_front_r4_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_front_r5_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_front_r5",
+    "block": 5,
+    "context": 8,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v54_front_r5_low_e0",
+      "p3_D_suv_v54_front_r5_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_front_r5_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_front_r5",
+    "block": 5,
+    "context": 8,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v54_front_r5_mid_e0",
+      "p3_D_suv_v54_front_r5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v54_front_r5_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v54_front_r5",
+    "block": 5,
+    "context": 8,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v54_front_r5_high_e0",
+      "p3_D_suv_v54_front_r5_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_rear_r0_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_rear_r0",
+    "block": 0,
+    "context": 9,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v66_rear_r0_low_e0",
+      "p3_D_suv_v66_rear_r0_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_rear_r0_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_rear_r0",
+    "block": 0,
+    "context": 9,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v66_rear_r0_mid_e0",
+      "p3_D_suv_v66_rear_r0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_rear_r0_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_rear_r0",
+    "block": 0,
+    "context": 9,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v66_rear_r0_high_e0",
+      "p3_D_suv_v66_rear_r0_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_rear_r1_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_rear_r1",
+    "block": 1,
+    "context": 9,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v66_rear_r1_low_e0",
+      "p3_D_suv_v66_rear_r1_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_rear_r1_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_rear_r1",
+    "block": 1,
+    "context": 9,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v66_rear_r1_mid_e0",
+      "p3_D_suv_v66_rear_r1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_rear_r1_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_rear_r1",
+    "block": 1,
+    "context": 9,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v66_rear_r1_high_e0",
+      "p3_D_suv_v66_rear_r1_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_rear_r2_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_rear_r2",
+    "block": 2,
+    "context": 9,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v66_rear_r2_low_e0",
+      "p3_D_suv_v66_rear_r2_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_rear_r2_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_rear_r2",
+    "block": 2,
+    "context": 9,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v66_rear_r2_mid_e0",
+      "p3_D_suv_v66_rear_r2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_rear_r2_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_rear_r2",
+    "block": 2,
+    "context": 9,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v66_rear_r2_high_e0",
+      "p3_D_suv_v66_rear_r2_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_rear_r3_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_rear_r3",
+    "block": 3,
+    "context": 9,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v66_rear_r3_low_e0",
+      "p3_D_suv_v66_rear_r3_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_rear_r3_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_rear_r3",
+    "block": 3,
+    "context": 9,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v66_rear_r3_mid_e0",
+      "p3_D_suv_v66_rear_r3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_rear_r3_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_rear_r3",
+    "block": 3,
+    "context": 9,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v66_rear_r3_high_e0",
+      "p3_D_suv_v66_rear_r3_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_rear_r4_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_rear_r4",
+    "block": 4,
+    "context": 9,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v66_rear_r4_low_e0",
+      "p3_D_suv_v66_rear_r4_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_rear_r4_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_rear_r4",
+    "block": 4,
+    "context": 9,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v66_rear_r4_mid_e0",
+      "p3_D_suv_v66_rear_r4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_rear_r4_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_rear_r4",
+    "block": 4,
+    "context": 9,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v66_rear_r4_high_e0",
+      "p3_D_suv_v66_rear_r4_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_rear_r5_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_rear_r5",
+    "block": 5,
+    "context": 9,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v66_rear_r5_low_e0",
+      "p3_D_suv_v66_rear_r5_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_rear_r5_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_rear_r5",
+    "block": 5,
+    "context": 9,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v66_rear_r5_mid_e0",
+      "p3_D_suv_v66_rear_r5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_rear_r5_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_rear_r5",
+    "block": 5,
+    "context": 9,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v66_rear_r5_high_e0",
+      "p3_D_suv_v66_rear_r5_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_central_r0_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_central_r0",
+    "block": 0,
+    "context": 10,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v66_central_r0_low_e0",
+      "p3_D_suv_v66_central_r0_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_central_r0_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_central_r0",
+    "block": 0,
+    "context": 10,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v66_central_r0_mid_e0",
+      "p3_D_suv_v66_central_r0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_central_r0_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_central_r0",
+    "block": 0,
+    "context": 10,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v66_central_r0_high_e0",
+      "p3_D_suv_v66_central_r0_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_central_r1_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_central_r1",
+    "block": 1,
+    "context": 10,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v66_central_r1_low_e0",
+      "p3_D_suv_v66_central_r1_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_central_r1_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_central_r1",
+    "block": 1,
+    "context": 10,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v66_central_r1_mid_e0",
+      "p3_D_suv_v66_central_r1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_central_r1_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_central_r1",
+    "block": 1,
+    "context": 10,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v66_central_r1_high_e0",
+      "p3_D_suv_v66_central_r1_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_central_r2_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_central_r2",
+    "block": 2,
+    "context": 10,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v66_central_r2_low_e0",
+      "p3_D_suv_v66_central_r2_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_central_r2_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_central_r2",
+    "block": 2,
+    "context": 10,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v66_central_r2_mid_e0",
+      "p3_D_suv_v66_central_r2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_central_r2_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_central_r2",
+    "block": 2,
+    "context": 10,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v66_central_r2_high_e0",
+      "p3_D_suv_v66_central_r2_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_central_r3_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_central_r3",
+    "block": 3,
+    "context": 10,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v66_central_r3_low_e0",
+      "p3_D_suv_v66_central_r3_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_central_r3_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_central_r3",
+    "block": 3,
+    "context": 10,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v66_central_r3_mid_e0",
+      "p3_D_suv_v66_central_r3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_central_r3_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_central_r3",
+    "block": 3,
+    "context": 10,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v66_central_r3_high_e0",
+      "p3_D_suv_v66_central_r3_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_central_r4_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_central_r4",
+    "block": 4,
+    "context": 10,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v66_central_r4_low_e0",
+      "p3_D_suv_v66_central_r4_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_central_r4_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_central_r4",
+    "block": 4,
+    "context": 10,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v66_central_r4_mid_e0",
+      "p3_D_suv_v66_central_r4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_central_r4_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_central_r4",
+    "block": 4,
+    "context": 10,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v66_central_r4_high_e0",
+      "p3_D_suv_v66_central_r4_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_central_r5_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_central_r5",
+    "block": 5,
+    "context": 10,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v66_central_r5_low_e0",
+      "p3_D_suv_v66_central_r5_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_central_r5_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_central_r5",
+    "block": 5,
+    "context": 10,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v66_central_r5_mid_e0",
+      "p3_D_suv_v66_central_r5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_central_r5_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_central_r5",
+    "block": 5,
+    "context": 10,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v66_central_r5_high_e0",
+      "p3_D_suv_v66_central_r5_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_front_r0_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_front_r0",
+    "block": 0,
+    "context": 11,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v66_front_r0_low_e0",
+      "p3_D_suv_v66_front_r0_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_front_r0_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_front_r0",
+    "block": 0,
+    "context": 11,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v66_front_r0_mid_e0",
+      "p3_D_suv_v66_front_r0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_front_r0_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_front_r0",
+    "block": 0,
+    "context": 11,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v66_front_r0_high_e0",
+      "p3_D_suv_v66_front_r0_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_front_r1_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_front_r1",
+    "block": 1,
+    "context": 11,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v66_front_r1_low_e0",
+      "p3_D_suv_v66_front_r1_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_front_r1_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_front_r1",
+    "block": 1,
+    "context": 11,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v66_front_r1_mid_e0",
+      "p3_D_suv_v66_front_r1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_front_r1_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_front_r1",
+    "block": 1,
+    "context": 11,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v66_front_r1_high_e0",
+      "p3_D_suv_v66_front_r1_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_front_r2_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_front_r2",
+    "block": 2,
+    "context": 11,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v66_front_r2_low_e0",
+      "p3_D_suv_v66_front_r2_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_front_r2_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_front_r2",
+    "block": 2,
+    "context": 11,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v66_front_r2_mid_e0",
+      "p3_D_suv_v66_front_r2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_front_r2_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_front_r2",
+    "block": 2,
+    "context": 11,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v66_front_r2_high_e0",
+      "p3_D_suv_v66_front_r2_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_front_r3_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_front_r3",
+    "block": 3,
+    "context": 11,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v66_front_r3_low_e0",
+      "p3_D_suv_v66_front_r3_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_front_r3_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_front_r3",
+    "block": 3,
+    "context": 11,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v66_front_r3_mid_e0",
+      "p3_D_suv_v66_front_r3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_front_r3_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_front_r3",
+    "block": 3,
+    "context": 11,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v66_front_r3_high_e0",
+      "p3_D_suv_v66_front_r3_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_front_r4_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_front_r4",
+    "block": 4,
+    "context": 11,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v66_front_r4_low_e0",
+      "p3_D_suv_v66_front_r4_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_front_r4_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_front_r4",
+    "block": 4,
+    "context": 11,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v66_front_r4_mid_e0",
+      "p3_D_suv_v66_front_r4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_front_r4_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_front_r4",
+    "block": 4,
+    "context": 11,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v66_front_r4_high_e0",
+      "p3_D_suv_v66_front_r4_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_front_r5_low",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_front_r5",
+    "block": 5,
+    "context": 11,
+    "level": "low",
+    "endpoints": [
+      "p3_D_suv_v66_front_r5_low_e0",
+      "p3_D_suv_v66_front_r5_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_front_r5_mid",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_front_r5",
+    "block": 5,
+    "context": 11,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_suv_v66_front_r5_mid_e0",
+      "p3_D_suv_v66_front_r5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_suv_v66_front_r5_high",
+    "vehicle_id": "D_suv",
+    "ray_id": "v66_front_r5",
+    "block": 5,
+    "context": 11,
+    "level": "high",
+    "endpoints": [
+      "p3_D_suv_v66_front_r5_high_e0",
+      "p3_D_suv_v66_front_r5_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_rear_r0_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_rear_r0",
+    "block": 0,
+    "context": 12,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v54_rear_r0_low_e0",
+      "p3_D_mpv_v54_rear_r0_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_rear_r0_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_rear_r0",
+    "block": 0,
+    "context": 12,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v54_rear_r0_mid_e0",
+      "p3_D_mpv_v54_rear_r0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_rear_r0_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_rear_r0",
+    "block": 0,
+    "context": 12,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v54_rear_r0_high_e0",
+      "p3_D_mpv_v54_rear_r0_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_rear_r1_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_rear_r1",
+    "block": 1,
+    "context": 12,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v54_rear_r1_low_e0",
+      "p3_D_mpv_v54_rear_r1_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_rear_r1_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_rear_r1",
+    "block": 1,
+    "context": 12,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v54_rear_r1_mid_e0",
+      "p3_D_mpv_v54_rear_r1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_rear_r1_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_rear_r1",
+    "block": 1,
+    "context": 12,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v54_rear_r1_high_e0",
+      "p3_D_mpv_v54_rear_r1_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_rear_r2_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_rear_r2",
+    "block": 2,
+    "context": 12,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v54_rear_r2_low_e0",
+      "p3_D_mpv_v54_rear_r2_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_rear_r2_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_rear_r2",
+    "block": 2,
+    "context": 12,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v54_rear_r2_mid_e0",
+      "p3_D_mpv_v54_rear_r2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_rear_r2_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_rear_r2",
+    "block": 2,
+    "context": 12,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v54_rear_r2_high_e0",
+      "p3_D_mpv_v54_rear_r2_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_rear_r3_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_rear_r3",
+    "block": 3,
+    "context": 12,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v54_rear_r3_low_e0",
+      "p3_D_mpv_v54_rear_r3_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_rear_r3_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_rear_r3",
+    "block": 3,
+    "context": 12,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v54_rear_r3_mid_e0",
+      "p3_D_mpv_v54_rear_r3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_rear_r3_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_rear_r3",
+    "block": 3,
+    "context": 12,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v54_rear_r3_high_e0",
+      "p3_D_mpv_v54_rear_r3_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_rear_r4_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_rear_r4",
+    "block": 4,
+    "context": 12,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v54_rear_r4_low_e0",
+      "p3_D_mpv_v54_rear_r4_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_rear_r4_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_rear_r4",
+    "block": 4,
+    "context": 12,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v54_rear_r4_mid_e0",
+      "p3_D_mpv_v54_rear_r4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_rear_r4_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_rear_r4",
+    "block": 4,
+    "context": 12,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v54_rear_r4_high_e0",
+      "p3_D_mpv_v54_rear_r4_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_rear_r5_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_rear_r5",
+    "block": 5,
+    "context": 12,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v54_rear_r5_low_e0",
+      "p3_D_mpv_v54_rear_r5_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_rear_r5_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_rear_r5",
+    "block": 5,
+    "context": 12,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v54_rear_r5_mid_e0",
+      "p3_D_mpv_v54_rear_r5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_rear_r5_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_rear_r5",
+    "block": 5,
+    "context": 12,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v54_rear_r5_high_e0",
+      "p3_D_mpv_v54_rear_r5_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_central_r0_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_central_r0",
+    "block": 0,
+    "context": 13,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v54_central_r0_low_e0",
+      "p3_D_mpv_v54_central_r0_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_central_r0_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_central_r0",
+    "block": 0,
+    "context": 13,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v54_central_r0_mid_e0",
+      "p3_D_mpv_v54_central_r0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_central_r0_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_central_r0",
+    "block": 0,
+    "context": 13,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v54_central_r0_high_e0",
+      "p3_D_mpv_v54_central_r0_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_central_r1_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_central_r1",
+    "block": 1,
+    "context": 13,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v54_central_r1_low_e0",
+      "p3_D_mpv_v54_central_r1_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_central_r1_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_central_r1",
+    "block": 1,
+    "context": 13,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v54_central_r1_mid_e0",
+      "p3_D_mpv_v54_central_r1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_central_r1_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_central_r1",
+    "block": 1,
+    "context": 13,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v54_central_r1_high_e0",
+      "p3_D_mpv_v54_central_r1_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_central_r2_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_central_r2",
+    "block": 2,
+    "context": 13,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v54_central_r2_low_e0",
+      "p3_D_mpv_v54_central_r2_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_central_r2_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_central_r2",
+    "block": 2,
+    "context": 13,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v54_central_r2_mid_e0",
+      "p3_D_mpv_v54_central_r2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_central_r2_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_central_r2",
+    "block": 2,
+    "context": 13,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v54_central_r2_high_e0",
+      "p3_D_mpv_v54_central_r2_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_central_r3_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_central_r3",
+    "block": 3,
+    "context": 13,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v54_central_r3_low_e0",
+      "p3_D_mpv_v54_central_r3_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_central_r3_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_central_r3",
+    "block": 3,
+    "context": 13,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v54_central_r3_mid_e0",
+      "p3_D_mpv_v54_central_r3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_central_r3_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_central_r3",
+    "block": 3,
+    "context": 13,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v54_central_r3_high_e0",
+      "p3_D_mpv_v54_central_r3_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_central_r4_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_central_r4",
+    "block": 4,
+    "context": 13,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v54_central_r4_low_e0",
+      "p3_D_mpv_v54_central_r4_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_central_r4_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_central_r4",
+    "block": 4,
+    "context": 13,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v54_central_r4_mid_e0",
+      "p3_D_mpv_v54_central_r4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_central_r4_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_central_r4",
+    "block": 4,
+    "context": 13,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v54_central_r4_high_e0",
+      "p3_D_mpv_v54_central_r4_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_central_r5_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_central_r5",
+    "block": 5,
+    "context": 13,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v54_central_r5_low_e0",
+      "p3_D_mpv_v54_central_r5_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_central_r5_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_central_r5",
+    "block": 5,
+    "context": 13,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v54_central_r5_mid_e0",
+      "p3_D_mpv_v54_central_r5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_central_r5_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_central_r5",
+    "block": 5,
+    "context": 13,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v54_central_r5_high_e0",
+      "p3_D_mpv_v54_central_r5_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_front_r0_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_front_r0",
+    "block": 0,
+    "context": 14,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v54_front_r0_low_e0",
+      "p3_D_mpv_v54_front_r0_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_front_r0_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_front_r0",
+    "block": 0,
+    "context": 14,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v54_front_r0_mid_e0",
+      "p3_D_mpv_v54_front_r0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_front_r0_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_front_r0",
+    "block": 0,
+    "context": 14,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v54_front_r0_high_e0",
+      "p3_D_mpv_v54_front_r0_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_front_r1_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_front_r1",
+    "block": 1,
+    "context": 14,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v54_front_r1_low_e0",
+      "p3_D_mpv_v54_front_r1_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_front_r1_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_front_r1",
+    "block": 1,
+    "context": 14,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v54_front_r1_mid_e0",
+      "p3_D_mpv_v54_front_r1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_front_r1_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_front_r1",
+    "block": 1,
+    "context": 14,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v54_front_r1_high_e0",
+      "p3_D_mpv_v54_front_r1_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_front_r2_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_front_r2",
+    "block": 2,
+    "context": 14,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v54_front_r2_low_e0",
+      "p3_D_mpv_v54_front_r2_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_front_r2_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_front_r2",
+    "block": 2,
+    "context": 14,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v54_front_r2_mid_e0",
+      "p3_D_mpv_v54_front_r2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_front_r2_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_front_r2",
+    "block": 2,
+    "context": 14,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v54_front_r2_high_e0",
+      "p3_D_mpv_v54_front_r2_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_front_r3_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_front_r3",
+    "block": 3,
+    "context": 14,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v54_front_r3_low_e0",
+      "p3_D_mpv_v54_front_r3_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_front_r3_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_front_r3",
+    "block": 3,
+    "context": 14,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v54_front_r3_mid_e0",
+      "p3_D_mpv_v54_front_r3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_front_r3_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_front_r3",
+    "block": 3,
+    "context": 14,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v54_front_r3_high_e0",
+      "p3_D_mpv_v54_front_r3_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_front_r4_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_front_r4",
+    "block": 4,
+    "context": 14,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v54_front_r4_low_e0",
+      "p3_D_mpv_v54_front_r4_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_front_r4_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_front_r4",
+    "block": 4,
+    "context": 14,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v54_front_r4_mid_e0",
+      "p3_D_mpv_v54_front_r4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_front_r4_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_front_r4",
+    "block": 4,
+    "context": 14,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v54_front_r4_high_e0",
+      "p3_D_mpv_v54_front_r4_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_front_r5_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_front_r5",
+    "block": 5,
+    "context": 14,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v54_front_r5_low_e0",
+      "p3_D_mpv_v54_front_r5_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_front_r5_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_front_r5",
+    "block": 5,
+    "context": 14,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v54_front_r5_mid_e0",
+      "p3_D_mpv_v54_front_r5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v54_front_r5_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v54_front_r5",
+    "block": 5,
+    "context": 14,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v54_front_r5_high_e0",
+      "p3_D_mpv_v54_front_r5_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_rear_r0_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_rear_r0",
+    "block": 0,
+    "context": 15,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v66_rear_r0_low_e0",
+      "p3_D_mpv_v66_rear_r0_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_rear_r0_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_rear_r0",
+    "block": 0,
+    "context": 15,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v66_rear_r0_mid_e0",
+      "p3_D_mpv_v66_rear_r0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_rear_r0_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_rear_r0",
+    "block": 0,
+    "context": 15,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v66_rear_r0_high_e0",
+      "p3_D_mpv_v66_rear_r0_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_rear_r1_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_rear_r1",
+    "block": 1,
+    "context": 15,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v66_rear_r1_low_e0",
+      "p3_D_mpv_v66_rear_r1_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_rear_r1_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_rear_r1",
+    "block": 1,
+    "context": 15,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v66_rear_r1_mid_e0",
+      "p3_D_mpv_v66_rear_r1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_rear_r1_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_rear_r1",
+    "block": 1,
+    "context": 15,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v66_rear_r1_high_e0",
+      "p3_D_mpv_v66_rear_r1_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_rear_r2_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_rear_r2",
+    "block": 2,
+    "context": 15,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v66_rear_r2_low_e0",
+      "p3_D_mpv_v66_rear_r2_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_rear_r2_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_rear_r2",
+    "block": 2,
+    "context": 15,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v66_rear_r2_mid_e0",
+      "p3_D_mpv_v66_rear_r2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_rear_r2_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_rear_r2",
+    "block": 2,
+    "context": 15,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v66_rear_r2_high_e0",
+      "p3_D_mpv_v66_rear_r2_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_rear_r3_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_rear_r3",
+    "block": 3,
+    "context": 15,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v66_rear_r3_low_e0",
+      "p3_D_mpv_v66_rear_r3_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_rear_r3_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_rear_r3",
+    "block": 3,
+    "context": 15,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v66_rear_r3_mid_e0",
+      "p3_D_mpv_v66_rear_r3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_rear_r3_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_rear_r3",
+    "block": 3,
+    "context": 15,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v66_rear_r3_high_e0",
+      "p3_D_mpv_v66_rear_r3_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_rear_r4_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_rear_r4",
+    "block": 4,
+    "context": 15,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v66_rear_r4_low_e0",
+      "p3_D_mpv_v66_rear_r4_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_rear_r4_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_rear_r4",
+    "block": 4,
+    "context": 15,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v66_rear_r4_mid_e0",
+      "p3_D_mpv_v66_rear_r4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_rear_r4_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_rear_r4",
+    "block": 4,
+    "context": 15,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v66_rear_r4_high_e0",
+      "p3_D_mpv_v66_rear_r4_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_rear_r5_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_rear_r5",
+    "block": 5,
+    "context": 15,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v66_rear_r5_low_e0",
+      "p3_D_mpv_v66_rear_r5_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_rear_r5_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_rear_r5",
+    "block": 5,
+    "context": 15,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v66_rear_r5_mid_e0",
+      "p3_D_mpv_v66_rear_r5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_rear_r5_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_rear_r5",
+    "block": 5,
+    "context": 15,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v66_rear_r5_high_e0",
+      "p3_D_mpv_v66_rear_r5_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_central_r0_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_central_r0",
+    "block": 0,
+    "context": 16,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v66_central_r0_low_e0",
+      "p3_D_mpv_v66_central_r0_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_central_r0_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_central_r0",
+    "block": 0,
+    "context": 16,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v66_central_r0_mid_e0",
+      "p3_D_mpv_v66_central_r0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_central_r0_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_central_r0",
+    "block": 0,
+    "context": 16,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v66_central_r0_high_e0",
+      "p3_D_mpv_v66_central_r0_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_central_r1_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_central_r1",
+    "block": 1,
+    "context": 16,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v66_central_r1_low_e0",
+      "p3_D_mpv_v66_central_r1_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_central_r1_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_central_r1",
+    "block": 1,
+    "context": 16,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v66_central_r1_mid_e0",
+      "p3_D_mpv_v66_central_r1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_central_r1_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_central_r1",
+    "block": 1,
+    "context": 16,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v66_central_r1_high_e0",
+      "p3_D_mpv_v66_central_r1_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_central_r2_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_central_r2",
+    "block": 2,
+    "context": 16,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v66_central_r2_low_e0",
+      "p3_D_mpv_v66_central_r2_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_central_r2_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_central_r2",
+    "block": 2,
+    "context": 16,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v66_central_r2_mid_e0",
+      "p3_D_mpv_v66_central_r2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_central_r2_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_central_r2",
+    "block": 2,
+    "context": 16,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v66_central_r2_high_e0",
+      "p3_D_mpv_v66_central_r2_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_central_r3_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_central_r3",
+    "block": 3,
+    "context": 16,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v66_central_r3_low_e0",
+      "p3_D_mpv_v66_central_r3_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_central_r3_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_central_r3",
+    "block": 3,
+    "context": 16,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v66_central_r3_mid_e0",
+      "p3_D_mpv_v66_central_r3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_central_r3_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_central_r3",
+    "block": 3,
+    "context": 16,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v66_central_r3_high_e0",
+      "p3_D_mpv_v66_central_r3_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_central_r4_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_central_r4",
+    "block": 4,
+    "context": 16,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v66_central_r4_low_e0",
+      "p3_D_mpv_v66_central_r4_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_central_r4_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_central_r4",
+    "block": 4,
+    "context": 16,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v66_central_r4_mid_e0",
+      "p3_D_mpv_v66_central_r4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_central_r4_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_central_r4",
+    "block": 4,
+    "context": 16,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v66_central_r4_high_e0",
+      "p3_D_mpv_v66_central_r4_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_central_r5_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_central_r5",
+    "block": 5,
+    "context": 16,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v66_central_r5_low_e0",
+      "p3_D_mpv_v66_central_r5_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_central_r5_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_central_r5",
+    "block": 5,
+    "context": 16,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v66_central_r5_mid_e0",
+      "p3_D_mpv_v66_central_r5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_central_r5_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_central_r5",
+    "block": 5,
+    "context": 16,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v66_central_r5_high_e0",
+      "p3_D_mpv_v66_central_r5_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_front_r0_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_front_r0",
+    "block": 0,
+    "context": 17,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v66_front_r0_low_e0",
+      "p3_D_mpv_v66_front_r0_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_front_r0_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_front_r0",
+    "block": 0,
+    "context": 17,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v66_front_r0_mid_e0",
+      "p3_D_mpv_v66_front_r0_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_front_r0_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_front_r0",
+    "block": 0,
+    "context": 17,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v66_front_r0_high_e0",
+      "p3_D_mpv_v66_front_r0_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_front_r1_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_front_r1",
+    "block": 1,
+    "context": 17,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v66_front_r1_low_e0",
+      "p3_D_mpv_v66_front_r1_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_front_r1_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_front_r1",
+    "block": 1,
+    "context": 17,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v66_front_r1_mid_e0",
+      "p3_D_mpv_v66_front_r1_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_front_r1_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_front_r1",
+    "block": 1,
+    "context": 17,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v66_front_r1_high_e0",
+      "p3_D_mpv_v66_front_r1_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_front_r2_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_front_r2",
+    "block": 2,
+    "context": 17,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v66_front_r2_low_e0",
+      "p3_D_mpv_v66_front_r2_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_front_r2_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_front_r2",
+    "block": 2,
+    "context": 17,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v66_front_r2_mid_e0",
+      "p3_D_mpv_v66_front_r2_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_front_r2_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_front_r2",
+    "block": 2,
+    "context": 17,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v66_front_r2_high_e0",
+      "p3_D_mpv_v66_front_r2_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_front_r3_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_front_r3",
+    "block": 3,
+    "context": 17,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v66_front_r3_low_e0",
+      "p3_D_mpv_v66_front_r3_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_front_r3_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_front_r3",
+    "block": 3,
+    "context": 17,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v66_front_r3_mid_e0",
+      "p3_D_mpv_v66_front_r3_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_front_r3_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_front_r3",
+    "block": 3,
+    "context": 17,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v66_front_r3_high_e0",
+      "p3_D_mpv_v66_front_r3_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_front_r4_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_front_r4",
+    "block": 4,
+    "context": 17,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v66_front_r4_low_e0",
+      "p3_D_mpv_v66_front_r4_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_front_r4_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_front_r4",
+    "block": 4,
+    "context": 17,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v66_front_r4_mid_e0",
+      "p3_D_mpv_v66_front_r4_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_front_r4_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_front_r4",
+    "block": 4,
+    "context": 17,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v66_front_r4_high_e0",
+      "p3_D_mpv_v66_front_r4_high_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_front_r5_low",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_front_r5",
+    "block": 5,
+    "context": 17,
+    "level": "low",
+    "endpoints": [
+      "p3_D_mpv_v66_front_r5_low_e0",
+      "p3_D_mpv_v66_front_r5_low_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_front_r5_mid",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_front_r5",
+    "block": 5,
+    "context": 17,
+    "level": "mid",
+    "endpoints": [
+      "p3_D_mpv_v66_front_r5_mid_e0",
+      "p3_D_mpv_v66_front_r5_mid_e1"
+    ]
+  },
+  {
+    "pair_id": "p3_D_mpv_v66_front_r5_high",
+    "vehicle_id": "D_mpv",
+    "ray_id": "v66_front_r5",
+    "block": 5,
+    "context": 17,
+    "level": "high",
+    "endpoints": [
+      "p3_D_mpv_v66_front_r5_high_e0",
+      "p3_D_mpv_v66_front_r5_high_e1"
+    ]
+  }
+]
